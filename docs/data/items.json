@@ -1,5 +1,57 @@
 [
  {
+  "id": "a21ced6ecc53",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "Two legends.",
+  "url": "https://t.me/gastcinema/4918",
+  "summary": "Two legends. One reunion we've been waiting for. 💥 The Marvel universe is bringing some familiar faces back into the spotlight! Thor and Steve Rogers are part of what's coming, and fans have every reason to get excited for AVENGERS: DOOMSDAY. 🍿 Buy Your Tickets Now 🍿 https://getus.cnetcommerce.com/ 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿…",
+  "published": "2026-11-28",
+  "first_seen": "2026-11-28T16:55:02+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "f4c88462b7af",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "Two fan favorites.",
+  "url": "https://t.me/gastcinema/4917",
+  "summary": "Two fan favorites. One epic Marvel chapter ahead. 🔥 Winter Soldier and Shang-Chi are joining the conversation as excitement builds for AVENGERS: DOOMSDAY. Which of these heroes are you most excited to see when the next Avengers story hits the big screen? 🍿 Buy Your Tickets Now 🍿 https://getus.cnetcommerce.com/ 🍿 🍿 🍿…",
+  "published": "2026-11-28",
+  "first_seen": "2026-11-28T16:55:02+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "a73a6de72d23",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Grab your early bird tickets before they run out!",
+  "url": "https://t.me/LinkUpAddis/13465",
+  "summary": "Grab your early bird tickets before they run out! Tech a Chill is returning. After all the searching and a little too much time away, one of the most popular electronic music events, Tech-a-Chill, is returning to Addis's nightlife scene. The event will take place at Dashen Terara Restaurant on Saturday 28 November…",
+  "published": "2026-11-28",
+  "first_seen": "2026-11-28T16:55:02+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "9a3822486ae8",
+  "source": "malaysia",
+  "channel": "malaysia:gnews:151434cc",
+  "type": "gnews",
+  "title": "Wisma Putra: Malaysia’s embassy in Addis Ababa resumes operations - The Malaysian Reserve",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdTdsejBDUDgycHJZYXJCRU5tQzdJLUk3X2Vya2tJZGF6ZGwtNDFkZi1oNy1IbVpwRTR0ME9fcll6NzVBRFRDbmlpcGdaMDIyNTRuMGMzRmFVbi1NeFdpdWcwbmlkNTh2emRiT2NveERidWZfX05DYzVWR1NnQnlWYW03RzZnTkFhSGpJbU10RFFxR3ZRM2ZLVDl5UUpLbzFwZjBvOGdRV2FOc0E?oc=5",
+  "summary": "",
+  "published": "2025-09-29",
+  "first_seen": "2026-11-28T16:55:02+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
   "id": "b1d6fc91ced0",
   "source": "pakistan",
   "channel": "pakistan:gnews:a03ae46b",
@@ -10,7 +62,8 @@
   "published": "2026-11-27",
   "first_seen": "2026-11-28T07:52:29+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "03337236b5de",
@@ -23,7 +76,8 @@
   "published": "2026-10-08",
   "first_seen": "2026-11-28T07:52:29+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "a5c99c9d5262",
@@ -36,7 +90,8 @@
   "published": "2026-08-20",
   "first_seen": "2026-11-28T07:52:29+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "9fa0bd5b9cf9",
@@ -49,7 +104,8 @@
   "published": "2026-08-05",
   "first_seen": "2026-11-28T07:52:29+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "dc05ff862a7f",
@@ -62,7 +118,8 @@
   "published": "2026-01-14",
   "first_seen": "2026-11-28T07:52:29+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "bacb6d5a2622",
@@ -75,7 +132,8 @@
   "published": "2026-01-09",
   "first_seen": "2026-11-28T07:52:29+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "731ed2099b9e",
@@ -88,7 +146,8 @@
   "published": "2024-09-27",
   "first_seen": "2026-11-28T07:52:29+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "c88219e628ef",
@@ -101,7 +160,8 @@
   "published": "2023-03-19",
   "first_seen": "2026-11-28T07:52:29+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "7985c9c9b63b",
@@ -114,7 +174,8 @@
   "published": "2023-03-09",
   "first_seen": "2026-11-28T07:52:29+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "401cf1b7b2ac",
@@ -127,7 +188,8 @@
   "published": "2017-03-02",
   "first_seen": "2026-11-28T07:52:29+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "ab8b945db625",
@@ -140,7 +202,8 @@
   "published": "2014-03-02",
   "first_seen": "2026-11-28T07:52:29+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "05ff74b53dfa",

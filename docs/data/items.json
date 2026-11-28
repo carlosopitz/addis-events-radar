@@ -1,5 +1,57 @@
 [
  {
+  "id": "3bcf3cf06e26",
+  "source": "euff",
+  "channel": "euff:gnews:e760266e",
+  "type": "gnews",
+  "title": "Ethiopia Opens Its Doors Wider Than Its Passport Travels Abroad - https://etbusinessview.com/",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQVhxU29DZzdpV2g3OFpxc0VsUXgyMnNBS1M2NE14elYta0pPeGVVdFk4dGkxU29fa0Vna1FnektfSTJ5UUpYR3U1QW9TSzJvbWNEbXBVZEVhNnZia1JIVzBKdFdiRW9XRkpLNDdyYWJuOWt0NlFxT3ViTGtfY0loVUFONmFPUXhaUVRrQ2VjUVF2cFFweXZGRTVpUXQ4aEp3cnNFZA?oc=5",
+  "summary": "",
+  "published": "2026-09-12",
+  "first_seen": "2026-11-28T23:42:00+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "1c7bdfb061f6",
+  "source": "exhibition-center",
+  "channel": "exhibition-center:gnews:fb9a7f86",
+  "type": "gnews",
+  "title": "#Ethiopia secures over $340m in export deals at ‘Export to #China’ forum Watch - Facebook",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV0lmRzBnM29QcHFCSk55NUVKNzdnZjhVZXJqQmNVRy1pdWNxM2YtVV80aThuNnpCLV9OcEVVUXdCbTcyTTNLSUp1WkVwc2pQSlF5M3g1S1huWWN3LVhMZmZJM1hQZkRId1BtaVM1Q2JjcURmbW9NTmhDTzVOYmxvTU5VaHIyV3JoYUtDdHhFaFhSWDVFT3dwWHpaS3hvUWxVd3RGQ3U4WTFacHhIZHRXUUJCNDBfbXdZakp6QndEMGdsZ3VnbnRiaWJMZHl0RHlkSGxNejVn?oc=5",
+  "summary": "",
+  "published": "2026-08-21",
+  "first_seen": "2026-11-28T23:42:00+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "e5318b381162",
+  "source": "malaysia",
+  "channel": "malaysia:gnews:151434cc",
+  "type": "gnews",
+  "title": "News: #Malaysia officially reopens its embassy in Addis Abeba after 43 years Malaysia has officially reopened its embassy in #Addis_Abeba after 43 years. In a statement released on 29 September 2025, Malaysia’s…",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWkRtS1JHdGRxdG5jQlluZ1FGeWkwV2pDWXRlYlhweEw3b0RvMkk3M1NQaUNVRlhlR2c3OV9CbWhKSUJ0TFI1NUhtZERPR1NKRXUtd1d0XzZCVWR0Ykk4bWlpaTdORkNiNEZYVGJiQV9vZXhWT3F4WE1NbzNZX3g3MWhFLVg1ejVjOFB1Qm5SUzN4UHI5VDBxaGR4ZDUtYmMwUjlJVEVESWFCX0traVNWemtRNkQ5VVVjbi1mSHFiTVpRNWhfLTZfdUdNRWZSc2JXSFI3c1ZYNHNTVm5wZWRn?oc=5",
+  "summary": "",
+  "published": "2025-09-29",
+  "first_seen": "2026-11-28T23:42:00+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "6571a9f61c68",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "NRM SG Todwong, Ethiopia Envoy Etsegenet Discuss Trade And Cultural Exchanges - UG Diplomat",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMndCaVlrbzNUSVpROHVIQ0RSd05LT1hmNXVaRFBLeGw2alYxajFzMjYtaUdfWVFiZmp6aUN6X2NhRzdMcFYwMkFydFhWSzZaek1vY2Z3SmFUTXJKTjdYQWJqWGU4ZjRmRklBT2NscXMtaUc3MTYxSjJFekZXNXJWZzVacV94bmJjUUdyWkhYbGx5VkUyeU80bE9acUhPMGFXamc?oc=5",
+  "summary": "",
+  "published": "2025-04-15",
+  "first_seen": "2026-11-28T23:42:00+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "a21ced6ecc53",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +62,8 @@
   "published": "2026-11-28",
   "first_seen": "2026-11-28T16:55:02+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "f4c88462b7af",
@@ -23,7 +76,8 @@
   "published": "2026-11-28",
   "first_seen": "2026-11-28T16:55:02+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "a73a6de72d23",
@@ -36,7 +90,8 @@
   "published": "2026-11-28",
   "first_seen": "2026-11-28T16:55:02+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "9a3822486ae8",
@@ -49,7 +104,8 @@
   "published": "2025-09-29",
   "first_seen": "2026-11-28T16:55:02+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "b1d6fc91ced0",

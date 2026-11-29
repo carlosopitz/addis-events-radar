@@ -1,5 +1,70 @@
 [
  {
+  "id": "ec2a1200bf9f",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "Have you ever wondered what it really takes to become a successful digital marketer in Addis Ababa?",
+  "url": "https://t.me/LinkUpPremium/5130",
+  "summary": "Have you ever wondered what it really takes to become a successful digital marketer in Addis Ababa? This week on Unfiltered Addis, we're bringing together real questions from people aged 15 to 55 who want to understand the digital marketing industry, its opportunities, and its biggest challenges. Aron Kamil, founder…",
+  "published": "2026-11-29",
+  "first_seen": "2026-11-29T07:30:16+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "31b55ae7a155",
+  "source": "british-council",
+  "channel": "british-council:gnews:1ba389ab",
+  "type": "gnews",
+  "title": "#HAFW: A Dive Into Hub of Africa Addis Fashion Week 2024 - BN Style",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WZERuY0dkUnV4ck54SC1idUNJUENrWGJGZzNPb2lTQnZ3aDRlR2Fhbkx2QnpGYW03RVVCX0NKcFgtV2dOM3BRNEoyc01udUlYQW9DZTJmdjlHZTVpY0hidHBvZk9sUQ?oc=5",
+  "summary": "",
+  "published": "2024-02-13",
+  "first_seen": "2026-11-29T07:30:16+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "1fcc1e38e958",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "KBRI Addis Ababa Terima Pemberitahuan Resmi WNI Korban Ethiopian Airlines - Kabar24",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMXNObzc4c1Jocm1BUVZIWDVrbXBpME9vNEI0X1hlTkE1TUJUT0R0WGRLcXQ5OEJTNDR4ZFJ5aHlfVUZQTHJyRHRsVUJZM25UQ2V1aE1uY2lUc2R3bDdpNTh6UUdsS21MX2tWaWpIQ3pDdHNWSjIyaEI4LUg0UklETmpVdTEtSi1SQnRUZk4wOFZUZzQxdmNlcE5CS2VZeUxEQ0p1bFFCSV83WmczUGYxMm1TZW1McTJZQ0RLVW5NR0NOZw?oc=5",
+  "summary": "",
+  "published": "2019-03-10",
+  "first_seen": "2026-11-29T07:30:16+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "b6d689ebdc3b",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "Eritrea reopens embassy in Ethiopia amid thawing ties - CGTN",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyXzVfVlAwZ0FGSzBRSUl1WXJBWG8tcTBRbDJZRGoyV2VqZXFmMFVrMm1SM1pRRmtEejFHMzhreVBNVlNHYWgyNnVsTmdOWnZONWZTMDFidEdYVnlTVWQzRHdYMnBTZmdBckF6ODFvbm5uMmYzdHJ1TW93?oc=5",
+  "summary": "",
+  "published": "2018-07-20",
+  "first_seen": "2026-11-29T07:30:16+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "7568983eb434",
+  "source": "british-council",
+  "channel": "british-council:gnews:1ba389ab",
+  "type": "gnews",
+  "title": "Remembrance Sunday Service in Ethiopia - GOV.UK",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmQklWNlVZUEQ4Y3BHRU1FVXVtWlpDejJlTTZfZkNhdzNKOElvM3RCZ2RkQVVCaWpNTWVGdzJES0RCQkZqazR6c3loZXpHRUVFYUdKc0JqV0hlS2Z0YjNKbXBTaG9sYzlkRUg2SDNLZFI4MkRYNmVlczE3WmtzQQ?oc=5",
+  "summary": "",
+  "published": "2015-10-28",
+  "first_seen": "2026-11-29T07:30:16+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "3bcf3cf06e26",
   "source": "euff",
   "channel": "euff:gnews:e760266e",
@@ -10,7 +75,8 @@
   "published": "2026-09-12",
   "first_seen": "2026-11-28T23:42:00+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "1c7bdfb061f6",
@@ -23,7 +89,8 @@
   "published": "2026-08-21",
   "first_seen": "2026-11-28T23:42:00+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "e5318b381162",
@@ -36,7 +103,8 @@
   "published": "2025-09-29",
   "first_seen": "2026-11-28T23:42:00+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "6571a9f61c68",
@@ -49,7 +117,8 @@
   "published": "2025-04-15",
   "first_seen": "2026-11-28T23:42:00+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "a21ced6ecc53",

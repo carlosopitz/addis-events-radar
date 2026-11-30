@@ -1,5 +1,70 @@
 [
  {
+  "id": "56448b3ee897",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "Gast Cinema Nov 30 - Dec 02 2026 Schedule",
+  "url": "https://t.me/gastcinema/4921",
+  "summary": "Gast Cinema Nov 30 - Dec 02 2026 Schedule",
+  "published": "2026-11-29",
+  "first_seen": "2026-11-30T00:19:52+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "a729abcd53f0",
+  "source": "euff",
+  "channel": "euff:gnews:e760266e",
+  "type": "gnews",
+  "title": "Human ancestor Lucy gets first European showing in Prague - myRepublica",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaFpCZnNxaTZTYUNiRGJCdUNuSXFsYkN3UlNZUTZSb2JqUV95dVNSc0wyNXROeHFtZU9Zci1Zd2pkZGp6YVVQS0xKNk9VTGpzbTU2U0JnOGhfMHc4NnRHZVdUQkdhQ2U0amxHYUpiTWtNTmkxenFoQko5YWc3NzhiclE2SFZ3X195NGF2bzNEMnFkQzkyUExIZUY4alJ6RWVtUVRleDBMcVd3NjNVdW5aQTdR?oc=5",
+  "summary": "",
+  "published": "2025-08-25",
+  "first_seen": "2026-11-30T00:19:52+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "7c0df4367240",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Pakistan, Rwanda agree to build mutually beneficial partnership, exploit growth potential - Pakistan Today",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQmpyalBwX0RLZE5CZk82amVkSDhjOFJ2al9aZjlBTEpJN1B3QlJnNWtQdEpwbjlDMXg5LXBSQ3Z5ZkJjRHlsamVqVTRJZ3Q3U0RzSVRfNG9lWWZLTktYeWxiczRsZE1MOGM0NjNoNEFzSFNVSzQ3aTRtTjJZdzd5Sng0STdRMVVxNmlLRTh1YUxGVUVoUml2Q0x5dXBOVmFqWEV1c0ZHNFZYV0I3UTA1d2ppN3Zia3AtQ1pXUTFabnptOFQ2aTQ1cmJtcw?oc=5",
+  "summary": "",
+  "published": "2025-04-21",
+  "first_seen": "2026-11-30T00:19:52+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "17cccee18880",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:ce1dd9ce",
+  "type": "gnews",
+  "title": "Nicaragua y Etiopía celebran el legado de Sandino y Rubén Darío - La Nueva Radio YA",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmw2cjhkYmltcjFWZXcxZG14NEpxUzdhVTV0Q2x3aGpVazUzdTlCZ0M0NXRyd3d3MDVRNHZicEo2dmJ2N2tIbVBONmMyUkFoOFJGaGlYYU9YVWN4QXpyWU9UekhJY0l2ZjZOTjhkWlVRZHZPZWlMb0I5SzYwLV9VYjNUY0V0VS13em9wUzhQTGVIRUE5OHJqTUtNWU1MdjQ?oc=5",
+  "summary": "",
+  "published": "2024-02-29",
+  "first_seen": "2026-11-30T00:19:52+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "3985496b81d4",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:df022b44",
+  "type": "gnews",
+  "title": "Attack on UAE embassy Addis Ababa foiled, says Ethiopian Intelligence - Borkena",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdy1uMVVJYnppWVoxTU5ib3o1b3ZQSnpZZElmMUZRT2hHUklqQVFRT2ZrUXVORWhnT0l3VWpmYVhJcGZXVndRSmk5Z1BGa1VYaVFSUGpYYmVKc1hyQWhZUVcxWkxEbDlfcjBkcEdvWi1wamNfYngyeURPaGhxYl9VczFvekVTLWhGb3RYWkdUQ184YzA?oc=5",
+  "summary": "",
+  "published": "2021-02-03",
+  "first_seen": "2026-11-30T00:19:52+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "f0e733c617d6",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +75,8 @@
   "published": "2026-11-29",
   "first_seen": "2026-11-29T16:57:38+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "030ba3d7377b",
@@ -23,7 +89,8 @@
   "published": "2026-11-29",
   "first_seen": "2026-11-29T16:57:38+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "97507fa81f0c",
@@ -36,7 +103,8 @@
   "published": "2026-11-25",
   "first_seen": "2026-11-29T16:57:38+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "16c93f533ffd",
@@ -49,7 +117,8 @@
   "published": "2026-01-12",
   "first_seen": "2026-11-29T16:57:38+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "0ac79050548f",
@@ -62,7 +131,8 @@
   "published": "2025-11-20",
   "first_seen": "2026-11-29T16:57:38+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "efeae260157d",
@@ -75,7 +145,8 @@
   "published": "2024-11-08",
   "first_seen": "2026-11-29T16:57:38+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "094009a856cc",
@@ -88,7 +159,8 @@
   "published": "2024-05-29",
   "first_seen": "2026-11-29T16:57:38+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "b68c51eb1748",
@@ -101,7 +173,8 @@
   "published": "2023-05-01",
   "first_seen": "2026-11-29T16:57:38+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "e6b2ffce3556",
@@ -114,7 +187,8 @@
   "published": "2022-10-13",
   "first_seen": "2026-11-29T16:57:38+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "4e0ccf8bfdbe",
@@ -127,7 +201,8 @@
   "published": "2020-08-15",
   "first_seen": "2026-11-29T16:57:38+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "7cffe63464b0",
@@ -140,7 +215,8 @@
   "published": "2019-10-24",
   "first_seen": "2026-11-29T16:57:38+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "ea69f375ff62",
@@ -153,7 +229,8 @@
   "published": "2019-04-15",
   "first_seen": "2026-11-29T16:57:38+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "ec2a1200bf9f",

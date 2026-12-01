@@ -1,5 +1,70 @@
 [
  {
+  "id": "3daeea347160",
+  "source": "alliance",
+  "channel": "alliance:web:ade5dbaa",
+  "type": "web",
+  "title": "Alliance Ethio-Française: page was updated",
+  "url": "https://allianceaddis.org/up-coming-events/",
+  "summary": "The monitored page changed; open it to see what is new.",
+  "published": "2026-12-01",
+  "first_seen": "2026-12-01T02:11:23+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "1d493c0a123c",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Red Door is hosting a Lantern Painting Session titled Paint On on Saturday, 05 December 2026 starting at 2:00 PM.",
+  "url": "https://t.me/LinkUpAddis/13469",
+  "summary": "Red Door is hosting a Lantern Painting Session titled Paint On on Saturday, 05 December 2026 starting at 2:00 PM. TIckets to the event are ETB 3000 per person with the activities and a kombucha included. Event Location: https://maps.app.goo.gl/s52jDbvVsN33HxtN9?g_st=ic Feel a quick survey to tell us what type of…",
+  "published": "2026-11-30",
+  "first_seen": "2026-12-01T02:11:23+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "e5f186237a30",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Partner Content 4 DAYS LEFT!",
+  "url": "https://t.me/LinkUpAddis/13470",
+  "summary": "Partner Content 4 DAYS LEFT! Get ready for Festive Wedding Expo 2026! Discover wedding inspiration and connect with top vendors. Date: December 4–6, 2026 Location :Addis International Convention Center (AICC) Free visitor registration: www.events.systemelement.net/e/festiveweddingexpo For more information: +251 966…",
+  "published": "2026-11-30",
+  "first_seen": "2026-12-01T02:11:23+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "9c67ac18e4fe",
+  "source": "mexico",
+  "channel": "mexico:gnews:3a698341",
+  "type": "gnews",
+  "title": "México manda a Senado nombramiento de embajador ante EEUU - El Diario NY",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaHVwRFVQSWtDOThWcDV4ekl4aXBmMjFPN0xkLVpEdF9HM2VaVUJ3c21NRU1HYjNTMVFjanZES3UyWTlZTDFqMWRJMWZPYVJjcllEYUhIMkdXRlN3R0tBZDladzc0NTlRcjJWeDgzbWFvYV8tbVFYS0ZZTnJTUGNCT24wYVhqT0QtWmNMczAycmxhaEdudkp6WUE3Q3B4ckkzNXc?oc=5",
+  "summary": "",
+  "published": "2016-04-20",
+  "first_seen": "2026-12-01T02:11:23+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "6807918f0e1a",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:df022b44",
+  "type": "gnews",
+  "title": "Welcomed by Foreign Minister, 110 WNI that Evacuated from Yemen Arrive in Jakarta - Sekretariat Kabinet Republik Indonesia",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGk5ZTA0RDcwSFBoQktwZFJrOHNPc2lsRFM5eTgzYkpfWThIamtVZWJsTkRROFRzYjF2TDFjS1AyZTBSUmFjd1JpNF9za21sLWtOTHhSeHVmQVpFM2tqNWhsY1pEaWVjSDlJOV9SZC1lQkpkX3l3cG1UQUdLb1IyOVpzS0lranFScHF2TE1JdHZiT25QMVBpRndfZ3BGZ2MxSW5DUTRBMlk?oc=5",
+  "summary": "",
+  "published": "2015-04-06",
+  "first_seen": "2026-12-01T02:11:23+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "e726bfbc04c7",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +75,8 @@
   "published": "2026-11-30",
   "first_seen": "2026-11-30T11:39:05+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "96be16ace39e",
@@ -23,7 +89,8 @@
   "published": "2026-11-30",
   "first_seen": "2026-11-30T11:39:05+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "9b29577d2ec6",
@@ -36,7 +103,8 @@
   "published": "2026-11-30",
   "first_seen": "2026-11-30T11:39:05+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "45ce5c5eca0c",
@@ -49,7 +117,8 @@
   "published": "2026-11-30",
   "first_seen": "2026-11-30T11:39:05+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "f4e203a55476",
@@ -62,7 +131,8 @@
   "published": "2026-11-30",
   "first_seen": "2026-11-30T11:39:05+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "d6422f5717c0",
@@ -75,7 +145,8 @@
   "published": "2026-11-30",
   "first_seen": "2026-11-30T11:39:05+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "d90f59bcbcd6",
@@ -88,7 +159,8 @@
   "published": "2026-11-30",
   "first_seen": "2026-11-30T11:39:05+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "e02059c5be31",
@@ -101,7 +173,8 @@
   "published": "2026-11-17",
   "first_seen": "2026-11-30T11:39:05+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "9a76f66f714b",
@@ -114,7 +187,8 @@
   "published": "2026-05-13",
   "first_seen": "2026-11-30T11:39:05+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "1a0dae942a39",
@@ -127,7 +201,8 @@
   "published": "2024-07-26",
   "first_seen": "2026-11-30T11:39:05+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "aec7c8c77a07",
@@ -140,7 +215,8 @@
   "published": "2019-03-11",
   "first_seen": "2026-11-30T11:39:05+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "bb9bac917829",
@@ -153,7 +229,8 @@
   "published": "2015-03-02",
   "first_seen": "2026-11-30T11:39:05+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "56448b3ee897",

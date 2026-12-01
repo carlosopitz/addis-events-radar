@@ -1,5 +1,96 @@
 [
  {
+  "id": "d20cd5ed24c8",
+  "source": "iic",
+  "channel": "iic:web:3cabcd82",
+  "type": "web",
+  "title": "Presentation of Antonella Loliva’s book on the Italian community in Ethiopia between 1941 and 1975",
+  "url": "https://iicaddisabeba.esteri.it/en/gli_eventi/calendario/presentation-of-antonella-lolivas-book-on-the-italian-community-in-ethiopia-between-1941-and-1975/",
+  "summary": "Enter search filters On going Mon Oct 05 2026 Tue Dec 01 2026 Contemporary Art Day 2026 – “Geographies of Contemporaneity” Contemporary Day – Italian Contemporary Art is curated by AMACI – Association of Italian Contemporary Art Museums and supported by the Directorate-General for Contemporary Creativity of the…",
+  "published": "2026-12-03",
+  "first_seen": "2026-12-01T19:21:45+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "e712d8ccebed",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "Here three articles from our November coverage worth retruning to.",
+  "url": "https://t.me/LinkUpPremium/5134",
+  "summary": "Here three articles from our November coverage worth retruning to. Just go to https://linkupaddis.com to enjoy these goodreads. @linkuppremium",
+  "published": "2026-12-01",
+  "first_seen": "2026-12-01T19:21:45+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "2f22dd57bfd4",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "Ethiopia’s inflation rate has dropped from over 30% to 14.6%, yet many households say their money still doesn’t go as far as it used to.",
+  "url": "https://t.me/LinkUpPremium/5133",
+  "summary": "Ethiopia’s inflation rate has dropped from over 30% to 14.6%, yet many households say their money still doesn’t go as far as it used to. So what does the falling number actually mean, and why aren’t people feeling the difference? Read more:…",
+  "published": "2026-12-01",
+  "first_seen": "2026-12-01T19:21:45+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "d7b469379841",
+  "source": "finland",
+  "channel": "finland:web:ac318fa4",
+  "type": "web",
+  "title": "Expert group presents report on strengthening Finland’s position in the age of AI to Foreign Minister Valtonen",
+  "url": "https://finlandabroad.fi/web/eth/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/asiantuntijaryhma-luovutti-ulkoministeri-valtoselle-raporttinsa-suomen-aseman-vahvistamiseksi-tekoalyn-aikakaudella/35732",
+  "summary": "30.11.2026 A group of independent experts handed over its report on the foreign and security policy implications of AI to Minister for Foreign Affairs Elina Valtonen on 30 November. The report examines how Finland’s AI capabilities and resources will shape its global and geopolitical position. Press releases Ministry…",
+  "published": "2026-11-30",
+  "first_seen": "2026-12-01T19:21:45+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "fa8a0c199135",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Foreign Missions in Addis Ababa Join Ethiopia in Welcoming 2019 with Wishes of Peace, Prosperity and Hope - Fana Media Corporation S.C",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWHB3Z2JEQU5aYng1eGp2WElNS1M2aUZIRHdYQnFDaWo1NVpNbzlrU3ZGX0k1MkZHUEFfaG1idDJYX2phUmFOSGQtYVVVRTVsY085WXg3b0pfWUg0UTRoVmVSV2hUTzg4eG5QMUN2dzVlSTI2OXZrZVNQOFU0d1M4ekczQlg1aXNSQ1pzQV9DdmNTS3dodE1tQTJXWWcyQW1Rc1luT3lfRnlpMmJGRk5pN3Zra3hNakRELXh3ZmNnWHRxSnZJRTNHaGJhNmRub3QxWGc?oc=5",
+  "summary": "",
+  "published": "2026-09-11",
+  "first_seen": "2026-12-01T19:21:45+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "3878f555a254",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "News: #Ethiopian, #Moroccan envoys in #Pakistan discuss regional cooperation Ethiopia’s Ambassador to Pakistan, Oumer H. Oba (PhD), held talks with Morocco’s Ambassador Mohammed Karmoune, the Dean of the African…",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWHRMZGhDdGJJSXlTOVlyTmVBLXdqNkdpUUExMXNacGRyREk0eURrcG9rbjBucUxna3B3NGJwN25GRlNVUzdlcHpaWU11clhUUm9GemVQSjc5cjE3ckxmOGF1R000MGg1WHFDQVVKSjlvM05vRjZMUFZSR01QdENzNmk2cmNRc2hteWh0Y3FxQU9KckdaOWhzbGx5UmRBR0p2b2FOdWk1bTdtaHVnVmtwVGF5Z3BtdnBBSDdvZWJ5Q0xBXzVuVkl2bjFva2lteXZVWHdsdVB4ay1rYVNURnV4OA?oc=5",
+  "summary": "",
+  "published": "2025-12-31",
+  "first_seen": "2026-12-01T19:21:45+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "0502a760b1f0",
+  "source": "malaysia",
+  "channel": "malaysia:gnews:151434cc",
+  "type": "gnews",
+  "title": "Ethiopian PM personally receives and drives Anwar as historic visit begins - Malay Mail",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZlRqODRhb3lwZ0lmd1VuLXg5WDMwa3RWLUJsRXNJbWdaWU5LY2hSY0Y1M2JJdUlaZXNDVlY4MkRGSWpkOW91RXhtaTZhQkxZRWtTREg0MWpqTUdhdlhWeHlqazhKMjBBdWRBbDl3ZHRQSHZGLWRjb3c0NmgxRnczdDJHUzZTTU1aTVRUVHN5TWV6VThJY0hMSm0yNThVMmZXSU5nME9NYXBYNDRhTFg1SFdURVNaMmw0SWw5cnNGcXZxWDJNM1NtdWVLRTnSAdIBQVVfeXFMUDl4R0JaVFFTc2tBNFc5eWVRaWxtV25BdkpRc0tCMnljQUVsbENoTXZhYnZRcEJZQlQzWEZack5iblB1U1VMTTljcmVNR1htU05RSjZWMFlyZ2VSUWVSdW5KUjJZSzNNMGR3bWFxTWNRVC11NllOVVdBdWc0ekY4dFhBcUtBOG1pSjd2UEI5RmpERjc3WkJkOWpnQkpLb3NuYUx0RnZNb2w5akdOQnVmVVhKdldQcG1iNU9wRmZIRzZPcHpCVks1RjkyOWpPbHdfNE13?oc=5",
+  "summary": "",
+  "published": "2025-11-19",
+  "first_seen": "2026-12-01T19:21:45+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "3daeea347160",
   "source": "alliance",
   "channel": "alliance:web:ade5dbaa",
@@ -10,7 +101,8 @@
   "published": "2026-12-01",
   "first_seen": "2026-12-01T02:11:23+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "1d493c0a123c",
@@ -23,7 +115,8 @@
   "published": "2026-11-30",
   "first_seen": "2026-12-01T02:11:23+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "e5f186237a30",
@@ -36,7 +129,8 @@
   "published": "2026-11-30",
   "first_seen": "2026-12-01T02:11:23+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "9c67ac18e4fe",
@@ -49,7 +143,8 @@
   "published": "2016-04-20",
   "first_seen": "2026-12-01T02:11:23+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "6807918f0e1a",
@@ -62,7 +157,8 @@
   "published": "2015-04-06",
   "first_seen": "2026-12-01T02:11:23+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "e726bfbc04c7",

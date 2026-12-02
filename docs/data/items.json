@@ -1,5 +1,96 @@
 [
  {
+  "id": "3bb68deda9b6",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "🕷️ SPIDER-MAN IS BACK!",
+  "url": "https://t.me/gastcinema/4925",
+  "summary": "🕷️ SPIDER-MAN IS BACK! More action. New scenes. Bigger thrills. 🔥 SPIDER-MAN: BRAND NEW DAY — EXTENDED EDITION 🎬 TOMORROW AT GAST CINEMA! 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 #gast_Cinema #great_moments 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿",
+  "published": "2026-12-02",
+  "first_seen": "2026-12-02T16:09:54+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "6d55f20d2fd9",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:b2b256bb",
+  "type": "gnews",
+  "title": "Book on Italians in Ethiopia Presented in Addis Ababa - ANSA",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZC1FTFZydU1ZeFE3YnEwMXRMYXBFYVhKX1UyOTh5c2lDUEZROS1TSXF4V2RSTTRiODlmLXpveFBOYmdPYThIek1rYTAwNlp5NTdsNUtwZHRTSXVPZmZvZWdKVGNnZFBJTEptM2Z0a0pXRXR6cjF6Z3RiZ3RXa3RxZ0I3elJEb0RBaUxVYk5sdy1jQ1RPel80Yk5YTVV0Z3ZBcmRzbGwyX1I3dU5wem5tbVA0NFd5N3hTN1B5N3dYSFk3eXpXbXprU2lZb25RT05YM3hJQ184UjI2R09lTjVSQ2VzQy1lRmxqOS1wU0Q4aDjSAfYBQVVfeXFMUFhRaTJKbWIyeXRHdGFSUUJURzFsLUwwNmJOa3RmV3o1cnhSaDU4MmxBZUZ0V0hGQzRnNmhwVDg1Z1hNbzRBTllOUllfQnpHN0lMNUpCZmdHa0VPVXJLTjF0MHFxSk5mb2RCd0pfREZEYUx3NXlqVjVGVllRdTlDcGRUa3QxdWdHMDA4aUl5MGJXemNDZ1JwMVJWRkw2Vl94MUs1dXlKMzFtaDRmYlpGYkJxb1gyUnFRWURnSnpxNkZjeVVDZVAtc3p1R1VJa01sOFZGeTVMV2JXVVpRazlhclNZU3I2T1M1SHRuNjBmeGF0X08wc0hn?oc=5",
+  "summary": "",
+  "published": "2026-12-02",
+  "first_seen": "2026-12-02T16:09:54+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "9ac06f92f7a5",
+  "source": "eu-ethiopia",
+  "channel": "eu-ethiopia:gnews:fb936eed",
+  "type": "gnews",
+  "title": "Everything But Arms at 25: Turning Ethiopia’s Preferential EU Market Access into Jobs and Industrial Growth - Ministerstvo zahraničních věcí",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOFFfdXU4M0hWeF9ZTE10S09xLW1mWUtRaEhhN2RPVEo1ckp3cGtfbDRyLWw2RDJTWkw4REpsSkpzYmtSdzZXY2JYWG1nZlU1Wnc3cFpuMW5McC13X0hTZXJjb1ZMcnlGZkhYRDFLRjJIeWtMXzhqenh3Z2ZrdjZlblA1Q3JLMGhUTlN1VEk1aGh1UU9CSVhV?oc=5",
+  "summary": "",
+  "published": "2026-11-27",
+  "first_seen": "2026-12-02T16:09:54+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "f56768090cf3",
+  "source": "eu-ethiopia",
+  "channel": "eu-ethiopia:gnews:fb936eed",
+  "type": "gnews",
+  "title": "EU Commits €20 Million to Green and Digital Trade Across Ethiopia, Djibouti, and Somalia - the afro times",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT3o0Tk9ZUFlXOUhtS3I0VE1GR1dVNzBLTVczZGc5cTBucFBMS0xMYjhCVlo2MkFpZ3JJNkVVckFsVGItNHZIQ0lNcGxRQlljZnJhU0NOSE44d0hGT3RyNEVqTVdMaUZua1FrQTFkRUZyTVU4WEhselF6TDZZaVJlQnVnaw?oc=5",
+  "summary": "",
+  "published": "2026-11-25",
+  "first_seen": "2026-12-02T16:09:54+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "ef2fed899602",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "China FM Wang Yi opens Africa tour with united call for rules-based order - South China Morning Post",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMmRHN0sxQjJNNms4d01rblZWWlJpYXNIV3laLUhkTlZNOWNFck9UeTJTQXRFcnpNYjNCWEZhemtheXk5V0lBWXVadGVrdFZBOHFVYUhLYm5ub1RCempuQ0Z5bF93WVUtWkxmck11OXNYWm1LZTFIY0lqZ2JHYThyLTVlQUZqU05CT0NfMjdWQVpLTTRWYnNxbkJMNml1TnY4LVp6SW93TFJUVFowVU1YZGFLXzJ5aHkzV3JfaTN5a9IBvwFBVV95cUxObndvYVFQQ00xV0Mtd19wUmpJS0ZiRDdjRXlVdlI4SVRMSkVPLWp1UFZ0QnhXNHNjY3pnQXlVYndIVFlFQ3hlX0tkNTlwTzhBQXNVYkVYc3BFc2NsbmJDQTJNU0NpQWtiTUg4bzZmUmxUNFREUklLSW5QTEVZNnN0dXpnRWJHYnVEb2FaWHZIbmJ5YkZGZEs1TTdRNW5FSlFuYll0bUMzbW5WOC1pRjFneFVwX2tfU1BvbFdMejNIVQ?oc=5",
+  "summary": "",
+  "published": "2026-01-09",
+  "first_seen": "2026-12-02T16:09:54+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "4cbc5df405b3",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Indonesia-Ethiopia Gelar Interfaith Dialog 2020, Bahas Isu Keagamaan dan Pendidikan - Kementerian Agama",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObFdYQjJMaER0TVkxbUF1Z0R3TXJjdWhoSkZkak9MM2xvYU9sMUZXNUpqZ0hhTXVUMWFWamY1amdHQWhFbE9rUGFNU3lPYVFVUlN2UTVlOGV3ZVRVV2xYQXpCTWN6REJqRFVlTC1Bai1TdDB1UUJ6T2hGZ0pMb1JneGFuR2R6Y0hFV3BBYk5ENnVSX3VNT2QwTUQ1cmJFOEF0SFNFYmVuSjUzM1Vhd1VkOHRMMmh3cW9lOXB6VGxFRW4?oc=5",
+  "summary": "",
+  "published": "2025-12-02",
+  "first_seen": "2026-12-02T16:09:54+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "11cc1e43c4c1",
+  "source": "usa",
+  "channel": "usa:gnews:63ac1f03",
+  "type": "gnews",
+  "title": "Food Safety Workshop Boosts Growing Industry in Ethiopia - U.S. Embassy in Ethiopia (.gov)",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPelZ6bVlJYjN3ZXFTSUxDSENjTXZIQnBoWnFmek1TUzR3elNDMVJVYlVsRlJKWDY1Nno0a0lKS3BMS1R5NThPN2NuUlZrWVhYejVlZHd2QzB2UlVqYnhPZkJ5YUJ1Szd5Z3R4YjYwVll3VWZPbE1fSFdSZHhRcDF5LVVhT0t3S3QyLXc?oc=5",
+  "summary": "",
+  "published": "2023-10-25",
+  "first_seen": "2026-12-02T16:09:54+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
   "id": "d20cd5ed24c8",
   "source": "iic",
   "channel": "iic:web:3cabcd82",
@@ -10,7 +101,8 @@
   "published": "2026-12-03",
   "first_seen": "2026-12-01T19:21:45+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "e712d8ccebed",
@@ -23,7 +115,8 @@
   "published": "2026-12-01",
   "first_seen": "2026-12-01T19:21:45+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "2f22dd57bfd4",
@@ -36,7 +129,8 @@
   "published": "2026-12-01",
   "first_seen": "2026-12-01T19:21:45+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "d7b469379841",
@@ -49,7 +143,8 @@
   "published": "2026-11-30",
   "first_seen": "2026-12-01T19:21:45+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "fa8a0c199135",
@@ -62,7 +157,8 @@
   "published": "2026-09-11",
   "first_seen": "2026-12-01T19:21:45+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3878f555a254",
@@ -75,7 +171,8 @@
   "published": "2025-12-31",
   "first_seen": "2026-12-01T19:21:45+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "0502a760b1f0",
@@ -88,7 +185,8 @@
   "published": "2025-11-19",
   "first_seen": "2026-12-01T19:21:45+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3daeea347160",

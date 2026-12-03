@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T16:09:54+00:00",
+ "checked": "2026-12-03T18:12:50+00:00",
  "channels": {
   "goethe:telegram:28ca3a29": {
    "source": "goethe",
@@ -10,9 +10,9 @@
    "error": null,
    "found": 17,
    "new": 0,
-   "ms": 689,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 691,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": null,
    "sample": [
     "We’re excited to announce the premiere of Bertolt Brecht’s “The Caucasian Chalk Circle”, adapted into Amharic as “የመጨረሻው ፍርድ”, at Hager Fikir Theater on…",
@@ -31,9 +31,9 @@
    "error": null,
    "found": 0,
    "new": 0,
-   "ms": 2979,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 2120,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-12-01T02:11:23+00:00",
    "sample": []
   },
@@ -44,15 +44,14 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 3,
+   "found": 2,
    "new": 0,
-   "ms": 1516,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 3620,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-12-01T19:21:45+00:00",
    "sample": [
     "Theatrical Costume Exhibition “DRESSING THE IMAGINARY. Italian Ingenuity in Stage Costume Between Africa, the East, and Legend.”",
-    "Presentation of Antonella Loliva’s book on the Italian community in Ethiopia between 1941 and 1975",
     "CILS Examinations – Session of 03.12.2026"
    ]
   },
@@ -65,9 +64,9 @@
    "error": null,
    "found": 2,
    "new": 0,
-   "ms": 1299,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 1770,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": null,
    "sample": [
     "NOTICE OF PUBLIC AUCTION FOR THE SALE OF A SERVICE CAR TOYOTA LAND CRUISER (105) GX10",
@@ -81,18 +80,18 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 43,
+   "found": 10,
    "new": 0,
-   "ms": 683,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 443,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-29T16:57:38+00:00",
    "sample": [
     "British Council Celebrates 85 Years in Ethiopia - Ethio Negari",
-    "85 Years of Connections: The British Council in Ethiopia - Business Traveller",
     "To Build the Capacity of English Language Educators, U.S. Embassy and British Council Train - U.S. Embassy in Ethiopia (.gov)",
     "“We have gone bigger and a lot more accessible” - The Reporter Ethiopia",
-    "British Council Addis Ababa, Ethiopia building - e-architect"
+    "British Council Addis Ababa, Ethiopia building - e-architect",
+    "Creative DNA 3.0 Launches in Ethiopia, Showcasing the Next Wave of Fashion Innovators - Addis Insight"
    ]
   },
   "eu-ethiopia:gnews:fb936eed": {
@@ -102,18 +101,18 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 45,
-   "new": 2,
-   "ms": 714,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
-   "last_new": "2026-12-02T16:09:54+00:00",
+   "found": 46,
+   "new": 1,
+   "ms": 494,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
+   "last_new": "2026-12-03T18:12:50+00:00",
    "sample": [
     "Everything But Arms at 25: Turning Ethiopia’s Preferential EU Market Access into Jobs and Industrial Growth - Ministerstvo zahraničních věcí",
     "Congratulations to the 55 outstanding Ethiopian students who have been awarded the prestigious Erasmus+ Scholarship this year! - European External Action Service (EEAS)",
-    "EU commits €20 million to green and digital trade across Ethiopia, Djibouti and Somalia - Borkena",
     "News: EU joins U.S. in raising concern over Tigray tensions, urges return to Pretoria peace talks - Addis Standard",
-    "EU Delegation Expresses Concern over TPLF's Military Conscription in Tigray Region - ENA English"
+    "EU Delegation Expresses Concern over TPLF's Military Conscription in Tigray Region - ENA English",
+    "Look back at the first EU-Ethiopian Business Forum! - EEAS"
    ]
   },
   "eu-au:gnews:c7187f3a": {
@@ -123,18 +122,18 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 10,
+   "found": 9,
    "new": 0,
-   "ms": 491,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 473,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-26T00:23:16+00:00",
    "sample": [
     "EU Delegation to the African Union Bids Farewell to Head of Administration Gabriela Hartig - European External Action Service (EEAS)",
     "2026 Funded traineeship for young graduates at the EU Delegation to the African Union. - Opportunities For Africans",
     "EU Delegation to the African Union and EU Delegation to Ethiopia hosts a reception to celebrate Europe Day in Addis Ababa - European External Action Service (EEAS)",
-    "EU Delegation to the African Union 2025 Traineeship for young graduates (Funded) - Opportunities For Africans",
-    "Ambassador Javier NIÑO PÉREZ, EU Ambassador to the African Union, presented credentials to African Union Commission Chairperson Moussa FAKI MAHAMAT - European External Action Service (EEAS)"
+    "Ambassador Javier NIÑO PÉREZ, EU Ambassador to the African Union, presented credentials to African Union Commission Chairperson Moussa FAKI MAHAMAT - European External Action Service (EEAS)",
+    "EU Targets Creative Arts In Africa - The Reporter Ethiopia"
    ]
   },
   "euff:gnews:e760266e": {
@@ -145,17 +144,17 @@
    "ok": true,
    "error": null,
    "found": 9,
-   "new": 0,
-   "ms": 415,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
-   "last_new": "2026-11-30T00:19:52+00:00",
+   "new": 1,
+   "ms": 403,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
+   "last_new": "2026-12-03T18:12:50+00:00",
    "sample": [
-    "European Film Festival returns: A celebration of cinema and culture - CapitalEthiopia",
     "African Alumni meets African Union and European Union on Students and Alumni Forum - European External Action Service (EEAS)",
     "EU Head of Delegation to the African Union, Birgitte Markussen, presented credentials to African Union Commission Chairperson Moussa Faki - EEAS",
     "Launch of Horizon Europe Work Programme 2025: Africa Initiative III now open for proposals - European External Action Service (EEAS)",
-    "Tibeb be Adebabay, the annual art festival - CapitalEthiopia"
+    "Human ancestor Lucy gets first European showing in Prague - myRepublica",
+    "EU Film Festival Returns to Addis Ababa with 27+ Films - EtBusinessView"
    ]
   },
   "austria:web:b40810a3": {
@@ -167,9 +166,9 @@
    "error": null,
    "found": 17,
    "new": 0,
-   "ms": 1618,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 2290,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": null,
    "sample": [
     "23.07.2026 – Abschiedsbesuch von Botschafterin Dr. Simone Knapp bei Stellvertretenden Vorsitzenden der AU-Kommission, Selma Malika Haddadi B",
@@ -186,18 +185,18 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 13,
-   "new": 0,
-   "ms": 411,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
-   "last_new": "2026-11-22T23:37:43+00:00",
+   "found": 47,
+   "new": 19,
+   "ms": 464,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
+   "last_new": "2026-12-03T18:12:50+00:00",
    "sample": [
+    "IOM and Germany Mark 10 Years of Supporting Family Reunification through the Family Assistance Programme - IOM Ethiopia",
     "German Diplomat Applauds Addis Ababa’s Rapid Urban Transformation - ENA English",
-    "Germany: a reliable humanitarian partner for Ethiopia : Germany commits additional 50 million Euro for cross-country humanitarian responses - ReliefWeb",
-    "The German Embassy School in Addis Ababa under investigation for ‘illegal transactions’ - The Reporter Ethiopia",
-    "German President visits rock-hewn churches at Lalibela Addis Ababa, January 29, 2019 - German President Frank -Walter Steinmeier today arrived in Lalibela town, Amhara regional state, to visit the rock-hewn churches at…",
-    "German Embassy Funds New School Kitchen to Support Vulnerable Children in Addis Ababa - Fana Media Corporation S.C"
+    "Catch Up With Chargé D’Affairs As Germany, Ethiopia Mark 120 Years Of Diplomatic Ties - The Reporter Ethiopia",
+    "EU, Germany Launch Tax and Customs Project to Support Private Sector Growth in Ethiopia - Fana Media Corporation S.C",
+    "Germany: a reliable humanitarian partner for Ethiopia : Germany commits additional 50 million Euro for cross-country humanitarian responses - ReliefWeb"
    ]
   },
   "france:web:cdef5514": {
@@ -209,9 +208,9 @@
    "error": null,
    "found": 4,
    "new": 0,
-   "ms": 482,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 538,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": null,
    "sample": [
     "Septembre 2026 : la France préside le Conseil de sécurité",
@@ -229,9 +228,9 @@
    "error": null,
    "found": 10,
    "new": 0,
-   "ms": 1042,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 3230,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-25T14:25:40+00:00",
    "sample": [
     "INTERNATIONAL DAY FOR THE ELIMINATION OF VIOLENCE AGAINST WOMEN",
@@ -250,9 +249,9 @@
    "error": null,
    "found": 1,
    "new": 0,
-   "ms": 885,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 961,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": null,
    "sample": [
     "Documentary Dutch private sector in Ethiopia News | 13-02-2025 The Embassy of the Kingdom of The Netherlands made a documentary about the Dutch private sector in Ethiopia on national television (EBS) watched by >15…"
@@ -266,17 +265,17 @@
    "ok": true,
    "error": null,
    "found": 10,
-   "new": 0,
-   "ms": 1339,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
-   "last_new": "2026-12-01T19:21:45+00:00",
+   "new": 1,
+   "ms": 1149,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
+   "last_new": "2026-12-03T18:12:50+00:00",
    "sample": [
+    "Independence Day message from the President of the Republic of Finland Alexander Stubb to Finnish expatriates and Finns abroad on 6 December 2026",
     "Expert group presents report on strengthening Finland’s position in the age of AI to Foreign Minister Valtonen",
     "Additional information on the Government resolution restricting the entry of Russian citizens into Finland",
     "Restrictions placed on entry of Russian athletes into Finland",
-    "Finland contributes to the global transition away from fossil fuels",
-    "Non-resident Ambassador appointed to Djibouti"
+    "Finland contributes to the global transition away from fossil fuels"
    ]
   },
   "ireland:json:81a099da": {
@@ -288,9 +287,9 @@
    "error": null,
    "found": 4,
    "new": 0,
-   "ms": 256,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 665,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-26T21:35:23+00:00",
    "sample": [
     "Speaker Biographies",
@@ -308,9 +307,9 @@
    "error": null,
    "found": 80,
    "new": 0,
-   "ms": 5087,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 3977,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-30T11:39:05+00:00",
    "sample": [
     "Cool Czechia 2026: Young Ethiopian and African Innovators Explore Opportunities for Partnership with Czech Republic",
@@ -329,9 +328,9 @@
    "error": null,
    "found": 6,
    "new": 0,
-   "ms": 913,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 937,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": null,
    "sample": [
     "Wdrożenie systemu ETIAS w 2027 r.",
@@ -350,9 +349,9 @@
    "error": null,
    "found": 10,
    "new": 0,
-   "ms": 3251,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 3189,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": null,
    "sample": [
     "Embassy Holiday Closure Notice",
@@ -371,9 +370,9 @@
    "error": null,
    "found": 20,
    "new": 0,
-   "ms": 236,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 346,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": null,
    "sample": [
     "UK statement on escalation in northern Ethiopia: 24 September",
@@ -392,9 +391,9 @@
    "error": null,
    "found": 4,
    "new": 0,
-   "ms": 366,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 388,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": null,
    "sample": [
     "23. Sep 2026 Controller Position Filled",
@@ -410,12 +409,12 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 29,
+   "found": 30,
    "new": 1,
-   "ms": 411,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
-   "last_new": "2026-12-02T16:09:54+00:00",
+   "ms": 447,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
+   "last_new": "2026-12-03T18:12:50+00:00",
    "sample": [
     "Travel Advisory: Ethiopia – August 27, 2026 - U.S. Embassy in Ethiopia (.gov)",
     "U.S. Embassy Addis Ababa and EAS Host Workshop on Undergraduate Admissions - U.S. Embassy in Ethiopia (.gov)",
@@ -433,9 +432,9 @@
    "error": null,
    "found": 3,
    "new": 0,
-   "ms": 273,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 374,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": null,
    "sample": [
     "Joint Statement on the One Year Anniversary of the Pretoria Cessation of Hostilities Agreement",
@@ -450,18 +449,18 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 18,
-   "new": 0,
+   "found": 19,
+   "new": 1,
    "ms": 399,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
-   "last_new": "2026-12-01T02:11:23+00:00",
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
+   "last_new": "2026-12-03T18:12:50+00:00",
    "sample": [
     "Embajada de México participa con autoridades etíopes y diplomáticos en actividades de reforestación en ETIOPÍA - Gob MX",
-    "Embajada de México en ETIOPÍA realiza eventos gastronómicos para compartir sabores de la cocina mexicana con el mundo - Gob MX",
+    "La Embajada de México en ETIOPÍA asiste a exposición 'The Spaces Africa' con obras de ocho jóvenes artistas del continente - Gob MX",
+    "Mexicana muere en avión que cayó en Etiopía: SRE - El Sol de México",
     "El consulado con el que Noguez y muchos mexicanos soñaban en España - Espacio Méx",
-    "#GRULAC #Etiopía #Cuba - Ministerio de Relaciones Exteriores de Cuba",
-    "Sudán del Sur devuelve a México a un migrante mexicano deportado por Estados Unidos - Telemundo"
+    "#GRULAC #Etiopía #Cuba - Ministerio de Relaciones Exteriores de Cuba"
    ]
   },
   "venezuela:gnews:a440fa52": {
@@ -472,10 +471,10 @@
    "ok": true,
    "error": null,
    "found": 19,
-   "new": 1,
-   "ms": 493,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "new": 0,
+   "ms": 535,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-12-02T16:09:54+00:00",
    "sample": [
     "Myanmar Ambassador signs Condolence Book for Venezuela Earthquake Victims(6-7-2026, Addis Ababa) - နိုင်ငံခြားရေးဝန်ကြီးဌာန",
@@ -492,18 +491,18 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 13,
+   "found": 12,
    "new": 0,
-   "ms": 352,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 314,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-30T00:19:52+00:00",
    "sample": [
-    "Cuba y Venezuela celebran el Día Internacional de la Mujer en Addis Abeba - Ministerio de Relaciones Exteriores de Cuba",
     "Embajada de Cuba en Etiopía rinde tributo a los 32 combatientes cubanos que cayeron durante la agresión militar de Estados Unidos contra la República Bolivariana de Venezuela - Ministerio de Relaciones Exteriores de Cuba",
-    "Desde Etiopía, un homenaje a Venezuela y su Revolución (+Fotos) - Prensa Latina",
     "La Embajada de Cuba en Etiopía acompaña a Venezuela en la conmemoración del 214 aniversario de su Independencia - Ministerio de Relaciones Exteriores de Cuba",
-    "Venezuela recordó en Etiopía 125 años de declaración independentista - Prensa Latina"
+    "Desde Etiopía, un homenaje a Venezuela y su Revolución (+Fotos) - Prensa Latina",
+    "Venezuela recordó en Etiopía 125 años de declaración independentista - Prensa Latina",
+    "Cuba y Venezuela celebran el Día Internacional de la Mujer en Addis Abeba - Ministerio de Relaciones Exteriores de Cuba"
    ]
   },
   "colombia:gnews:d97e2977": {
@@ -513,18 +512,18 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 10,
+   "found": 15,
    "new": 0,
-   "ms": 298,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 342,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-27T22:43:55+00:00",
    "sample": [
     "Colombia llega oficialmente a Etiopia con su nuevo embajador Yeison Arcadio Meneses Copete - Ministerio de Relaciones Exteriores de Colombia",
     "Día de las Velitas en la Embajada de Colombia en Addis Abeba - Ministerio de Relaciones Exteriores de Cuba",
     "Colombia consolida relaciones con África ante foro de alto nivel - Prensa Latina",
-    "Embajadores de Cuba participan en la inauguración de la sede diplomática colombiana en Etiopía - Ministerio de Relaciones Exteriores de Cuba",
-    "Etiopía, en la mira del recorte diplomático colombiano - Identidad Correntina"
+    "De cónsul en París a consejero político del Brexit: él es Juan Duarte Cuadrado, nuevo embajador de España en México - Infobae",
+    "Embajadores de Cuba participan en la inauguración de la sede diplomática colombiana en Etiopía - Ministerio de Relaciones Exteriores de Cuba"
    ]
   },
   "argentina:web:873c0a38": {
@@ -536,9 +535,9 @@
    "error": null,
    "found": 6,
    "new": 0,
-   "ms": 2840,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 2658,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": null,
    "sample": [
     "Sobre la Cuestión Malvinas: Comunicado oficial de la República Argentina Jueves 1 Octubre 2026 La República Argentina rechaza que el Reino Unido caracterice el recurso argentino...",
@@ -557,9 +556,9 @@
    "error": null,
    "found": 10,
    "new": 0,
-   "ms": 524,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 407,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-12-01T02:11:23+00:00",
    "sample": [
     "Addis Ababa - Portal Kemlu",
@@ -576,18 +575,18 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 54,
+   "found": 45,
    "new": 1,
-   "ms": 440,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
-   "last_new": "2026-12-02T16:09:54+00:00",
+   "ms": 424,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
+   "last_new": "2026-12-03T18:12:50+00:00",
    "sample": [
     "Portal Kemlu - Portal Kemlu",
-    "RI kecam Israel diskriminasi WNI pilot penerbangan internasional - ANTARA News Yogyakarta",
-    "Indonesia-Ethiopia perkuat diplomasi budaya di African Jazz Village - ANTARA News",
     "Dubes Al Busyra Basnur Sambut Delegasi Indonesia-Ethiopia Interfaith Dialogue di Wisma KBRI - Kementerian Agama Republik Indonesia",
-    "Ramaikan Hari Ibu, KBRI Addis Ababa Gelar Lomba Masak Nasi Goreng - detikNews"
+    "Ramaikan Hari Ibu, KBRI Addis Ababa Gelar Lomba Masak Nasi Goreng - detikNews",
+    "KBRI Addis Ababa resmikan Institute of Afro-Indonesia (IAI) - ANTARA News",
+    "Kemlu Pastikan 1 WNI Jadi Korban Pesawat Jatuh di Addis Ababa - Voice of America Indonesia"
    ]
   },
   "malaysia:gnews:151434cc": {
@@ -599,9 +598,9 @@
    "error": null,
    "found": 9,
    "new": 0,
-   "ms": 514,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 403,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-12-01T19:21:45+00:00",
    "sample": [
     "Addis Ababa - Ministry of Foreign Affairs Malaysia",
@@ -620,12 +619,12 @@
    "error": null,
    "found": 9,
    "new": 0,
-   "ms": 562,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 347,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-29T16:57:38+00:00",
    "sample": [
-    "Kedutaan Malaysia Terima Kunjungan Delegasi Ethiopia Menjelang Sambutan Enkutatash - bernama",
+    "Kedutaan Malaysia terima kunjungan delegasi Ethiopia menjelang sambutan Enkutatash - Astro Awani",
     "Pembukaan semula Kedutaan Besar Malaysia di Ethiopia perkukuh hubungan dua hala, diplomasi ekonomi - Portal Berita RTM",
     "Kedutaan Malaysia di Addis Ababa kembali beroperasi mulai 23 September - Astro Awani",
     "Anwar tiba di Addis Ababa, Ethiopia bagi mulakan lawatan bersejarah ke Afrika - Harian Metro",
@@ -641,9 +640,9 @@
    "error": null,
    "found": 10,
    "new": 0,
-   "ms": 1742,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 2527,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-27T22:43:55+00:00",
    "sample": [
     "Priorities and Perspectives of Kazakhstan-Ethiopia Trade and Investment Cooperation Discussed in Addis Ababa",
@@ -662,14 +661,14 @@
    "error": null,
    "found": 5,
    "new": 0,
-   "ms": 426,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 340,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-15T01:57:55+00:00",
    "sample": [
-    "Azerbaijan’s Path To Sovereignty And The Global Recognition By Fikir Gilitsi, Political Analyst - The Reporter Ethiopia",
-    "Embassy of Cuba in Ethiopia conveys its condolences to the people and government of Azerbaijan - Ministerio de Relaciones Exteriores de Cuba",
     "30 Years Of Growing Relations - The Reporter Ethiopia",
+    "Embassy of Cuba in Ethiopia conveys its condolences to the people and government of Azerbaijan - Ministerio de Relaciones Exteriores de Cuba",
+    "Azerbaijan’s Path To Sovereignty And The Global Recognition By Fikir Gilitsi, Political Analyst - The Reporter Ethiopia",
     "Azerbaijan Ambassador commends Ethiopia’s advances in digital governance, reaffirms commitment to deepen cooperation - Fana Media Corporation S.C",
     "Zambian citizen wins an Azerbaijan Government Scholarship to study for Bachelor’s Degree in Biology - Mwebantu"
    ]
@@ -681,18 +680,18 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 9,
-   "new": 0,
-   "ms": 315,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
-   "last_new": "2026-12-01T19:21:45+00:00",
+   "found": 50,
+   "new": 4,
+   "ms": 630,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
+   "last_new": "2026-12-03T18:12:50+00:00",
    "sample": [
+    "Diplomatic Community in Addis Ababa Extends Warm Irreecha Greetings to Ethiopians - Fana Media Corporation S.C",
     "Pakistan-Africa Trade Ties Strengthen as “Made in Pakistan” Exhibition Opens in Addis Ababa - ENA English",
+    "Pakistan, African nations launch economic council to take bilateral trade to $15 billion by 2030 - Arab News PK",
     "Pakistan-Africa Trade Development Conference and Exhibition to be Held in Addis Ababa - Ethiopian Business Review",
-    "Addis hosts Pak Africa trade conference - APAnews - Agence de Presse Africaine",
-    "Pakistani Companies Eager to Do Business, Investment in Ethiopia - ENA English",
-    "Ethiopia to Host the 5th Pakistan-Africa Trade Development Conference - Ethiopian Business Review"
+    "Ethiopia: Addis Ababa to Host 5th Pakistan-Africa Trade Development Conference and Product Exhibition in May - 2Merkato.com"
    ]
   },
   "japan:gnews:9529a05b": {
@@ -702,18 +701,18 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 37,
+   "found": 19,
    "new": 0,
-   "ms": 412,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 432,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-28T07:52:29+00:00",
    "sample": [
     "Japan-Funded Smarter Borders Project Concludes, Paving the Way for Scalable Digital Border Solutions Across Africa - IOM Ethiopia",
-    "How Ethiopian students apply for scholarships - Temari.et",
     "Government of Japan Commits Over 1.8 Million USD for Health, Nutrition, and Rehabilitation Activities in Northern Ethiopia - WHO | Regional Office for Africa",
     "Japan Praises Ethiopia’s Electoral Process, Hails Successful 7th General Election - ENA English",
-    "UNESCO launches BRIDGE-Africa in Ethiopia - UNESCO"
+    "UNESCO launches BRIDGE-Africa in Ethiopia - UNESCO",
+    "Japan avails funds to FAO for strengthening climate-resilient agriculture among the conflict-affected communities in Ethiopia - Food and Agriculture Organization"
    ]
   },
   "korea:web:427fe97b": {
@@ -725,9 +724,9 @@
    "error": null,
    "found": 6,
    "new": 0,
-   "ms": 4169,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 3847,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-23T20:16:09+00:00",
    "sample": [
     "Ethiopia Amb. Koo Presents Credentials to President of Ethiopia (Nov. 17) On November 17, Ambassador Koo Hong-seok presented his credentials to H.E. Taye Atske Selassie, President of the Federal Democratic Republic…",
@@ -746,9 +745,9 @@
    "error": null,
    "found": 17,
    "new": 0,
-   "ms": 1566,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 712,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": null,
    "sample": [
     "Ambassador Chen Hai Meets with Adem Farah, General Secretary of Ethiopia's Prosperity Party(2026-06-29)",
@@ -767,9 +766,9 @@
    "error": null,
    "found": 1,
    "new": 0,
-   "ms": 2651,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 2685,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-06T06:50:38+00:00",
    "sample": [
     "Bilateral Market Access Protocol"
@@ -784,16 +783,16 @@
    "error": null,
    "found": 9,
    "new": 0,
-   "ms": 376,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 413,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-19T20:40:51+00:00",
    "sample": [
     "In Photos: Hub of Africa Fashion Week Marks 15 Years in Addis Ababa - Tadias Magazine",
-    "Diplomatic photo exhibition opens in Addis Ababa to support Ethiopian talent - CapitalEthiopia",
-    "Hub of Africa Fashion Week Marks 15 Years of Showcasing African Creativity - CapitalEthiopia",
+    "Diplomatic photo exhibition opens in Addis Ababa to support Ethiopian talent - Capital Newspaper",
     "Women in Ethiopia’s political parties: new perspectives on inclusion and diversity - ISS Africa",
-    "PSY ADDIS - The Reporter Ethiopia"
+    "Hub of Africa Fashion Week Marks 15 Years of Showcasing African Creativity - Capital Newspaper",
+    "Ethiopian Great Run opens 5000 places for young runners - Athletics Illustrated"
    ]
   },
   "hilton:gnews:49449a81": {
@@ -803,11 +802,11 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 6,
+   "found": 10,
    "new": 0,
-   "ms": 423,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 405,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-21T20:32:48+00:00",
    "sample": [
     "EIH Unveils $55 Million Hilton Garden Inn Project in Addis Ababa - Addis Insight",
@@ -824,17 +823,17 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 9,
+   "found": 10,
    "new": 0,
-   "ms": 453,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 374,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-28T23:42:00+00:00",
    "sample": [
     "Irreecha Expo 2017 to be Held at Addis Ababa Exhibition Center - ENA English",
     "#Ethiopia secures over $340m in export deals at ‘Export to #China’ forum Watch - Facebook",
     "ICT Expo Attracts Participants From 45 Countries - The Reporter Ethiopia",
-    "Over 100 firms join Addis Chamber trade fair - CapitalEthiopia",
+    "Chamber calls for government attention over Addis Ababa Exhibition Center - Capital Newspaper",
     "Addis Chamber to Host Int’l Manufacturing & Trade Fair Next Month - Ethiopian Monitor"
    ]
   },
@@ -845,18 +844,18 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 14,
-   "new": 1,
-   "ms": 448,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
-   "last_new": "2026-12-02T16:09:54+00:00",
+   "found": 15,
+   "new": 3,
+   "ms": 510,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
+   "last_new": "2026-12-03T18:12:50+00:00",
    "sample": [
-    "Gast Cinema Nov 21- 22 2026 Schedule",
-    "Gast Cinema Nov 23- 25 2026 Schedule",
     "A little mischief, a little magic, and a whole lot of personality!",
     "Gast Cinema Nov 26- 27 2026 Schedule",
-    "THREE WEEKS UNTIL DOOM."
+    "THREE WEEKS UNTIL DOOM.",
+    "Gast Cinema Nov - 29 2026 Schedule",
+    "Two fan favorites."
    ]
   },
   "the-space:telegram:0b070eb8": {
@@ -868,9 +867,9 @@
    "error": null,
    "found": 5,
    "new": 0,
-   "ms": 577,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 598,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": null,
    "sample": [
     "🎨 Welcome to Our Official Telegram Community!",
@@ -889,9 +888,9 @@
    "error": null,
    "found": 10,
    "new": 0,
-   "ms": 2503,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 2470,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": null,
    "sample": [
     "Copyright and Neighboring Rights Toolkit (TIG & ENG)",
@@ -908,13 +907,15 @@
    "label": "Exhibitions page (flags changes)",
    "ok": true,
    "error": null,
-   "found": 0,
-   "new": 0,
-   "ms": 422,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
-   "last_new": null,
-   "sample": []
+   "found": 1,
+   "new": 1,
+   "ms": 543,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
+   "last_new": "2026-12-03T18:12:50+00:00",
+   "sample": [
+    "Addis Fine Art: page was updated"
+   ]
   },
   "linkup:telegram:4bf32582": {
    "source": "linkup",
@@ -923,18 +924,18 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 10,
-   "new": 0,
-   "ms": 464,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
-   "last_new": "2026-12-01T02:11:23+00:00",
+   "found": 11,
+   "new": 4,
+   "ms": 534,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
+   "last_new": "2026-12-03T18:12:50+00:00",
    "sample": [
-    "Addis Literature Festival is returning on 3-5 December 2026 brnging together authors, writers, readers and creatives.",
-    "Bloom Week Bazaar is taking place at Bole, Nile Source Building from Friday 27 Nov 2026 to Sunday 29 Nov 2026.",
-    "Whether you are into music, excited to explore the vibrant music scene of our good city, or a tech soul who can't get enough of tech updates or a startupper…",
     "Join the unique shopping and socializing experience at LinkUp Bazaar!",
-    "Grab your early bird tickets before they run out!"
+    "Grab your early bird tickets before they run out!",
+    "This month on LinkUp Magazine’s Spotlight section, we feature director and photographer Nahom Mekonnen.",
+    "After a 13-year wait, Rockstar has finally released GTA 6, and it's already rewriting the record books.",
+    "Addis Ababa Science and Technology University (AASTU) is hosting AWS re:Invent Watch and Build Party on 02 December 2026, bringing together hundreds of…"
    ]
   },
   "linkup:telegram:121a3f67": {
@@ -945,17 +946,17 @@
    "ok": true,
    "error": null,
    "found": 17,
-   "new": 0,
-   "ms": 530,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
-   "last_new": "2026-12-01T19:21:45+00:00",
+   "new": 2,
+   "ms": 542,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
+   "last_new": "2026-12-03T18:12:50+00:00",
    "sample": [
-    "Registration to the the annual Ethiopian Family Business Forum (EFBF) by HST in collaboration with the Ethiopian Stock Exchange has kicked off.",
-    "Flipper International School unveils a new brand identity as it strengthens its ties with ADvTECH and expands investment in AI-supported learning and…",
     "Have you ever wondered how people get scammed?",
     "The EatUp section in the November edition of LinkUp Addis Magazine took us to Olive and Bread, and our writer Hasset had a lot to say about it.",
-    "Would you trust a stranger just because of the title in front of his name?"
+    "Would you trust a stranger just because of the title in front of his name?",
+    "Dashen Bank has unveiled “Echoes of Dashen,” a new musical identity created with acclaimed Ethiopian pianist and composer Girma Yifrashewa.",
+    "Remember when the whole family gathered around the television at 8 PM to watch the evening news?"
    ]
   },
   "press-culture:gnews:232c6525": {
@@ -965,18 +966,18 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 22,
+   "found": 43,
    "new": 0,
-   "ms": 559,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "ms": 496,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-11-29T07:30:16+00:00",
    "sample": [
     "Addis Ababa - Portal Kemlu",
     "Addis Standard. . #Ethiopia: #US Embassy in #Addis_Abeba hosts photo exhibition commemorating 120 years of bilateral relations The U.S. Embassy in Addis Abeba has organized a photo exhibition highlighting the…",
-    "U.S. Embassy Addis Ababa Presents: A Visual Journey of 120 Years of Bilateral Relations - U.S. Embassy in Ethiopia (.gov)",
-    "Ethiopia: Invitation to join the Netherlands Pavilion at ALEC 2025, Africa’s largest livestock fair in Addis Ababa - Agroberichten Buitenland",
-    "Sahrawi Embassy participates in 15th edition of Ethiopian Chamber of International Trade Exhibition - وكالة الأنباء الصحراوية"
+    "Youth Festival Brings Together 20,000 Youth to Create New Opportunities and Promote Intercultural Understanding - U.S. Embassy in Ethiopia (.gov)",
+    "Diplomatic Community in Addis Extends Timket Best Wishes - ENA English",
+    "Ethiopia: Invitation to join the Netherlands Pavilion at ALEC 2025, Africa’s largest livestock fair in Addis Ababa - Agroberichten Buitenland"
    ]
   },
   "press-culture:gnews:b2b256bb": {
@@ -986,18 +987,18 @@
    "label": null,
    "ok": true,
    "error": null,
-   "found": 47,
-   "new": 1,
-   "ms": 572,
-   "checked": "2026-12-02T16:09:54+00:00",
-   "last_ok": "2026-12-02T16:09:54+00:00",
+   "found": 10,
+   "new": 0,
+   "ms": 431,
+   "checked": "2026-12-03T18:12:50+00:00",
+   "last_ok": "2026-12-03T18:12:50+00:00",
    "last_new": "2026-12-02T16:09:54+00:00",
    "sample": [
-    "“Taxi Rimbaud” Exhibition Opens to Strong Interest in Addis Ababa - CapitalEthiopia",
-    "British Council Celebrates 85 Years in Ethiopia - Ethio Negari",
-    "Where Ethiopian Creativity Meets the Future - Shega",
-    "The Caucasian Chalk Circle - Goethe-Institut",
-    "Merid Tafesse to present solo mixed-media exhibition “Refraction” in Addis Ababa - CapitalEthiopia"
+    "“Taxi Rimbaud” Exhibition Opens to Strong Interest in Addis Ababa - Capital Newspaper",
+    "Merid Tafesse to present solo mixed-media exhibition “Refraction” in Addis Ababa - CapitalEthiopia",
+    "Invitation: Exhibition marking Václav Havel’s 80th anniversary of birth - Ministerstvo zahraničních věcí",
+    "[CARTOONING FOR PEACE AND DEMOCRACY] Ethiopia - Cartooning for Peace",
+    "Renowned German Photographercaptures Audiences In Addis - The Reporter Ethiopia"
    ]
   }
  }

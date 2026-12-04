@@ -1,5 +1,70 @@
 [
  {
+  "id": "feb2317417f7",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "How many jobs does it take to make a living in Addis Ababa?",
+  "url": "https://t.me/LinkUpPremium/5140",
+  "summary": "How many jobs does it take to make a living in Addis Ababa? For a growing generation of young Ethiopians, one job is no longer enough or sometimes, even possible. Between unanswered applications, side businesses, freelance gigs, and temporary opportunities, ambition is everywhere, but financial stability remains…",
+  "published": "2026-12-04",
+  "first_seen": "2026-12-04T09:42:25+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "66771c43029c",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:ce1dd9ce",
+  "type": "gnews",
+  "title": "Nicaragua abrió embajada en Etiopía (+Fotos) - Prensa Latina",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVS1paEZqOWtLRFh3bnB1Zmg4QXNONHB0aHVSOW91RWNOY3NNbzc4TUR0T3BGb0ExVEIzbEFhQTl3akh1ZWZfSXJKdkJBczJ1emU1ZkVUZ25FQXRBaUVneEVwQ0Fmd0lOV0FxLXhidzBhMElxYi13SV9ITjQ5WnliZk5B?oc=5",
+  "summary": "",
+  "published": "2024-02-28",
+  "first_seen": "2026-12-04T09:42:25+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "0a8b2cf527aa",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "2020 Election: Nation by nation, the world watches US presidential race between Trump, Biden - ABC7 New York",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVS15MUhQa2lfN21HQkx4ZEwwVUhfc3ZFVHNxMWs1Uklob2czOTlYNjducjhLb3RNbnlYSHlxb2FKeWFvUmc3R3BzTlRTdlRuTEhLQ0FXNDBRYURRZW01TDBQTm4yTkNuN1g3YWVkQy1CQTU0eDYwZ2FCdVJ0eEJDS1JmSXI1TGPSAZQBQVVfeXFMTVFtVThQcHlLVnExSGxMaEU4V2lEWnJUcXFMZHZRVXRDdUVYdjd6U0h6U0xvX2hZZmtWaXMzRTNhaEpEUTlTMksyOHJhbUhIUEprNmRaMlI4S0kyNE1adDA0VFJKOURydTdDa1BGZUs2Ym1CcmJmVjZ5Rk96VnhLU2Mxd2JodFB3b0pieXNXa0FJaGlqYQ?oc=5",
+  "summary": "",
+  "published": "2020-11-03",
+  "first_seen": "2026-12-04T09:42:25+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "f175381211cd",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Masyarakat Indonesia di Ethiopia Gelar Shalat Gaib Untuk BJ Habibie - RM.ID",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcTJVTVNHSzU1Yi1rWXFHXy1aSDEydHRCUVA4cFlxWTE3NlRfSXZQQlBFdkcwMlhXS0N3SG5DaE5ZakhodHhxZEVvdVJnUERPbFJqQ09sWHhkcEItNktyRlVoS2gzNTNpbElaRElCcVJSSmdPamJFVll4SUZxRTlKdF9HQ1RFRHo3Z1ZKbVh2SENubFRZQW1HSHdZX2VBejRtUENkV2pPd1lJX3Bva3lNNXZCYw?oc=5",
+  "summary": "",
+  "published": "2019-09-14",
+  "first_seen": "2026-12-04T09:42:25+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "66e4ba38ccda",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "HUT RI ke 74 di Ethiopia Dihadiri Tokoh Pemuda Setempat - Tempo.co",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNlpabTVLR24yRzJiWFdxRGstT19SVC1YMjV6Zjg5UzNRX2dZQm1XcUF2NnFob1lNZ2x4MVdfUWF2elJOaDdVakxFRWtnbHRTNWlCcHpMNmR0YmpxV3VwZENwQnV6SmI1Qm5hM05WcnkwWDR2eW5ZZmRXSERrZlRjbU9EYS1LSVNqR2FBTGN3RzhXTDcxTW1Ib0ZXS1luUQ?oc=5",
+  "summary": "",
+  "published": "2019-08-18",
+  "first_seen": "2026-12-04T09:42:25+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "2d6183b58efb",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +75,8 @@
   "published": "2026-12-03",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "70fa8d77a53a",
@@ -23,7 +89,8 @@
   "published": "2026-12-03",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "dd8cb1c39758",
@@ -36,7 +103,8 @@
   "published": "2026-12-03",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "a959de59e893",
@@ -49,7 +117,8 @@
   "published": "2026-12-03",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "9f132341a05c",
@@ -62,7 +131,8 @@
   "published": "2026-12-03",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "9a6972e301cd",
@@ -75,7 +145,8 @@
   "published": "2026-12-03",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "c800dfb59975",
@@ -88,7 +159,8 @@
   "published": "2026-12-03",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "988bc53d2f8d",
@@ -101,7 +173,8 @@
   "published": "2026-12-03",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "0c90ae605e78",
@@ -114,7 +187,8 @@
   "published": "2026-12-03",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "8d2000d2e555",
@@ -127,7 +201,8 @@
   "published": "2026-12-02",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "c3820f72912e",
@@ -140,7 +215,8 @@
   "published": "2026-12-02",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "e0910c2e6b55",
@@ -153,7 +229,8 @@
   "published": "2026-11-05",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "5f751e7f4447",
@@ -166,7 +243,8 @@
   "published": "2026-07-20",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "7499903f551a",
@@ -179,7 +257,8 @@
   "published": "2026-07-01",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "fc9f2d8f774d",
@@ -192,7 +271,8 @@
   "published": "2026-07-01",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "1b955426798a",
@@ -205,7 +285,8 @@
   "published": "2026-06-27",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "ea58af051b3b",
@@ -218,7 +299,8 @@
   "published": "2025-11-20",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "a3df9bc55eb6",
@@ -231,7 +313,8 @@
   "published": "2025-11-19",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "9caad8de1613",
@@ -244,7 +327,8 @@
   "published": "2025-10-16",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "ebd17457f3d0",
@@ -257,7 +341,8 @@
   "published": "2025-05-06",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "016e064eb2dc",
@@ -270,7 +355,8 @@
   "published": "2025-03-02",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "397ce6859bd5",
@@ -283,7 +369,8 @@
   "published": "2024-11-29",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "ef3f972c719f",
@@ -296,7 +383,8 @@
   "published": "2024-03-04",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "dcb7f9c1dca6",
@@ -309,7 +397,8 @@
   "published": "2024-01-12",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "ee55754099f1",
@@ -322,7 +411,8 @@
   "published": "2023-05-03",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "2dcdcde64f9e",
@@ -335,7 +425,8 @@
   "published": "2023-03-01",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "fa8d1fc733ce",
@@ -348,7 +439,8 @@
   "published": "2022-01-16",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "f41439590af8",
@@ -361,7 +453,8 @@
   "published": "2021-06-28",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "54fdd7a800ba",
@@ -374,7 +467,8 @@
   "published": "2020-04-30",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "884c4d537747",
@@ -387,7 +481,8 @@
   "published": "2019-06-12",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "a305b236f357",
@@ -400,7 +495,8 @@
   "published": "2019-03-10",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "a41217c6af13",
@@ -413,7 +509,8 @@
   "published": "2019-02-09",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "42cf92f2e8dd",
@@ -426,7 +523,8 @@
   "published": "2017-12-05",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3c2469fc1754",
@@ -439,7 +537,8 @@
   "published": "2017-10-21",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "6239cbc5e2ec",
@@ -452,7 +551,8 @@
   "published": "2016-10-11",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "d029cccc0ee7",
@@ -465,7 +565,8 @@
   "published": "2016-04-08",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "af8d91d22db1",
@@ -478,7 +579,8 @@
   "published": "2014-10-16",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "37afcee645d6",
@@ -491,7 +593,8 @@
   "published": "2012-01-19",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "253248a1354c",
@@ -504,7 +607,8 @@
   "published": "1984-03-13",
   "first_seen": "2026-12-03T18:12:50+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3bb68deda9b6",

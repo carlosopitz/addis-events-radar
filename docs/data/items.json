@@ -1,5 +1,96 @@
 [
  {
+  "id": "a67659b4fcba",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "🔥 ETHIOPIA IS READY FOR DOOMSDAY!",
+  "url": "https://t.me/gastcinema/4931",
+  "summary": "🔥 ETHIOPIA IS READY FOR DOOMSDAY! 🇪🇹 Our first wave of screenings is almost fully booked! Due to overwhelming demand, our SECOND WAVE is coming soon, featuring our brand-new cinema, a massive screen and stunning picture quality! 🎟️ Stay tuned and get ready to book! 💚 BIGGER SCREEN. BIGGER EXPERIENCE. 🇪🇹 🇪🇹 🇪🇹 🇪🇹 🇪🇹…",
+  "published": "2026-12-04",
+  "first_seen": "2026-12-04T19:06:23+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "c4cbd7ea821a",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "The highly anticipated Festive Wedding Expo has kicked off at Addis International Convention Center this morning.",
+  "url": "https://t.me/LinkUpAddis/13475",
+  "summary": "The highly anticipated Festive Wedding Expo has kicked off at Addis International Convention Center this morning. The expo will remain open through the weekend until Sunday evening. Admission to the event is free of charge. @linkupaddis",
+  "published": "2026-12-04",
+  "first_seen": "2026-12-04T19:06:23+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "e923e54e040c",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "Gast Cinema Dec 05 - Dec 06 2026 Schedule",
+  "url": "https://t.me/gastcinema/4933",
+  "summary": "Gast Cinema Dec 05 - Dec 06 2026 Schedule",
+  "published": "2026-12-04",
+  "first_seen": "2026-12-04T19:06:23+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "801cf807073c",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:b2b256bb",
+  "type": "gnews",
+  "title": "Book on Italians in Ethiopia Presented in Addis Ababa - ANSA",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWFFpMkptYjJ5dEd0YVJRQlRHMWwtTDA2Yk5rdGZXejVyeFJoNTgybEFlRnRXSEZDNGc2aHBUODVnWE1vNEFOWU5SWV9Cekc3SUw1SkJmZ0drRU9VcktOMXQwcXFKTmZvZEJ3Sl9ERkRhTHc1eWpWNUZWWVF1OUNwZFRrdDF1Z0cwMDhpSXkwYld6Y0NnUnAxUlZGTDZWX3gxSzV1eUozMW1oNGZiWkZiQnFvWDJScVFZRGdKenE2RmN5VUNlUC1zenVHVUlrTWw4VkZ5NUxXYldVWlFrOWFyU1lTcjZPUzVIdG42MGZ4YXRfTzBzSGfSAfYBQVVfeXFMUFhRaTJKbWIyeXRHdGFSUUJURzFsLUwwNmJOa3RmV3o1cnhSaDU4MmxBZUZ0V0hGQzRnNmhwVDg1Z1hNbzRBTllOUllfQnpHN0lMNUpCZmdHa0VPVXJLTjF0MHFxSk5mb2RCd0pfREZEYUx3NXlqVjVGVllRdTlDcGRUa3QxdWdHMDA4aUl5MGJXemNDZ1JwMVJWRkw2Vl94MUs1dXlKMzFtaDRmYlpGYkJxb1gyUnFRWURnSnpxNkZjeVVDZVAtc3p1R1VJa01sOFZGeTVMV2JXVVpRazlhclNZU3I2T1M1SHRuNjBmeGF0X08wc0hn?oc=5",
+  "summary": "",
+  "published": "2026-12-02",
+  "first_seen": "2026-12-04T19:06:23+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "c1c9052ccc22",
+  "source": "japan",
+  "channel": "japan:gnews:9529a05b",
+  "type": "gnews",
+  "title": "Japan contributes USD 3 Million Financial and Technical Support for the Upcoming 7th General Election - United Nations Development Programme",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN3BNRmg0RHI4clc2TzhfejgzTkw5VUdLQ3Y1b3I5NDhaMFYzVGY1X1RzTmJSMVNGazRVUVVlaFNOcjZXUC15WndqM19fX3VtcjNBak5na1lkWUJVc1lfOE1jR3M4MzhJYV93ZGZDZWFHZHJLdXVNdS1xUm9FVHNMMkVCSWtrTkthM203MXAxTHN3ZnBhaDNqeVZkd3RETzhOc0J0aXBFdGR0M2ZSOXRKanVSY0FkNURyRVcySk9iNEU3MGdGNk9VMHpjNXlSVm1qSTl5aQ?oc=5",
+  "summary": "",
+  "published": "2026-02-05",
+  "first_seen": "2026-12-04T19:06:23+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "28fa068c5c55",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "In Pictures 2 #Ethiopians across the country celebrate Timket (#Epiphany)—recognized by #UNESCO as an intangible cultural heritage of humanity—one of the Ethiopian Orthodox Church’s most sacred festivals, marked by…",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWGxINE9JdE0zRU1IWFZaSW9RbTZiUU81ODhKaTU2b2ZfeXQ0QnR5ME96TUlWSDdsNnFCN2M4TEZ4RzkwUU1HQlhkSk9tblRDNGJZaEpZamVISmV5WTZqSWZxOFo1bm1pMzJKTE93bWl5NnhqbzlrZjlVS2FDOE81X1REcGwtMGpKOGs4VDBlaGZzeGozXy0yTnU2Q1BpVjJITmEyRml3SW9wdmt1eFpEZzNjbmk1U0Q1WGZobk1HaV96LUVPZ3h3M1BLQlo1b1dZM0llTGpUZVY1UnVzTmc?oc=5",
+  "summary": "",
+  "published": "2026-01-19",
+  "first_seen": "2026-12-04T19:06:23+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "37b307bad37f",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "25 Warga Indonesia Salat Idul Fitri di Addis Ababa, Ethiopia - Tempo.co",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcE1YMU5JQnNBUEJYTnRSSWtMaFU0allsSWZlTXpydGExRU9qNDlNWTlaUzhWQzZVZElhazBxTEoySU1uSlVtY3RKcmhEV25DT3FzTnlpLXRvRGhwUnI5Y3hVRHI4a3ROaXA1ZlcwdG00bDUwdGVfZEplWkNmTE1oZWR6ZGk5MElpMkhEdkVHZHJjUUwxLU5RdVREM3NqZDBXZWdtbA?oc=5",
+  "summary": "",
+  "published": "2019-06-04",
+  "first_seen": "2026-12-04T19:06:23+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "feb2317417f7",
   "source": "linkup",
   "channel": "linkup:telegram:121a3f67",
@@ -10,7 +101,8 @@
   "published": "2026-12-04",
   "first_seen": "2026-12-04T09:42:25+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "66771c43029c",
@@ -23,7 +115,8 @@
   "published": "2024-02-28",
   "first_seen": "2026-12-04T09:42:25+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "0a8b2cf527aa",
@@ -36,7 +129,8 @@
   "published": "2020-11-03",
   "first_seen": "2026-12-04T09:42:25+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "f175381211cd",
@@ -49,7 +143,8 @@
   "published": "2019-09-14",
   "first_seen": "2026-12-04T09:42:25+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "66e4ba38ccda",
@@ -62,7 +157,8 @@
   "published": "2019-08-18",
   "first_seen": "2026-12-04T09:42:25+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "2d6183b58efb",

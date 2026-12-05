@@ -1,5 +1,135 @@
 [
  {
+  "id": "31d8f85fc2b0",
+  "source": "usa",
+  "channel": "usa:gnews:63ac1f03",
+  "type": "gnews",
+  "title": "#Video_News:- US government renews travel warning for Afar, Amhara, Tigray regions watch - Facebook",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2hDZ3JyV3A0UEVTOEtyRTlaR29XX2R6YTQ5QWNYcTVhd3dYaVEtWUZHTU9pU1JQLVA5TnFfSWs3S0tMVzBmNG5JNE9xQ0xhYjlUakg4bHZWT01PM19zVUZZUkptMVRsanliWjN3Rkg1NzR2Yi1zYk1iRTVFbmI2X0FfQXhIMFRQZjZjWDB1YTAyOGlCMUxhSXZJOWhIamdGR2V2RkZoV2RqLXdrZ2c4YzlyWWtFZ29PX2lFWnB6TW9PQjR4aTBXcXF5TGZFa3JzM2xwUU9CZE5hM1FvSkhN?oc=5",
+  "summary": "",
+  "published": "2026-11-20",
+  "first_seen": "2026-12-05T02:27:43+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "ecc17b006565",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "China-Africa photo exhibition deepens friendship, cultural ties - Global Times",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EanRCWXFTNW9CUTUzbVVidTZqeWJId1NOc2VVWWg5TFlQblh6cXNZdVFDSEVxZHhNODZiTl9ncUVtSUpkS1h3X0d4TU50eXQ0SVFPTlA3YlFndjlhSkd3R2ln?oc=5",
+  "summary": "",
+  "published": "2026-11-13",
+  "first_seen": "2026-12-05T02:27:43+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "6eba3e67952f",
+  "source": "usa",
+  "channel": "usa:gnews:63ac1f03",
+  "type": "gnews",
+  "title": "Secretary Rubio’s Call with Ethiopian Prime Minister Abiy - U.S. Embassy in Ethiopia (.gov)",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNkU5MnNYYkI0VENheFRFZ0NjdFFDbHF5R0JucVBnQTNPZXhOZlhzN0lnblpWb0VodGFaRXNYdWpFU0hrSVhiOW1KTTJXR2dRUmppX0ZQbVV6MmNRVF9CWTVQT1dDX2owQmlkVUxUUmp5VzNEN1ZwTDFvOW5udnFyQjZLNC1aejFFeFBZcA?oc=5",
+  "summary": "",
+  "published": "2026-10-15",
+  "first_seen": "2026-12-05T02:27:43+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "21be8d569c4a",
+  "source": "usa",
+  "channel": "usa:gnews:63ac1f03",
+  "type": "gnews",
+  "title": "US Embassy warns of 'possible long-range attacks' targeting Ethiopian military installations - The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVzhmUHZrdDZzb3JPMXJiMTRnVDJZbVZSY0pJZDN0S2J0cURHMk9QNXVWOHMxWF9TT1l3Ymc0OFlYMFFRMDNSSnplUnZhRENFdHJqQk1BZ2pqWGIwWkFfenBaNXluNXFsenFSWmRCQkF6MWVkdmRvVHdpTG5TLWVOdjdIR29oOXVuVkNHblUyd1JpSGF3aWlYeHBubmJmQ1FZU2lxNDI1MW9qcUVURklkUW1rNnpsVTFJc1RqTEtfcVZ4Z2ZpYV9Dd05NNVU2UXl4TURCWDl6eFdIMXU2RkRxcXRrRHc0VW5Oc3RudTB30gHzAUFVX3lxTE5tM0VPenRjb2poWnJCNENET004SnNyRS0wZHNObkZEV1lER3ByQUFnbWJwY25hcWFJWmhnT2JhM2JWaExjSEp5TnFPRVZ1TWpZLVdBcElKX25KRGI0djJ6ZmFnZmoyQURtUE4zZUpKai12eEtmWE44T2dJMzFMNkR3X3ZEOWxpZkxUNThjblh2dzlKakdfcC11ZXNMNHdOTE9EVXRxbmpkWGtfSGNzQ3d0ejFQUnROdWRncUptc2pJcnUwbTJpTklVbzdrUDJPNV9IRjdfRkhjUElkdEJaY2NjTU9zS0pyNWZiSTJBcGc4dFhVSQ?oc=5",
+  "summary": "",
+  "published": "2026-10-08",
+  "first_seen": "2026-12-05T02:27:43+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "091f14a722ba",
+  "source": "germany",
+  "channel": "germany:gnews:76449341",
+  "type": "gnews",
+  "title": "Total domination. Athletes from #Ethiopia triumphed at the #BerlinMarathon Ethiopian athletes dominated the Berlin Marathon: Milkesa Mengesha won the men's race, while Tigist Ketema took first place among women.…",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMGR5NkstYVMwRmlIcXVQTEZiWGRwWFdFbG5DSzE1bG9EUFIzeXhmMnhsX1Vaei13N1gxUjQxbURjZkJhMkd1MlMyVE9uOVR6emdodWJ1Y3dZdVNrNExLeThBSHFjLXF0OTN0d1dPNFU5dHlCSWV6VXZudjAzbEVQZExTNDJqUUZ3WGlPYzJxZVFRbndFeVVkOERzcG10UUcxWEhhYTY1UE41MTlVM2Y0RWQyQ290cWRwSlQ2WEZCLUU5R0Y4SjZCVmpmWUNJcVN2MUVCZ0VPUVI1b0l0?oc=5",
+  "summary": "",
+  "published": "2024-10-01",
+  "first_seen": "2026-12-05T02:27:43+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "9903d541f58d",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:ce1dd9ce",
+  "type": "gnews",
+  "title": "Celebran en Etiopía legado de Rubén Darío y el General Augusto C. Sandino - El 19 Digital",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVi1rdWFNYnJxbnB2NGNRMnFiZnBicEpSdFFnNi1vYndiSVladTZCcGxRcVl3SktGWGVULU1uLW5lb3VPZUlNbU5GTWRlel9ENU8yeU9UbmNTX1pUUVBibWhRdllpdzIyTmh1REwxRWdzdTFIaG8yV0F4eHo4QzQyVFJWZlVjbWNzYXo1eUliMzJVaE9LNF9LZWpJY19qZFpqMTZ1OElHY1poOFhNZTh1ZDYxUzlTVTNXVUhrOFdRdw?oc=5",
+  "summary": "",
+  "published": "2024-02-29",
+  "first_seen": "2026-12-05T02:27:43+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "df8ae267b3af",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Ethiopia Hadiri KTT Asia Afrika 1955, 6 Tahun Sebelum Hubungan Diplomatik dengan Indonesia Dibuka - SINDOnews Internasional",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRzRicnl3M29pYW1rWVFnTzZlYnhhYXVQUFJFek1ZbzduZzlLaXBnQWYwYkdreGF0bFNPTmoweVMyMkFhVVY0alFjbHUyWDFZT2tVV3JVcDVrbzlKaTBWRHBSYkxFMlEwMlN6b2ZZbjUtdTVNTjZaT3g3ajlyNnV5ZGI3dHBsLXo5WmVZS05DeHpraVVjU0toa3JfV2lsOWZvNHFFZXdmWGNZLUlhelQ0eGp1MmI2b0pKUlRhT0RGUnZrQ2dTcDZCVjFYWnVNQ2VzWEwzSWlzMXJfME8tLTBHaWlPRXlCaVVLOW9IVEpaWdIB9AFBVV95cUxQMjJYcVo0aHpjbWZBajR3R2ZwYU4wWXFpSjk1TlZybWxBRU8tWTRxSjZFSnNsem1sTG1KNkhpMFN0UjhtVkM4cVAtd0c1dzIwdmIxMFlGMlpkaGZTYThvYnpLWXNEYTRTWDQyaVRQeHA1N3ozVFE3bU5weU9wSFNCUUJtcmhtNzB4UjVpQ2ZHc3V2eEpRSXE4MVBGa2R3UVB5VE16a0Z1OWhCY1lGRnNCNkFPT21xWndXQW93bTY1MV8tMVR4aVNkNFZ5ZEdBRFVRaXp0djNhNDNPdHpEenpJM1k0MXMzcFZfeGtJUU40U0M5M1pD?oc=5",
+  "summary": "",
+  "published": "2021-10-03",
+  "first_seen": "2026-12-05T02:27:43+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "bdc507ee9ec2",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Bangkit, Ethiopia Sudah Diperhitungkan di Afrika - RM.ID",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZE13cTRONXdfMk5BWFdRdkhQcm1XMzBZRnRIQnNQYVdQbGtmZFFMalh4TGdETlNYNll2bGtrRVBWQ3JLUTVyMnVfZjBOclRQb3hXQ3VpMjBHX0VSTjJoOVo5M2g1dXNmSFl2WVdHMU1LWERqWW1vcEYxRVdjMFRnYzVCc0g3UFFaT2FYdEtJTkF5THVzRFVJakh3bmpaUWhwSVRxam5FS1F3NnVWQk9DYlFPd1dfWjV3cVkxVVNGeWxWcUpzMmF6aHI5QlBhb3ZXMkRONC1oeU9lUjJLb3V2bFRnVW9HNVhGSi12WjVZbnM0elk2QWI5cV9keGd1dw?oc=5",
+  "summary": "",
+  "published": "2020-06-06",
+  "first_seen": "2026-12-05T02:27:43+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "69d60fb4bde1",
+  "source": "hilton",
+  "channel": "hilton:gnews:49449a81",
+  "type": "gnews",
+  "title": "Teddy Afro new Album inauguration prohibited by government authorities - Borkena",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNkRGbzhHWnZCNENKb1JHa1B1cU5ld3A5OVgyRm5wblRKcDJ0OGFZNkVHbDdVVVd5bUZNd2tsYjlqQXNmTEY4aGl4cjRCclpMZ3l4RnlzZ3poMUhpT2xjbXd5YUQwNnZkVzBSSEVjVVpuM3FIeUJscHZFM2hVN2FhenFTUGlCSERLaXlqcmFtRUJWSVAyNXlWTGQ1OWt6QQ?oc=5",
+  "summary": "",
+  "published": "2017-09-03",
+  "first_seen": "2026-12-05T02:27:43+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "370aa9b4f778",
+  "source": "germany",
+  "channel": "germany:gnews:76449341",
+  "type": "gnews",
+  "title": "Germany to help move Eritrean refugees - The New Humanitarian",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ2R0cmpJbklIcXFFWmUwMlo2c3AzbGNwOVE5V2YtRFdQRVZxb2ZwVjhEeTZMejEydHl6S1dZUEVJWXQ1Ql9YZHBlWTVMdmh5YkxKSHlfUGxiX2VwYzc5Y1lJazZpWC1qMllucGdJN2NhWnpBbkdqazBKbFVVV2Z5ak1TR2F0VjQ4ZzRzaDMzWQ?oc=5",
+  "summary": "",
+  "published": "2003-09-01",
+  "first_seen": "2026-12-05T02:27:43+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "a67659b4fcba",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +140,8 @@
   "published": "2026-12-04",
   "first_seen": "2026-12-04T19:06:23+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "c4cbd7ea821a",
@@ -23,7 +154,8 @@
   "published": "2026-12-04",
   "first_seen": "2026-12-04T19:06:23+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "e923e54e040c",
@@ -36,7 +168,8 @@
   "published": "2026-12-04",
   "first_seen": "2026-12-04T19:06:23+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "801cf807073c",
@@ -49,7 +182,8 @@
   "published": "2026-12-02",
   "first_seen": "2026-12-04T19:06:23+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "c1c9052ccc22",
@@ -62,7 +196,8 @@
   "published": "2026-02-05",
   "first_seen": "2026-12-04T19:06:23+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "28fa068c5c55",
@@ -75,7 +210,8 @@
   "published": "2026-01-19",
   "first_seen": "2026-12-04T19:06:23+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "37b307bad37f",
@@ -88,7 +224,8 @@
   "published": "2019-06-04",
   "first_seen": "2026-12-04T19:06:23+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "feb2317417f7",

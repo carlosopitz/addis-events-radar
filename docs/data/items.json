@@ -1,5 +1,70 @@
 [
  {
+  "id": "08ac698d9d45",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "What does it take to turn weddings into an industry of their own?",
+  "url": "https://t.me/LinkUpPremium/5142",
+  "summary": "What does it take to turn weddings into an industry of their own? The Festive Wedding Expo 2026 is bringing together over 200 vendors to explore just that. Read More: https://www.linkupaddis.com/article/604?source=telegram&utm_source=telegram&utm_medium=social&utm_campaign=share @linkuppremium",
+  "published": "2026-12-05",
+  "first_seen": "2026-12-05T21:54:39+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "746d0725e5e5",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Alupo Wears Ethiopia’s “Habesha Kemis” as She Lands in Addis for UN Summit - UG Diplomat",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZTRPYkZScUVUNUlMTS1fOTFicWNIdC1DU2cxU3c0WXBTNEl6OWFhZWdjX1V6eDI5M3JtcGtSWkowNy1ibmozTkg3dnlvTVJjQlVKdjh0eEI5Z3plQ242dTFZalVWNGFqU2xwRWpiOTkxb2trM2xQNVAtdGVIWUY4MHBWYUp1Y1pZb0NkZ091cnlwYzV1WUFVTzU0MA?oc=5",
+  "summary": "",
+  "published": "2025-07-26",
+  "first_seen": "2026-12-05T21:54:39+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "539ff3e8b032",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Alumni Beasiswa RI Ikut Salat Idulfitri 2024 di KBRI Addis Ababa - SINDOnews Internasional",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbEZmMlAyekw5ZWp0MEdHVkZLR21ON1RJeU9yay1XRHZnSl9JbGRJSW9FOWI5OFozdUhMUHVNUGVXTHJYN0F4SEtlRXNYbkIxdzVtNU4wQ2VrOUkwT2I2UmZLMHhlNF9xRkhQTkJ2MlFoOWVFbWJMMHlNLV9ySGFFeE8xOTI4eWFLQWU3bFRrUWNOd0lOc1UwOFJWdXNnV2RTalI2d0tPZWsyRmFoaG92cnl6RVNhTndmU2JEcjlDcVo1bWx4V0HSAcsBQVVfeXFMTmlucnUycEEzR1RzZ243ZnJfVXFiVTEyRnUtalhxa0dKWTFJVjU5NUR3cjJ2dDR1X3JWVlIwZF96LWJWS0I4b2dCdDBiVUR0WWkzYTd4Q0tpR1lNMUkyN0oybHVVaXdCaURHaGFuQWhuenRiVkpObE9IUDJSWTAtU0d0SHhvYVR1bXJLeGJtN0hVNEJNRlo2dTlDNmY5UUJILThubnlld2ptVWZRN0N0dWVCaWJTUnFfbUIzMVYyUEk4QmhHejV4VkdWV0E?oc=5",
+  "summary": "",
+  "published": "2024-04-11",
+  "first_seen": "2026-12-05T21:54:39+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "1b035faa3dc8",
+  "source": "british-council",
+  "channel": "british-council:gnews:1ba389ab",
+  "type": "gnews",
+  "title": "Social Enterprise World Forum 2019: apply now for £1k bursaries for Ethiopia trip - Pioneers Post",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeFFhUDRFMThreVdnWHFGNFVaS0VSNlIzU3JyNGx3NlY3ZE9ET1Nocm5Nd2Z0VHRoOTZ0TV90X3AtX3V0NkM5ZWstSzc3RHRKY3FIM2o3bFVlUzhDN25CX0g0NkVfZUVWRmxGajNoRnNPamo0NjFNaDZQR09CV3o4c1I4Q05pZjBMOTJrQndUTEJOOElVNTlBam5WUnVVOGtpZ3RXVWc1TkNDbU1fSHJmUWtjT1hRYTRiaU9jVA?oc=5",
+  "summary": "",
+  "published": "2019-06-06",
+  "first_seen": "2026-12-05T21:54:39+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "a3aaad42fc9f",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Ethiopia reopens embassy in Eritrea amid thaw in ties - Al Jazeera",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQmQ2b2xPeUtWM0xpenFyWGlkQ2JFUHpmTWp2TkRpRDhwbzhlUzZaU2c2ckhvUF9kY2NoM2NyZFR4VFRYdnd2Um04WFRYcEJlMkprSXVCRGhHSGFYclIzVG0zdDRfVzk5U0hZUHFJSTcwbVdOX25JbGs0UTVVejNfTGYtRWNyN01ONTZlYkx2aGV3ZU02NVJYTNIBngFBVV95cUxOa0tNbURrd2V2VzFmeVcwQVVoelhmbkhpc212c0JEVms0WlNDRXhXRXpXcnBtb09RVG42VFd0dFBRTnFheXJzYTY3TmN5bElHSmlRemhIZDdlV0x6ekF1MjJnRVF3NVRtNDk5SnBmS0l6SDhfdnZZRGFzV2NKS1o3a2dIUlBya2V2Mlh0Z3REc0kyUmlLbHh1NDExZVZiUQ?oc=5",
+  "summary": "",
+  "published": "2018-09-06",
+  "first_seen": "2026-12-05T21:54:39+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "449a10be5d3b",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +75,8 @@
   "published": "2026-12-05",
   "first_seen": "2026-12-05T13:23:22+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "31d8f85fc2b0",

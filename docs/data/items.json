@@ -1,5 +1,18 @@
 [
  {
+  "id": "449a10be5d3b",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "🔥 12 DAYS UNTIL DOOMSDAY!",
+  "url": "https://t.me/gastcinema/4935",
+  "summary": "🔥 12 DAYS UNTIL DOOMSDAY! The countdown is getting closer. The excitement is getting bigger. Marvel Studios’ AVENGERS: DOOMSDAY arrives at GAST CINEMA on December 17! 🍿 Buy Your Tickets Now 🍿 https://getus.cnetcommerce.com/ 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 #gast_Cinema #Great_moments 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿",
+  "published": "2026-12-05",
+  "first_seen": "2026-12-05T13:23:22+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
   "id": "31d8f85fc2b0",
   "source": "usa",
   "channel": "usa:gnews:63ac1f03",
@@ -10,7 +23,8 @@
   "published": "2026-11-20",
   "first_seen": "2026-12-05T02:27:43+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "ecc17b006565",
@@ -23,7 +37,8 @@
   "published": "2026-11-13",
   "first_seen": "2026-12-05T02:27:43+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "6eba3e67952f",
@@ -36,7 +51,8 @@
   "published": "2026-10-15",
   "first_seen": "2026-12-05T02:27:43+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "21be8d569c4a",
@@ -49,7 +65,8 @@
   "published": "2026-10-08",
   "first_seen": "2026-12-05T02:27:43+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "091f14a722ba",
@@ -62,7 +79,8 @@
   "published": "2024-10-01",
   "first_seen": "2026-12-05T02:27:43+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "9903d541f58d",
@@ -75,7 +93,8 @@
   "published": "2024-02-29",
   "first_seen": "2026-12-05T02:27:43+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "df8ae267b3af",
@@ -88,7 +107,8 @@
   "published": "2021-10-03",
   "first_seen": "2026-12-05T02:27:43+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "bdc507ee9ec2",
@@ -101,7 +121,8 @@
   "published": "2020-06-06",
   "first_seen": "2026-12-05T02:27:43+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "69d60fb4bde1",
@@ -114,7 +135,8 @@
   "published": "2017-09-03",
   "first_seen": "2026-12-05T02:27:43+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "370aa9b4f778",
@@ -127,7 +149,8 @@
   "published": "2003-09-01",
   "first_seen": "2026-12-05T02:27:43+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "a67659b4fcba",

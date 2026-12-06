@@ -1,5 +1,31 @@
 [
  {
+  "id": "27963e4070f6",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "Gast Cinema Dec 07 - Dec 09 2026 Schedule",
+  "url": "https://t.me/gastcinema/4938",
+  "summary": "Gast Cinema Dec 07 - Dec 09 2026 Schedule",
+  "published": "2026-12-06",
+  "first_seen": "2026-12-06T21:53:54+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "8437d54c2e2b",
+  "source": "mexico",
+  "channel": "mexico:gnews:3a698341",
+  "type": "gnews",
+  "title": "El fracaso olímpico - www.noroeste.com.mx",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLV3ZZVFZBdDB4bnJpTUhhSURXeHZad3ctTlg4a0RuMmVXeVBtRHpYbUdwcm1wMnZ4OEl0aTJFei1GSURxNlpkOXlvd01rMkJLcW02ckpCNlppcW1abFRZZ2lyR25nVFVBdml0R0M3R19CU1QxX2hz0gF8QVVfeXFMUEh6T1BsY2Nybnh4MmdBdnVKMWlKZnNEZlM0b2hCQ3V6NFNqb2ZxVmk4MVdlYVdjd0o3NGJHRC1za3RHS3BYVWpxNkhQQTcycXlsNlNtRnlobm5aVkpXTmlVY2djRmRhWG1QY0VMSHJYTVFNZlpUcnlZSlMyVA?oc=5",
+  "summary": "",
+  "published": "2015-11-06",
+  "first_seen": "2026-12-06T21:53:54+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "11a22d972a82",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +36,8 @@
   "published": "2026-12-06",
   "first_seen": "2026-12-06T13:33:07+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "c8afb966e8c4",
@@ -23,7 +50,8 @@
   "published": "2026-11-09",
   "first_seen": "2026-12-06T13:33:07+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "e0738cbbae63",
@@ -36,7 +64,8 @@
   "published": "2021-09-24",
   "first_seen": "2026-12-06T13:33:07+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3b93dbe4961f",
@@ -49,7 +78,8 @@
   "published": "2019-12-22",
   "first_seen": "2026-12-06T13:33:07+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "1606de5f4969",
@@ -62,7 +92,8 @@
   "published": "2018-07-16",
   "first_seen": "2026-12-06T13:33:07+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "8cc53a3c48bc",

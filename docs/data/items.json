@@ -1,5 +1,70 @@
 [
  {
+  "id": "11a22d972a82",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "🚨 11 DAYS LEFT.",
+  "url": "https://t.me/gastcinema/4936",
+  "summary": "🚨 11 DAYS LEFT. THE MULTIVERSE IS NOT READY! 🔥 The hype is unstoppable. The countdown is getting intense. DOOMSDAY IS ALMOST HERE! 🇪🇹 ETHIOPIA, IT’S TIME TO ASSEMBLE! 🍿 Buy Your Tickets Now 🍿 https://getus.cnetcommerce.com/ 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 #gast_Cinema #Great_moments 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿",
+  "published": "2026-12-06",
+  "first_seen": "2026-12-06T13:33:07+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "c8afb966e8c4",
+  "source": "mexico",
+  "channel": "mexico:gnews:3a698341",
+  "type": "gnews",
+  "title": "“Ya no están sus protectores”: abogado de Cerimedo afirma que Beller intenta evadir investigaciones - Red Uno",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcVdFUUN0a3poeWhDX2tRN0hZX084cGtPblRRdFczWlQ5elhfUXg2VzI5dkpFMElyU3JEdlJFRHVKdktSVVc5X2V6MmpIaXk3Y0hyQU9QSVJ3UjJtd0RtNExNQXRucFo0YjAyanJUUVJrSVVlV3lKaWtRdmJPQzl5VGpFb3YtZ3g5MEMyVDBDTE5HRl9JQWhBVVNneFk2bmlUMUJtdGhBdHZINTVpZV85ZzM2a0RyQTFZRzh5UnFRQUZEaWlKRHdBYmNsRVJKQ3hBV0R5cmprZG1oMkxPdkg5M3NTMEJqNEE?oc=5",
+  "summary": "",
+  "published": "2026-11-09",
+  "first_seen": "2026-12-06T13:33:07+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "e0738cbbae63",
+  "source": "japan",
+  "channel": "japan:gnews:9529a05b",
+  "type": "gnews",
+  "title": "Japan Provides 7.5 Million Birr Support for School Expansion Projects in Afar, Oromia - Ethiopian Monitor",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdmgyUXRaVjFETmlFcldhOGlzbW45MGRKb2pZU09WN2thRy1SbmpQVjN3bnhjUUlTTy00Rm5jTjZHUzVsOWNpSjhrOFRxWUdmT2Z5N3JNX0Mya1VaWWM1bUhwTVJQVXA1WXEtRzB1QmNyYXV5V2pUem44a1FKR3lkWHljT3l5UTBmMnRoVmpWUV9NaTctcS1keXU2M2lHdHYwaU16by1hdDVDZ3BtcG04WWNzUnRNOTZyOHllTlFMaW0tSVk?oc=5",
+  "summary": "",
+  "published": "2021-09-24",
+  "first_seen": "2026-12-06T13:33:07+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "3b93dbe4961f",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Dubes RI Bangkitkan Semangat Kebersamaan Pemuda Ethiopia - Medcom.id",
+  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPYy1Wa3JwVENONlNtMElmV2QtTnNkczJYQ1B0UExaMUptSlJIWXVheWJEWHE3UWJEQjdOR1FXd3Exd0s5MVVUY1JfRzJESGh4bmNCT1lqSUFTcDFZbkFjdzhhVjU5bDVMXzdoSkxycE9yd29TN0VVWWhIaFR6ZEh2ZFdSRk5VWG5QQm1yZE83WEhDaVpPVTlsRzZzZ01tZVJaWFdJRzJIZDM3dk9NRFRZbjZhTE9qakU0VUNXS3pvSkJfQlpvR0p2TExJMXV1ZEdYZjhvUGprZm5XTV92bC1aSjBCcVBfMmVqeTRmLVZ5TF9LRFYxc1E2LWlCT2V3QUF1VlFVU1JzWTl4Zw?oc=5",
+  "summary": "",
+  "published": "2019-12-22",
+  "first_seen": "2026-12-06T13:33:07+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "1606de5f4969",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "Ethiopia, Eritrea leaders arrive at venue to open Eritrea embassy in Addis Ababa - Al Arabiya English",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUlJadHFFLVFhRzNNb25MTWpCbEhFSzJYWnRiYlhKemFkQmlpR3RGWjd2Um81aXBxWFpwT3JTWk0xQ1RlUWZYWmlKTVRlV0x0Zk9HdTJoMlktalc4SG5CY2JOQzY2VTlPa0pJWFBfTDlicERLYVIwVTdIY1VrYWM2SVVyeWFDajZSc2hKR19UWkE4dGtRVS1XNGJubkprYmNEQ2NwcG5Iek1KckVaVVJUcHFpd0xqaHRET1lLUzJXbTBySUZnUWsxZnJqamZmSm1yYzVJ0gHYAUFVX3lxTE92Nzh2NGtUQWFFUVBmTXE0MmRKc2JqYmQzZ0dGd3ZWejBWeUdNSF83SHFKa0RJeXpYZldyNGp2WHJERkdFRVFaa3RPY3hfQmhiTll3WXBqZ2JSRUZ5VXlLYVRVSFJHQWlJb180SWpFdGVSeGNlc2Z3NFdhVjNyNGtqNmllQWRvWHlhYWVFVk5KdUZkOUM5aF9OZFdoeUFFZE1SM3pQSUdLaGdVU2hTR0luckxxOFFaRWdQcnBDV2xZanRZaXdyYTBqWWhuTU1GYUI0aXlZMWNJXw?oc=5",
+  "summary": "",
+  "published": "2018-07-16",
+  "first_seen": "2026-12-06T13:33:07+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "8cc53a3c48bc",
   "source": "indonesia",
   "channel": "indonesia:gnews:66e85054",
@@ -10,7 +75,8 @@
   "published": "2020-07-31",
   "first_seen": "2026-12-06T03:15:57+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "783aa4bcfd0c",
@@ -23,7 +89,8 @@
   "published": "2019-06-06",
   "first_seen": "2026-12-06T03:15:57+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "08ac698d9d45",

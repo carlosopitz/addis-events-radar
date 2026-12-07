@@ -1,5 +1,57 @@
 [
  {
+  "id": "c1ffc7bdc917",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Cultural showcase: Ethiopia's capital hosts joyful mass wedding ceremony - TRT World",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PazdkMUVoQlo4UzRXMTJtei1zaUF3TmtQTHJ1MWxNTndPUmthNE5rbUZiWFhNZFRPcnVvYWlZN21QNEVzTnFTclZiOUhIMkN1SFpB?oc=5",
+  "summary": "",
+  "published": "2025-09-17",
+  "first_seen": "2026-12-07T03:32:12+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "87c85a84d6fb",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "After a century and a half, Ethiopian artefacts return home - Reuters",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUHEwdVoxaXNadlZIckl3Y1hYSEc4YlpaNGZSdUxnVWpPRWZCV0lSSFFMcTZCVnh5YlR1M1Y1ZDBpZzRmRUE4WTZuU2I5TVNYNnRaclFfdEUyUWUtNzJ1RmdPOEF0WS1XZzhLaHo0bXYtS2lpbjI0OXNBSWtWVGdhcnZITm5UMTFiSW9HMUloVnY0MGYzbjhKY0dTV1FfNXF4?oc=5",
+  "summary": "",
+  "published": "2021-11-22",
+  "first_seen": "2026-12-07T03:32:12+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "f6e6974a2133",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Iran-Turkmenistan border crossing to host Noruz celebration - Tehran Times",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGxOOEpVOXE0UDVIQUxnSUFHZ1V5b1NCX2pmOWRyMzIyRjlCeVNIOHhYanF6NTZwVmdieGx3bGlxQmZZZUViTWtNME5uM0dZMmRnOHh0V0J5VEt5b0c1ZzNvMnVoNElBY0cyMFRxOVdtYkJ0UEl0cHJvWHYybzVKNWVLb2JhNVhVelF2Ri1XWm5vRlRhR0ZQbEN4Nk1vUUlt?oc=5",
+  "summary": "",
+  "published": "2020-02-24",
+  "first_seen": "2026-12-07T03:32:12+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "a91e76321fe5",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Dubes: Universitas Addis Ababa ingin bermitra dengan Indonesia - ANTARA News",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoZGFxcnFHX2hVNVNBbXRwdnh6QkowZzNjNGxjQWNtN1dqVzNqRjZHSWVKRWtYWFhTZnlqMXN5UDNPbnRMdzdsYnpibkZjVEw3ZWFFV1FqTVVFRGxiUHZqZ3NidFBLbFpN?oc=5",
+  "summary": "",
+  "published": "2019-05-08",
+  "first_seen": "2026-12-07T03:32:12+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "27963e4070f6",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +62,8 @@
   "published": "2026-12-06",
   "first_seen": "2026-12-06T21:53:54+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "8437d54c2e2b",
@@ -23,7 +76,8 @@
   "published": "2015-11-06",
   "first_seen": "2026-12-06T21:53:54+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "11a22d972a82",

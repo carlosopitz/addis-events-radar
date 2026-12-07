@@ -1,5 +1,83 @@
 [
  {
+  "id": "cad7bd648d30",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "🔥 10 DAYS UNTIL DOOMSDAY!",
+  "url": "https://t.me/gastcinema/4940",
+  "summary": "🔥 10 DAYS UNTIL DOOMSDAY! The countdown is getting serious. The heroes are assembling. The ultimate battle is coming! ⚡ 🍿 Buy Your Tickets Now 🍿 https://getus.cnetcommerce.com/ 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 #gast_Cinema #Great_moments 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿",
+  "published": "2026-12-07",
+  "first_seen": "2026-12-07T15:26:53+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "ce967f65d3c6",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "The festive season is here, and we’re bringing the celebrations, shopping, and holiday spirit together!",
+  "url": "https://t.me/LinkUpAddis/13476",
+  "summary": "The festive season is here, and we’re bringing the celebrations, shopping, and holiday spirit together! Join us at Christmas Blessings Holiday Bazaar, presented by LinkUp Addis, for days filled with shopping, entertainment, activities, and a festive atmosphere. Discover unique products, support local businesses,…",
+  "published": "2026-12-07",
+  "first_seen": "2026-12-07T15:26:53+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "28599294b851",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "The Ethiopian Constitution is undergoing its first major amendment in 32 years, following a nationwide effort and dialogue aimed at updating the existing…",
+  "url": "https://t.me/LinkUpPremium/5143",
+  "summary": "The Ethiopian Constitution is undergoing its first major amendment in 32 years, following a nationwide effort and dialogue aimed at updating the existing constitutional framework to reflect the country's evolving sociological realities. What exactly does this amendment bring to the table? What changes, and more…",
+  "published": "2026-12-07",
+  "first_seen": "2026-12-07T15:26:53+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "3e7f90e51c8c",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Ghion Open Air Cinema is coming back this Sunday, 13 December 2026.",
+  "url": "https://t.me/LinkUpAddis/13477",
+  "summary": "Ghion Open Air Cinema is coming back this Sunday, 13 December 2026. Powered by Mirinda, the event will inlcude a movie screening for families, live acoustic music and 18+ film screening later in the evening. Doors will open at 4:00 PM. Entrance to the event is ETB 350 for adults and ETB 200 for kids. @linkupaddis",
+  "published": "2026-12-07",
+  "first_seen": "2026-12-07T15:26:53+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "ae35b109a6a9",
+  "source": "czechia",
+  "channel": "czechia:web:cdbcdcb2",
+  "type": "web",
+  "title": "Ambassador Jan Rouček Presents His Credentials to the Chairperson of the African Union Commission",
+  "url": "https://mzv.gov.cz/addisababa/en/news_and_events/ambassador_jan_roucek_presents_his_1.html",
+  "summary": ", 07.12.2026 / 13:46 | Aktualizováno: 07.12.2026 / 14:06 Ambassador Jan Rouček presented his Letters of Credence to the Mahmoud Ali Youssouf, Chairperson of the African Union Commission, thereby formally assuming his responsibilities as Permanent Representative of the Czech Republic to the African… more ►",
+  "published": "2026-12-07",
+  "first_seen": "2026-12-07T15:26:53+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "26b67ed18529",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Ethiopia, Pakistan ink bilateral trade agreement - Fana Media Corporation S.C",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcHNzWFhpTmtweUtNYmRYS1pVYjJVYUJKMzNmZEotaVNwWTJNOWh4Q2pfX0xFQl9pV0VDdFVpQXhwVFVoTXR6emdYcmRkMnQxT0JBenQtQktXMlJCZTMxOE9IZW9NS3BkTlVvelgtb3pqWTFlTkIzRkp1VVJnaTZXUHdjUFZidw?oc=5",
+  "summary": "",
+  "published": "2023-02-14",
+  "first_seen": "2026-12-07T15:26:53+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "c1ffc7bdc917",
   "source": "pakistan",
   "channel": "pakistan:gnews:a03ae46b",
@@ -10,7 +88,8 @@
   "published": "2025-09-17",
   "first_seen": "2026-12-07T03:32:12+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "87c85a84d6fb",
@@ -23,7 +102,8 @@
   "published": "2021-11-22",
   "first_seen": "2026-12-07T03:32:12+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "f6e6974a2133",
@@ -36,7 +116,8 @@
   "published": "2020-02-24",
   "first_seen": "2026-12-07T03:32:12+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "a91e76321fe5",
@@ -49,7 +130,8 @@
   "published": "2019-05-08",
   "first_seen": "2026-12-07T03:32:12+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "27963e4070f6",

@@ -1,5 +1,70 @@
 [
  {
+  "id": "fb156a8767c4",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "The 3rd Edition of Italian Film Focus: Ethiopian Project is happening from 09-12 December 2026 at Video Bet, Creative Hub and Alle School of Fine Arts (AAU)…",
+  "url": "https://t.me/LinkUpAddis/13478",
+  "summary": "The 3rd Edition of Italian Film Focus: Ethiopian Project is happening from 09-12 December 2026 at Video Bet, Creative Hub and Alle School of Fine Arts (AAU) showcasing four days of Italian cinema and cultural exchange. @linkupaddis",
+  "published": "2026-12-07",
+  "first_seen": "2026-12-08T05:04:26+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "5246f631e097",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Do you love social media, creating content, and coming up with fresh ideas?",
+  "url": "https://t.me/LinkUpAddis/13479",
+  "summary": "Do you love social media, creating content, and coming up with fresh ideas? Curious about how brands grow online, how digital campaigns work, and how creativity turns into real results? We're looking for Digital Marketing Interns to join the MereqTech team. You don't need to know everything. A basic understanding of…",
+  "published": "2026-12-07",
+  "first_seen": "2026-12-08T05:04:26+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "2c2692d5bcf1",
+  "source": "euff",
+  "channel": "euff:gnews:e760266e",
+  "type": "gnews",
+  "title": "Djibouti Rehabilitates Key Road Section Serving Ethiopia Trade Corridor - EtBusinessView",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaHM1NlRwcHB0cVRvbEtNdV9UMXFQaE5wZVR4SDZFb3o4dmx0ODN4TF9YWlE5LVBFYkRWa29CVFItMDdESElCU2thcHN4UUYwRTJIYVBjamota1ZjOEJ5NGxfUUtlaWNWX2E2eUVmSklyN2FXamRTaW9XNzVSOUQ3aUMwSF9PWGwyUDVoWWtjaVhPc2xiNzhaSVdVZzc5X2xiRW1XYUN5Vks1bWlHZ284?oc=5",
+  "summary": "",
+  "published": "2026-09-21",
+  "first_seen": "2026-12-08T05:04:26+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "85b5dd2b790f",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Ethiopia, Pakistan review preparations for single country exhibition in Addis Ababa: Commerce Minister - UrduPoint",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTW5TUS0wZVl6S0pDaDlHalJlMjNVS3o0ejlkYTZvbnNTRkd0eHZVcjBqald2UF9MWnZGVGlQUkZkV1FoczZzNXFaaVFJcVMyNF8xRnk3MUpyNnpZLTY3Z052SHJxdEozYmFad191QVlqMXVaSTVVZ19UbFhteFl0S0ZDM2FzYVM5eHprekZxaE4tVGdwZnhKdzZlNA?oc=5",
+  "summary": "",
+  "published": "2025-04-18",
+  "first_seen": "2026-12-08T05:04:26+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "14752f40fa21",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Addis Ababa Airport sees record upsurge in number of passengers - Biz Today",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeHFRWDJpcWRPQXEyVzJjVmtxM1RsNmM0LWZWMGpabGxGOGM2bHRJeV9xaVZqN0drMmZZS2hkd3I4RzNIUWZDQ0FTUU1YNG1TUEY3TXM5UTJfXzd6T1dYY3VNSUp1WFdGYTNwX1NnZjN0TElSUktSWGJmQ09sLV92MWV1VDk4WUtpRmQtQUFIZHZ5MDFTV1pyRm1wWTh1Q1lQZlhV?oc=5",
+  "summary": "",
+  "published": "2019-07-18",
+  "first_seen": "2026-12-08T05:04:26+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "cad7bd648d30",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +75,8 @@
   "published": "2026-12-07",
   "first_seen": "2026-12-07T15:26:53+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "ce967f65d3c6",
@@ -23,7 +89,8 @@
   "published": "2026-12-07",
   "first_seen": "2026-12-07T15:26:53+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "28599294b851",
@@ -36,7 +103,8 @@
   "published": "2026-12-07",
   "first_seen": "2026-12-07T15:26:53+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3e7f90e51c8c",
@@ -49,7 +117,8 @@
   "published": "2026-12-07",
   "first_seen": "2026-12-07T15:26:53+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "ae35b109a6a9",
@@ -62,7 +131,8 @@
   "published": "2026-12-07",
   "first_seen": "2026-12-07T15:26:53+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "26b67ed18529",
@@ -75,7 +145,8 @@
   "published": "2023-02-14",
   "first_seen": "2026-12-07T15:26:53+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "c1ffc7bdc917",

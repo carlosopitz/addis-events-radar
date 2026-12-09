@@ -1,5 +1,44 @@
 [
  {
+  "id": "4a2899294c61",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "Diplomatic Community in Addis Ababa Extends Warm Irreecha Greetings to Ethiopians - Fana Media Corporation S.C",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVy1oMWZoTDVvbV9wdV8xQjRQbFBncFhnVlY1RzJ4WXA0N3E2Zy1Jd2l6NFNmSXg4bC03TV9UREFCN012M1hmYlZZLXdUOEpwQ0FwR3dYcm5sc3FHNzBrcW5odUpOaFRldEY1SjVWRlVpRmVrZVN2cHdGWW1PX2p6R0xWcV9JSjNTbnNqRHFGbFNwSnR6Y2lzMExGd18za2paU2ctX3lMNElVdTl1MTlfMkxlMA?oc=5",
+  "summary": "",
+  "published": "2026-10-03",
+  "first_seen": "2026-12-09T04:48:44+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "770dcb03a5fb",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:df022b44",
+  "type": "gnews",
+  "title": "Addis Ababa - Portal Kemlu",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UQjVYMmE5Z2dhYWc3THdDVGNxc0NwY3RtSEVXNTRYNlBjRzljeUtScGNXM2lINm9oOTdoXzJWaEdIUmNMd2JaOGRzQ09rTm5pQXdRSURwcW1EcDhmMFo3OUFn?oc=5",
+  "summary": "",
+  "published": "2026-08-01",
+  "first_seen": "2026-12-09T04:48:44+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "1b2b328d13e0",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Turkmenistan receives the Certificate on including Nowruz Bayram into the List of the Intangible Cultural Heritage of Humanity - www.turkmenistan.gov.tm",
+  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQc2FocXo0QTNmb0JOVXVGMUp2cmhXQ0NwZjRHUGdMVzhtaFNTQlA1ZTNJODJPenRHTTNpNnVfQkpjN3BfUnRYTWtDZG1lX05ZXzNLVlZOQ3d2S0VJNU12SkZhVWx4WEtzb24zY2xPaTV5X1N5dTdTNVFQMUZvUm9TNmVFQi04bWlsRHgzYWp2Vm5pbG54X2NpUEplSjlMdXJBdld6dHh2TG1KX2VLTXp2eDBUTktZSHUyYWJabU43azFOcmEyYlkwWTlOenJZSHpOSVdfT2NvLW13MmpMWmI4eDVsYmdvMzRtYmtsRWF4RGxvalpOT2RRQk9QQWNPalhMXzhhVzVYVmZwSURPSGV3?oc=5",
+  "summary": "",
+  "published": "2016-12-23",
+  "first_seen": "2026-12-09T04:48:44+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "d74a71601565",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +49,8 @@
   "published": "2026-12-08",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "6e66aeb56c0b",
@@ -23,7 +63,8 @@
   "published": "2026-12-08",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "255ee9ed92cb",
@@ -36,7 +77,8 @@
   "published": "2026-12-08",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "2cb2d324a7ea",
@@ -49,7 +91,8 @@
   "published": "2026-12-08",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "4e2581bd0a5a",
@@ -62,7 +105,8 @@
   "published": "2026-12-08",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "4164b8587719",
@@ -75,7 +119,8 @@
   "published": "2026-12-08",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "5abbb51a16de",
@@ -88,7 +133,8 @@
   "published": "2026-12-08",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "bdb755d0527c",
@@ -101,7 +147,8 @@
   "published": "2026-12-08",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "8f78b9062203",
@@ -114,7 +161,8 @@
   "published": "2026-12-08",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "467f8b4310e2",
@@ -127,7 +175,8 @@
   "published": "2026-12-08",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "75738ede57b7",
@@ -140,7 +189,8 @@
   "published": "2026-12-08",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "5fa56f0d5f8d",
@@ -153,7 +203,8 @@
   "published": "2026-12-08",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "c94b9f413fb8",
@@ -166,7 +217,8 @@
   "published": "2025-06-29",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "189fd6e40aa8",
@@ -179,7 +231,8 @@
   "published": "2020-08-15",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "82c01000db9e",
@@ -192,7 +245,8 @@
   "published": "2018-07-09",
   "first_seen": "2026-12-08T18:31:44+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "fb156a8767c4",

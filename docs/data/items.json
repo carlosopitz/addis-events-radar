@@ -1,5 +1,96 @@
 [
  {
+  "id": "6ab9b15b3beb",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "LinkUp Presents Christmas Blessings holiday bazaar.",
+  "url": "https://t.me/LinkUpAddis/13516",
+  "summary": "LinkUp Presents Christmas Blessings holiday bazaar. Mark your calendars from 02 January to 06 January 2027 for a five-day-long shopping, and entertainment at Defence Officers Club, Tor Hailoch (መኮንኖች ክበብ፣ ጦር ኃይሎች). Vendor registrations are now open. Only limited spaces available. To register as a vendor, contact…",
+  "published": "2026-12-10",
+  "first_seen": "2026-12-10T10:26:52+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "5827e5de3aa2",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "Doomsday is NEXT WEEK, btw.",
+  "url": "https://t.me/gastcinema/4947",
+  "summary": "Doomsday is NEXT WEEK, btw. 🥹 💚 After all the waiting, theories, and endless hype, we’re officially just ONE WEEK away! 🇪🇹 ETHIOPIA, IT’S TIME TO ASSEMBLE! 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 #gast_Cinema #Great_moments 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿",
+  "published": "2026-12-10",
+  "first_seen": "2026-12-10T10:26:52+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "3afde5185c34",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Atmosphere, in collaboration with LinkUp Addis, is kicking off a unique film screening series titled the Watch Party that focuses on documentary, indie and…",
+  "url": "https://t.me/LinkUpAddis/13515",
+  "summary": "Atmosphere, in collaboration with LinkUp Addis, is kicking off a unique film screening series titled the Watch Party that focuses on documentary, indie and international films. Starting its first edition on the coming Sunday, 13 december 2026, the session aims to bring film lovers and cultural enthusiasts together…",
+  "published": "2026-12-10",
+  "first_seen": "2026-12-10T10:26:52+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "019809209f49",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Eritrea breaks diplomatic ties with Ethiopia - TRT World",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pVlBYOHh6b1ZCZEpmS0RtYUJENTFxUl9CTThTQnBIMEIybXo1TlByUFpGZE5LYWRjU0tJa0xKRkN2bWF1TWw2N3dhemttaHl2UmhHNVpKUWc?oc=5",
+  "summary": "",
+  "published": "2026-10-01",
+  "first_seen": "2026-12-10T10:26:52+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "22e23e977cd9",
+  "source": "japan",
+  "channel": "japan:gnews:9529a05b",
+  "type": "gnews",
+  "title": "#Japan grants $15 million to #UN for humanitarian, development aid in #Ethiopia The United Nations has welcomed a $15 million contribution from Japan to support humanitarian response and sustainable development in…",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc2hfOExPamxMcC1yUFktY0xwUF96czVyNmRyR2I1eUZxRlRRMkY4UG1YYUljcG11YVJSdGNfb2VPeE82QS03SzFYaGF0cGJ2bDRHelVmMmJGRVZ1WmhhOGZ4cWJ2SmFGU3cweVVJR1dEZkdUUGY2RXBoeEpqa3d5QjdIVEpLVEtQNklTbkUyY295YlpHLUhRVkRSVENfQkp5N2N0LWd0Y2tBRVFzV3lhZXRDUEJuSldUMXZsRGtVYXZaRHJWSnRPUzlVR3phOEFxbkVqdmFZeUdDTXAyeTRn?oc=5",
+  "summary": "",
+  "published": "2025-02-07",
+  "first_seen": "2026-12-10T10:26:52+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "014abc5f0f53",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Pulang dari Bali, Dosen Ethiopia Bicara tentang Indonesia di SMA Kota Hawassa - RM.ID",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZkJxZ3dseE1ZTlZIQ0x6Vm1TbTZ4WEZWRnN0M19iNUJkMFQwOHlQWDB4WFZadmlUcVp1Sjc1LU1NczdHekllbW1BeEl2a0puS0d1RlkwVnBZMm4tVERqWG9IU1RXR2hnbnp0SlNpN3J5VThBREVSQTRIblp2WmYwUXNQRTZ3SGRaTlloZkRFSVYyMWZnM1lPNGVJWE1QdWFSZ3M5NEFmQlNNaHI3bFA3Rmx3bHlsT2V3QmYyMTF2VFE?oc=5",
+  "summary": "",
+  "published": "2024-11-07",
+  "first_seen": "2026-12-10T10:26:52+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "850acea7244f",
+  "source": "mexico",
+  "channel": "mexico:gnews:3a698341",
+  "type": "gnews",
+  "title": "México condena atentado terrorista en Somalia - López-Dóriga Digital",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMWQyMnZ0Tm5qbTlZdHBIWm94MUZ4QnpIQlZoMmJDTWFUSEhBSTJoSDhhaERpNkkzdGU1dkFSNW1IZ2ppRHFzRVVmM09KU3ZJdW0tdjByRjgxMWNxcEZ3VDhzeFNIVGJ1QlprRlNvTjNwc0l3YWV0cWZCeHd4Q0VDUFVaUGowUDM0V3RSbQ?oc=5",
+  "summary": "",
+  "published": "2017-10-16",
+  "first_seen": "2026-12-10T10:26:52+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "86c66f24368c",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +101,8 @@
   "published": "2026-12-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "0f034f052fb4",
@@ -23,7 +115,8 @@
   "published": "2026-12-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "cc9242c22cf9",
@@ -36,7 +129,8 @@
   "published": "2026-12-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "a979cf10f46d",
@@ -49,7 +143,8 @@
   "published": "2026-12-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "42981dd7f554",
@@ -62,7 +157,8 @@
   "published": "2026-12-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "598ee97cfcf0",
@@ -75,7 +171,8 @@
   "published": "2026-12-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "26f09ec214f8",
@@ -88,7 +185,8 @@
   "published": "2026-12-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "a46319996506",
@@ -101,7 +199,8 @@
   "published": "2026-12-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "8227227aef2c",
@@ -114,7 +213,8 @@
   "published": "2026-12-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "49f58e756293",
@@ -127,7 +227,8 @@
   "published": "2026-12-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "72a16c9638f9",
@@ -140,7 +241,8 @@
   "published": "2026-12-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "985dda5f783a",
@@ -153,7 +255,8 @@
   "published": "2026-12-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "c3b6d610f3ca",
@@ -166,7 +269,8 @@
   "published": "2026-12-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "5606af61ec11",
@@ -179,7 +283,8 @@
   "published": "2026-12-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "04648c066057",
@@ -192,7 +297,8 @@
   "published": "2026-09-09",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "6f9e6d031818",
@@ -205,7 +311,8 @@
   "published": "2026-04-20",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "c332995f8432",
@@ -218,7 +325,8 @@
   "published": "2019-11-17",
   "first_seen": "2026-12-09T21:05:57+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "4a2899294c61",

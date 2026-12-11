@@ -1,5 +1,70 @@
 [
  {
+  "id": "6746c137bff1",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "This Sunday at Atmosphere, we're kicking off our activity-filled film screening event, The Watch Party!",
+  "url": "https://t.me/LinkUpAddis/13517",
+  "summary": "This Sunday at Atmosphere, we're kicking off our activity-filled film screening event, The Watch Party! Our first edition will screening 'Yussef Dayes Live in Ethiopia: Back to the Origins ኢትዮጵያ', a musical documentary that dives into the world of Ethiopian jazz. The night will also include a trivia round that tests…",
+  "published": "2026-12-10",
+  "first_seen": "2026-12-11T05:54:11+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "9a47bbb03749",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "From loudspeakers preaching religion to heated political debates, Addis Ababa's taxi terminals have become more than just places to catch a ride.",
+  "url": "https://t.me/LinkUpPremium/5151",
+  "summary": "From loudspeakers preaching religion to heated political debates, Addis Ababa's taxi terminals have become more than just places to catch a ride. Now, the city wants to change that. But what does this mean for the people who spend hours waiting there every day? Read more :…",
+  "published": "2026-12-10",
+  "first_seen": "2026-12-11T05:54:11+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "f8636f87b424",
+  "source": "mexico",
+  "channel": "mexico:gnews:3a698341",
+  "type": "gnews",
+  "title": "La Embajada de México en ETIOPÍA asiste a la 39ª Cumbre de la Unión Africana sobre agua sostenible y paz - Gob MX",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTkhZOTJQM0VWWkhMUnEtaUJJV3phSXFGaW5aT3JTRTVVSXh2R1FTeHMxVkl3S2dZTDNVaHpzYlhQVEpORTdfWDRrWUFBaEdUUDJvZHY4bnctOHNyOWNhd2NlaEl1UFNUem5majBqMGlhM3NRSEJrTGl3Skg3elh5S3E2Si1uNklSdWJpalU2TXNqMVd3NWJudFNkVHVDTkJIOHdNZWs1TWhoZVF3enl0MEFXd0d0Vl9BZmxsZmZ5Z1hiUnNXNjNCU3o2YmtkRy02?oc=5",
+  "summary": "",
+  "published": "2026-02-26",
+  "first_seen": "2026-12-11T05:54:11+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "c6d437d5bf9b",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Wartawan Ethiopia Tulis Buku Kegiatan Diplomasi Dubes Al Busyra Basnur - RM.ID",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYTJuQVItTDVkWVo2MUFFM25IME9PekRPZndqUWJWZl9hOHZLYzE2dU5FaV9uU1R0d21pWHY0bmhLODFsc0JoeEdERmZsOEwzZnpKVndiR0g3V0d5SURrUG1EMXpqR3FwTC1UZzJuREkzbjJiUlJGZldLeG01QlV2ZE1NcnRoQjJDU1c3TDdMbkZqTFRYMnJQa3oxQk44eHEybWo1S1U5cF9xWnhFTmJRX3ljZ0dLMnJT?oc=5",
+  "summary": "",
+  "published": "2025-01-06",
+  "first_seen": "2026-12-11T05:54:11+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "17cfb0ca1365",
+  "source": "eu-ethiopia",
+  "channel": "eu-ethiopia:gnews:fb936eed",
+  "type": "gnews",
+  "title": "European Union ,Ethiopia political consultation in Addis Ababa - Borkena",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLTJQdWFvcTZKMXdKY1NJaEJTamNnOFJidDR3RDl6VG1pNnN2QlZMcUdVUVdRTTk3dHJEMU9UQlgtMTI0SkE3SEstQk1maHBrdG5XZDhwaXA5dWw0THlhVG9VaDJHRXk3LUxia01zUC16Y3RIQUU4cFZxNUVJVGJTaWNSU2ItZ25UZ0E?oc=5",
+  "summary": "",
+  "published": "2022-05-06",
+  "first_seen": "2026-12-11T05:54:11+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "6ab9b15b3beb",
   "source": "linkup",
   "channel": "linkup:telegram:4bf32582",
@@ -10,7 +75,8 @@
   "published": "2026-12-10",
   "first_seen": "2026-12-10T10:26:52+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "5827e5de3aa2",
@@ -23,7 +89,8 @@
   "published": "2026-12-10",
   "first_seen": "2026-12-10T10:26:52+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3afde5185c34",
@@ -36,7 +103,8 @@
   "published": "2026-12-10",
   "first_seen": "2026-12-10T10:26:52+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "019809209f49",
@@ -49,7 +117,8 @@
   "published": "2026-10-01",
   "first_seen": "2026-12-10T10:26:52+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "22e23e977cd9",
@@ -62,7 +131,8 @@
   "published": "2025-02-07",
   "first_seen": "2026-12-10T10:26:52+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "014abc5f0f53",
@@ -75,7 +145,8 @@
   "published": "2024-11-07",
   "first_seen": "2026-12-10T10:26:52+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "850acea7244f",
@@ -88,7 +159,8 @@
   "published": "2017-10-16",
   "first_seen": "2026-12-10T10:26:52+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "86c66f24368c",

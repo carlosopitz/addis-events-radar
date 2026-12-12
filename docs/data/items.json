@@ -1,5 +1,57 @@
 [
  {
+  "id": "8d3be0abd42d",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "WE’RE JUST 5 DAYS AWAY FROM DOOMSDAY!",
+  "url": "https://t.me/gastcinema/4953",
+  "summary": "WE’RE JUST 5 DAYS AWAY FROM DOOMSDAY! 🥹 💚 The wait is almost over. The hype is unreal. It’s finally happening! 🍿 Buy Your Tickets Now 🍿 https://getus.cnetcommerce.com/ 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 #GastCinema #Great_moments 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿",
+  "published": "2026-12-12",
+  "first_seen": "2026-12-12T14:50:40+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "234ba1a6e741",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "LinkUp Presents Christmas Blessings holiday bazaar.",
+  "url": "https://t.me/LinkUpAddis/13529",
+  "summary": "LinkUp Presents Christmas Blessings holiday bazaar. Mark your calendars from 02 January to 06 January 2027 for a five-day-long shopping, and entertainment at Defence Officers Club, Tor Hailoch (መኮንኖች ክበብ፣ ጦር ኃይሎች). Vendor registrations are now open. Only limited spaces available. To register as a vendor, contact…",
+  "published": "2026-12-12",
+  "first_seen": "2026-12-12T14:50:40+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "333d3d822ce3",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "Join the Linkup Addis Talent Pool !",
+  "url": "https://t.me/LinkUpPremium/5154",
+  "summary": "Join the Linkup Addis Talent Pool ! Are you a freelancer, skilled professional, or someone interested in short-term, project-based work opportunities? Linkup Addis is building a database of talented individuals across various fields to collaborate with on upcoming projects and assignments. Complete the registration…",
+  "published": "2026-12-12",
+  "first_seen": "2026-12-12T14:50:40+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "f7e39d4d1f8f",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:ce1dd9ce",
+  "type": "gnews",
+  "title": "#Cuba #Israel #Líbano #Palestina #Solidaridad - Ministerio de Relaciones Exteriores de Cuba",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnNaZnh0Vmt2cUt6TTI5Si12S2lnYWZPaUZtS1Z2VEhFdXBkV1R6TC1ZY0I0eHJnMExjWHN3TXo2YWZaMHFIWjZFSG4zQXpfZTViVGJjOEhVejdZWWxDWlJDZXFta0lZcVQxN0dKS3RIODR5TFpJZTY4RFR6SkQ1cWl3?oc=5",
+  "summary": "",
+  "published": "2026-05-24",
+  "first_seen": "2026-12-12T14:50:40+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "73f7e9e78bdc",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +62,8 @@
   "published": "2026-12-11",
   "first_seen": "2026-12-11T23:34:16+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "fe640a4a9509",
@@ -23,7 +76,8 @@
   "published": "2026-12-11",
   "first_seen": "2026-12-11T23:34:16+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "80772df6ad07",
@@ -36,7 +90,8 @@
   "published": "2026-12-11",
   "first_seen": "2026-12-11T23:34:16+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "3c4769f5734d",
@@ -49,7 +104,8 @@
   "published": "2026-12-11",
   "first_seen": "2026-12-11T23:34:16+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "ba4ba926ce4d",
@@ -62,7 +118,8 @@
   "published": "2026-12-11",
   "first_seen": "2026-12-11T23:34:16+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "47efa89fa5cf",
@@ -75,7 +132,8 @@
   "published": "2026-12-11",
   "first_seen": "2026-12-11T23:34:16+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "99b9167e823b",
@@ -88,7 +146,8 @@
   "published": "2026-12-11",
   "first_seen": "2026-12-11T23:34:16+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "d68b82fdc25f",
@@ -101,7 +160,8 @@
   "published": "2026-12-11",
   "first_seen": "2026-12-11T23:34:16+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "a4df61fb01b6",
@@ -114,7 +174,8 @@
   "published": "2026-12-11",
   "first_seen": "2026-12-11T23:34:16+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "dfcb9fb06334",
@@ -127,7 +188,8 @@
   "published": "2026-12-11",
   "first_seen": "2026-12-11T23:34:16+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "eefd64689f33",
@@ -140,7 +202,8 @@
   "published": "2026-12-11",
   "first_seen": "2026-12-11T23:34:16+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "e3b9c023431d",
@@ -153,7 +216,8 @@
   "published": "2026-01-22",
   "first_seen": "2026-12-11T23:34:16+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "6746c137bff1",

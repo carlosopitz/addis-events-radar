@@ -1,5 +1,135 @@
 [
  {
+  "id": "ab7d8305fca2",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "The Beyond the Journey Bazaar, organized in celebration of International Migrants Day, is happening on Saturday, 12 December 2026, at Naflet Hotel, Arada…",
+  "url": "https://t.me/LinkUpAddis/13531",
+  "summary": "The Beyond the Journey Bazaar, organized in celebration of International Migrants Day, is happening on Saturday, 12 December 2026, at Naflet Hotel, Arada Park, featuring a celebration of culture, connection, shared experiences, and opportunities to learn and engage with different communities. The event will bring…",
+  "published": "2026-12-12",
+  "first_seen": "2026-12-13T06:26:59+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "baad06c2e444",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Drop by Atmosphere on Sunday afternoon as the first edition of The Watch Party, a new film Screening series, launches in collaboration with LinkUp Addis.",
+  "url": "https://t.me/LinkUpAddis/13530",
+  "summary": "Drop by Atmosphere on Sunday afternoon as the first edition of The Watch Party, a new film Screening series, launches in collaboration with LinkUp Addis. The first edition will screen the documentary 'Yussef Dates Live in Ethiopia's a highly acclaimed musical documentary. Join the session and be part of the journey…",
+  "published": "2026-12-12",
+  "first_seen": "2026-12-13T06:26:59+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "d6bdb80a92d0",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:ce1dd9ce",
+  "type": "gnews",
+  "title": "Conmemoración de la Independencia de Venezuela tiene lugar en Etiopía - Ministerio del Poder Popular para Relaciones Exteriores",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLXBKMm51SWo2YzVNRWF4anhsUFJMUmFNWFpGeWtxMWk2UDdXWDVLalMzLWVfM05OM1VqZzRIU3g3Z1F1RlJRQ1NvVkRwQ2RTTS1zcWpwYS1sX01CcnIyQlJzSHRWdk94Rk9QRmZNUFZDLTV5eHR5RGNuVnZ1RVN6eGhNY1hOMEs4bXl1Y3JGZEczQ2dKNVhiT2Ric2t0RjRzSGtVdG80YWhuY1U?oc=5",
+  "summary": "",
+  "published": "2026-05-28",
+  "first_seen": "2026-12-13T06:26:59+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "63bf3fefe9ab",
+  "source": "euff",
+  "channel": "euff:gnews:e760266e",
+  "type": "gnews",
+  "title": "The Norwegian drama “Sentimental Value” won best film at the European Film Awards, the continent’s equivalent to the Academy Awards, in Berlin on Saturday. - Facebook",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZVYtWkhzc09DemxyXzFMTHpDYll1amNheXJuMVNkczQyenhJTWd1VG1obTNyNjNzb2tDRXU1dXhrRUJyR091cWNvSThGTWZtNEhna3dCbVRZblYtb0dIOVpBUTNBaW84REZYSDJ2aXBuUjZGaldKUWdLU1I1b0RYYWtGcGlEcXMtb2h4eFlzS1NLR3p0MDZUVURXT3hoT3lLSVlYd0kxb3ByakhyNEJqN18xOXRmZmFhSlRIeDF5ZFoyMEd5ZFBnaVhqdEc2OEp2aFE?oc=5",
+  "summary": "",
+  "published": "2026-01-18",
+  "first_seen": "2026-12-13T06:26:59+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "651acbdf8f5d",
+  "source": "euff",
+  "channel": "euff:gnews:e760266e",
+  "type": "gnews",
+  "title": "Human ancestor Lucy gets first European showing in Prague - myRepublica",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeG9UT3RtTmdhV3NBUTJSSUdIZl82YlE2TE5sZ3NXbzFNd0tzVVVoRnFzcmVtU2JJbl84ZUlYX0JJYWpsbVFxcmVTbzR1VmV1QzJfQ0tfdWc0eGlvZE5iZDNpQU90YklJZm1yR2piaGNTMUR0ZkJmckw0M0VSLWx6Tm5nTHBCeFNzcVdMVjdadUZhMWduaHkzTnVYb2l1UURrVG1HWHRONE94elFRVE5FcWhlaTRtbEhqUVBSTQ?oc=5",
+  "summary": "",
+  "published": "2025-08-25",
+  "first_seen": "2026-12-13T06:26:59+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "55503ca5bcda",
+  "source": "usa",
+  "channel": "usa:gnews:63ac1f03",
+  "type": "gnews",
+  "title": "US Embassy Delivers Over $300,000 Smart Court Equipment to Federal Supreme Court of Ethiopia - U.S. Embassy in Ethiopia (.gov)",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjQ2d3RzTzQ3d0Z2aTNHcE9qOEY0UXlwNTMxdHFnTnc2OExtaWNycnQ0a1FpVzRveEI3cy1BNDhoSlNqeUtZX2Nybk0yOWhSenlKUzdfallVNDgzYldfNUpqckhWYkY0bGM5WnM0VVFFU2NnN0NETkphdFJseFRWSDRNdU5zajBrN3U4YlNscWttYjhfTHFOVDFDcUF4OGFQLUkzTXQxTXd5S25tVFZwM3ZNWVdvWVU?oc=5",
+  "summary": "",
+  "published": "2024-08-20",
+  "first_seen": "2026-12-13T06:26:59+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "174498b0769e",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "KBRI Addis Ababa Luncurkan Buku “Afrika Dalam Pandangan Pemuda Indonesia” - DutaIndonesia.com",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZmN5MHprWGRzLTlCMm5aUmE3WWl5ZHlfSlFYd1Z0UFlwZFQwb21FTWkxbFJQRTFkWi1QQTFIcmpRd19YbEl3azZvOXhESVZKYWVDYnJGSnFabmFDanhFcm00aDh0cFU2Z29JSGZYRFBFVE9vOEZTLXo2MzdGXzlxeHk2NFFYYWJYRndxT1RZWWJkYUt6RmoxQjM5b0daX1VfdGV1NjdPZ2hrZ2tOdURxM0RRbUVwLXh5bkHSAboBQVVfeXFMTmZjeTB6a1hkcy05QjJuWlJhN1lpeWR5X0pRWHdWdFBZcGRUMG9tRU1pMWxSUEUxZFotUEExSHJqUXdfWGxJd2s2bzl4RElWSmFlQ2JyRkpxWm5hQ2p4RXJtNGg4dHBVNmdvSUhmWERQRVRPbzhGUy16NjM3Rl85cXh5NjRRWGFiWEZ3cU9UWVliZGFLekZqMUIzOW9HWl9VX3RldTY3T2doa2drTnVEcTNEUW1FcC14eW5B?oc=5",
+  "summary": "",
+  "published": "2024-05-28",
+  "first_seen": "2026-12-13T06:26:59+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "faaf5e9c7b0d",
+  "source": "mexico",
+  "channel": "mexico:gnews:3a698341",
+  "type": "gnews",
+  "title": "Boeing 777X: cómo es el avión bimotor más grande del mundo con el que el gigante aeronáutico intenta salir ... - El Economista",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNOUl4NUozMWhZLW9QUkp2U1ZLaE9RZkxWU0stZG5tNHNFRDdVOVJvcVloN1BnV3B4ZFNvVjh2VDZ5T3dLeVc5WUtIMFU5XzM2ekl2T0VZOFJfaEZ4MlR1ajFJaXZna0FQWlhmelNhVndSZDRaWlVCUUg5cXI0d1V3UzFKeXlnbnBtOC1SZlhTVDBPVEFZeFI0WHN2UkFpMTdEajRUWU9YUVFrME1EUERYUkN4RnpVa1h3V0dkckxuMDNLdVI2SFNaNnRySTJFanRyWWJZTXRZWmJ5ZnZVMVJpN1Rpb29qVC1UcnZqX0dpcmNpVDFqb3JKSG81S1VoanQ5RWQ2U2xQdnZueTQ50gGSAkFVX3lxTE5zRnRfX243Um1yOHUwdGN0NndxSmowMnIwbzFSMlp1Y2EyLTBSNFhVRWx2X1BoNnZIVWxKTnM2NDZfc09rOEJqLThMd2tabngwNnhsMG1NT2M2UlllcFFjVkNidm5JSWJvdlVORUtVSFV3T1U2VHJLUjRQQ3d3Q2pYTzdRQTdua0llVEw4emVGVVVvVVg5WEhCLXlFZ1pTU0xRVXZud0Rzc3VQcVlUQVlGMHlkSlEwWUYwQmZuZEtENFpNVjNqTkJUR2N1UjBSZmxiX210ajZqNEtvYUVnXy1qcGRrUTROTXNNb29BU1BZcVdJQXllbFhOTzZfaDctTDZkWUJ5OWpSWU1Bc3JQOVB1aEE?oc=5",
+  "summary": "",
+  "published": "2020-01-29",
+  "first_seen": "2026-12-13T06:26:59+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "94206b833894",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Hongkonger and mainland Chinese among the 157 people killed in Ethiopian Airlines crash - South China Morning Post",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeXVLcHpjLWFIUHpHQWRRTWVZSEhvVlM1ZmNLd3ljRkVkSG50TDBEbUp3UlVRY3VtdFZLNUNnZmg2UFJ0cXFwVlRNUzV4VE9tU1FPczlfWXJwY2REOUZDT3VQdTBiVi15SmFUV2FjV25QaTVOX1ZYaTViUm9KQjM4ZFY1cFIybGV5a3pSM1hDUWJ3Z0Vxcmg5OWoyMElaSmNnUHpCZDlGQXFoTGdxajAwdWZkSXBHMzBPOFViNlFR?oc=5",
+  "summary": "",
+  "published": "2019-03-11",
+  "first_seen": "2026-12-13T06:26:59+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "ff3d7b9a62e4",
+  "source": "mexico",
+  "channel": "mexico:gnews:3a698341",
+  "type": "gnews",
+  "title": "De Noriega a Assange: diez refugiados de alto perfil - Grupo Animal",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOendZUDZPYllxZERIbjNrelU1UUhPRmk1bE1sZTE4QXRzTllnR3V1QmUtUmh6OTlzNVB4alBoRXdGbjZRTUVzbm9kaUxyNnNjWERFUjhHN20yMUJRR3BmU3U5Q2VNdjBmU2tKdGphM0RYbDc0T0tjN2lZa3hvQVJLc2RLNmRGNFpjdVhr?oc=5",
+  "summary": "",
+  "published": "2012-08-20",
+  "first_seen": "2026-12-13T06:26:59+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "8d3be0abd42d",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +140,8 @@
   "published": "2026-12-12",
   "first_seen": "2026-12-12T14:50:40+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "234ba1a6e741",
@@ -23,7 +154,8 @@
   "published": "2026-12-12",
   "first_seen": "2026-12-12T14:50:40+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "333d3d822ce3",
@@ -36,7 +168,8 @@
   "published": "2026-12-12",
   "first_seen": "2026-12-12T14:50:40+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "f7e39d4d1f8f",
@@ -49,7 +182,8 @@
   "published": "2026-05-24",
   "first_seen": "2026-12-12T14:50:40+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "73f7e9e78bdc",

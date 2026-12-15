@@ -1,5 +1,278 @@
 [
  {
+  "id": "213952eca42a",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Trivia and Karaoke Night, presented by Habesha Beer and Atmosphere, is happening on Tuesday, 15 December 2026, at Atmosphere in Bole, behind Alem Cinema.",
+  "url": "https://t.me/LinkUpAddis/13543",
+  "summary": "Trivia and Karaoke Night, presented by Habesha Beer and Atmosphere, is happening on Tuesday, 15 December 2026, at Atmosphere in Bole, behind Alem Cinema. Hosted every Tuesday, the evening features lively trivia rounds, exciting prizes, great music, and energetic karaoke performances. Guests can look forward to a…",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "46adbcaab269",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "The Underwater Art Exhibition is happening on December 19-20 2026, at Elfign Art Space at dok Restaurant, from 11:00 AM to 10:00 PM.",
+  "url": "https://t.me/LinkUpAddis/13544",
+  "summary": "The Underwater Art Exhibition is happening on December 19-20 2026, at Elfign Art Space at dok Restaurant, from 11:00 AM to 10:00 PM. The exhibition will showcase a curated collection of artworks, with artists’ identities kept anonymous until a special live reveal. Visitors can enjoy an inspiring artistic experience,…",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "6880808d5c90",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "The Lithography Workshop, presented by Print Club, Art Design Drift, and Kikundi Gallery, is happening on December 19 2026, at Kikundi Gallery, Hilton Hotel.",
+  "url": "https://t.me/LinkUpAddis/13545",
+  "summary": "The Lithography Workshop, presented by Print Club, Art Design Drift, and Kikundi Gallery, is happening on December 19 2026, at Kikundi Gallery, Hilton Hotel. This hands-on workshop introduces participants to the timeless art of lithography, covering the creative process of etching drawings onto aluminum plates,…",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "d550310cd32b",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "The Beyond the Journey Bazaar, organized in celebration of International Migrants Day, is happening on Saturday, 12 December 2026, at Naflet Hotel, Arada…",
+  "url": "https://t.me/LinkUpAddis/13541",
+  "summary": "The Beyond the Journey Bazaar, organized in celebration of International Migrants Day, is happening on Saturday, 12 December 2026, at Naflet Hotel, Arada Park, featuring a celebration of culture, connection, shared experiences, and opportunities to learn and engage with different communities. The event will bring…",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "257beaa4c3ca",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "THURSDAY IS FOR THE FANS!",
+  "url": "https://t.me/gastcinema/4967",
+  "summary": "THURSDAY IS FOR THE FANS! 💚 The cosplay, the hype, the energy, and the moments we've all been waiting for. Nothing changes that. Let's make Thursday unforgettable! 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 #Gast_Cinema #Great_Moments 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "0c064ce6280d",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Sri Lanka Promotes Ceylon Tea and Sri Lanka Expo 2027 at Ethiopia Investment and Business Forum in Addis Ababa - Colombo Gazette",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVXRXYUhXQVNYSDJyaUdaOWtPdlhwN05VTWNfNWRPX1MzQ0NSUEdKWHZZMGE0ang0a01ndWlmdTVwYXhZcUoxNFhUUU9rUms2SG5HYlpjNmxSZzYtSHAtV1FVZ3J6Umo2b0ZheTJKaEJkVzQ0T3h2WVh5U1RBbW1fNk82dGNmU1A4Z0ozSzlIZnBPQlhDSW5qd1Vick9UNDkwVGI3a3RvaFh4RHRTcDIzZGJXeVNFUTl0U09WWkFjNmNnalNtSFhEYmdrVTg2eFRsUW9zU01ZcGwweW9KYTd1aERB?oc=5",
+  "summary": "",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "40abed997647",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "Sri Lanka Promotes Ceylon Tea and Sri Lanka Expo 2027 at Ethiopia Investment and Business Forum in Addis Ababa - Colombo Gazette",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVXRXYUhXQVNYSDJyaUdaOWtPdlhwN05VTWNfNWRPX1MzQ0NSUEdKWHZZMGE0ang0a01ndWlmdTVwYXhZcUoxNFhUUU9rUms2SG5HYlpjNmxSZzYtSHAtV1FVZ3J6Umo2b0ZheTJKaEJkVzQ0T3h2WVh5U1RBbW1fNk82dGNmU1A4Z0ozSzlIZnBPQlhDSW5qd1Vick9UNDkwVGI3a3RvaFh4RHRTcDIzZGJXeVNFUTl0U09WWkFjNmNnalNtSFhEYmdrVTg2eFRsUW9zU01ZcGwweW9KYTd1aERB?oc=5",
+  "summary": "",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "e74ccff4daa2",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "Special screenings of Avengers: Doomsday begin TOMORROW at Gast Cinema!",
+  "url": "https://t.me/gastcinema/4966",
+  "summary": "Special screenings of Avengers: Doomsday begin TOMORROW at Gast Cinema! 🍿 Buy Your Tickets Now 🍿 https://getus.cnetcommerce.com/ 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 #Gast_Cinema #Great_Moments 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "c3816b8cf498",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "LinkUp Presents Christmas Blessings holiday bazaar.",
+  "url": "https://t.me/LinkUpAddis/13542",
+  "summary": "LinkUp Presents Christmas Blessings holiday bazaar. Mark your calendars from 02 January to 06 January 2027 for a five-day-long shopping, and entertainment at Defence Officers Club, Tor Hailoch (መኮንኖች ክበብ፣ ጦር ኃይሎች). Vendor registrations are now open. Only limited spaces available. To register as a vendor, contact…",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "70ec12c11d6d",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Hager Soul Season 4 is happening on 24 December 2026, at Social Addis, featuring artist Hilina Berta.",
+  "url": "https://t.me/LinkUpAddis/13538",
+  "summary": "Hager Soul Season 4 is happening on 24 December 2026, at Social Addis, featuring artist Hilina Berta. Presented by Post Productions, the event promises an intimate evening of soulful music and live performance. Guests can look forward to a vibrant atmosphere filled with rich sounds and unforgettable artistry. The…",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "7febe27d34d9",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Amapiano Worldwide is coming to Addis Ababa on 26 December 2026, bringing high-energy beats and global Amapiano vibes to the city.",
+  "url": "https://t.me/LinkUpAddis/13539",
+  "summary": "Amapiano Worldwide is coming to Addis Ababa on 26 December 2026, bringing high-energy beats and global Amapiano vibes to the city. The event promises an unforgettable night of music, dancing, and electric party atmosphere. Attendees can get ready to experience top rhythms and vibrant crowd energy all night long.…",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "2008c3212fb1",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Addis Connect 5.0 is happening on December 19, 2026, at Soka Sport Bar and BBQ, featuring special guest speaker Beky Abadula, CEO of Deborah Foundation,…",
+  "url": "https://t.me/LinkUpAddis/13536",
+  "summary": "Addis Connect 5.0 is happening on December 19, 2026, at Soka Sport Bar and BBQ, featuring special guest speaker Beky Abadula, CEO of Deborah Foundation, Founder of BS Technologies PLC, and Forbes Africa 30 Under 30 Class of 2026 honoree. Recognized as a social impact leader, technology innovator, and advocate for…",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "efe7481d9165",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "AND SO IT BEGINS… 💚 🔥 Preparations for Avengers: Doomsday are officially underway at Gast Cinema!",
+  "url": "https://t.me/gastcinema/4962",
+  "summary": "AND SO IT BEGINS… 💚 🔥 Preparations for Avengers: Doomsday are officially underway at Gast Cinema! We’re getting ready to welcome you to something truly special. This is just the beginning. DOOMSDAY IS COMING. ⏳ 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 #Gast_Cinema#Great_Moments 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿",
+  "published": "2026-12-14",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "38d5adb3de81",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Security Alert – U.S. Embassy Addis Ababa, Ethiopia (October 28, 2026) - U.S. Embassy in Ethiopia (.gov)",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcFlVaUZpeFd2WlJ0cHRlZnU3TnlvNlhlUURWZHhITjNrTHBRWW9NOHpLUi00RlB2cTRHZC1OLWY4a0JDZjRtTk0xNl9sSktzOVR4Q1AxdzljU0t2c2xodjRvQUFVanA4czVEVkpLR1JtVllrcTJ2ZGFIV2x0U1VucTJxa1RnYjFLeFZJbjl2TG96S0U?oc=5",
+  "summary": "",
+  "published": "2026-10-28",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "d504c70e9af0",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Addis Ababa makes bid to become diplomatic hub - China Daily",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nV3lfRUNMMlIwd0pSUXk3ZVJ5WDRNY2loVjhvcHRGaWp2czAzWm1rNzhYbjNvdF9UVUxQT2pLcjFmdWVfMjF1T3JJRS1Bam5wX0IwUzJpZWpPenA1ZUVYektzRkd3ZGcyWjdSYUpRdjJjcTNub0FJTkxQb2NpZw?oc=5",
+  "summary": "",
+  "published": "2026-04-24",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "b064382e0245",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "What’s next in deposed Venezuela leader Nicolás Maduro’s criminal case - Boston Herald",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3UkdxV1ZXZ053UjF2XzdnaERBck53MjY5WWlKQklrSi16LUQ1RnV6RWdjZTNwNFQxQUNKVkhYQkx3SmtiRG1WUkpaWGJwNG5oVFllS25PaGpiaERIWjdJdGl6M3lsVU5weVE?oc=5",
+  "summary": "",
+  "published": "2026-01-06",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "0ae6528a13db",
+  "source": "malaysia",
+  "channel": "malaysia:gnews:b57d9e9a",
+  "type": "gnews",
+  "title": "Lawatan PMX ke tiga negara Afrika buka peluang ekonomi baharu - Suara Keadilan",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWjdES3k5UnB1NEZGQmg0NlRsWFFENlB5N2JZVENWNHNOZnBLUC1hSDFiaUJ5U0g3dHZIWkpxcTFmUlRjUFNIb0VnTzFDeDRhV1drUUc0cldzTUlXcjIwMGxXTTd2REVwdHEyZjJIZlp3djBjNHBZQm8xNXVHRmR2UGw4MmdkUk1ObWczVF8tWFM5R3NZelhmWUg2MA?oc=5",
+  "summary": "",
+  "published": "2025-12-07",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "05d2e596fe51",
+  "source": "british-council",
+  "channel": "british-council:gnews:1ba389ab",
+  "type": "gnews",
+  "title": "British Council to host the largest global gathering of educators in celebration of World Teachers Day 2025 - Capital Newspaper",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWnkxQVhhbUJPSnhSSDFac3VUczE2T0ZxSWp2d2lmVTV5eF9wNUtaMGgtMmdTeGZNMEQyaWdtX2g3b3l4OVNMOW5PSjAwZnJpTnB2Y1cxTE5qM0NodlJsNVVsNjBkSlVCbV9RSm9aU2NsWFVNWHAwd2lVc1BWeHl3MmdkcFdwWkhfanZ2dFhmSkQ0dy1sV19Fc1lJemI0eGs0clZ0QUVxbnpsTmdOSzlHWERibW5oejFUN2JDVXhnUnU4dXBpSHowODNFSWhraHloNUw1UzN0cHJrSFBNZnlFOQ?oc=5",
+  "summary": "",
+  "published": "2025-10-08",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "884ff542dbd1",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "Youth Festival Brings Together 20,000 Youth to Create New Opportunities and Promote Intercultural Understanding - Borkena",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeV85X2IzNzdoV25xWTV2Uk8tYkVuUkVVdGlFMU80dl9SUGxnZlJMSm80U2pNdzQxRVZ6NkZxckRfZmE5eTl1V0pHN3l5bFJwZHZtQkJaakpYZXFmUGxlQTR6amFUVTEwc1VibUQ0S0JKd2lnb3ozTHI5Z21jZ213VXJaNUxia2QtbHdFTUt1UjZWS3BBamc?oc=5",
+  "summary": "",
+  "published": "2023-05-03",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "8a35878e22f3",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:b2b256bb",
+  "type": "gnews",
+  "title": "16th Addis Internatio­nal Film Festival - PressReader",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdmdZZDdjRmtZem95RENoWUMzcGJCV1lhTXdQX3ZaWHdxTmt6NXFhVnI4UjNPeW5hTGQ4UFJOVTZyc3I1dzYxWE5MQkhhdFJ5TE90Tll4T3lTY2lpQ1lmZ2NRN01FMndGb2RpRkI1Q0hjWTlQSmhMbno2NVpVUFRhV0FCdnBuQ28wTXhJ?oc=5",
+  "summary": "",
+  "published": "2022-05-29",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "794ef395887c",
+  "source": "mexico",
+  "channel": "mexico:gnews:3a698341",
+  "type": "gnews",
+  "title": "Somalilandia, el territorio que declaró su independencia hace 30 años y aún lucha por ser reconocido - El Economista",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOFpIckw2MmNGZ0VITlhyUGpIWTNEdDBtaXFkRVBJZ3p2czlabjh6dmRrdzFMZXZoTllqLU5zQUFid1BhSnhkcWdGd0VJNkdKNVlZN1duaTJfTFJ2a1Jwc3ExNi1xOXdLSDlqdDNuZ3pNRWRMZm9yXzlnWGZ6VHlqX1IyeHRPTXZUOFpxek1FMHFBYm9jNG8zaEhHWUlyRFl3R1piNWhoRllEZTNBaVpjb210cUszd0ZzYmNLNTNlRHhDSWVnMDJGTzMzWExHVFBIZFR1TUxjY2VjemgtOXdKZDBxekN0S3Nlemw0eUhCNNIB9AFBVV95cUxNZEpBNDZtRmRvQ01oZHA2MjZGeENXZmFLa254eWtlN1Vxa1UzV1lpRlQwYkpFbDJtNGpxemg0a2tuV2ZBblpXcng2cEpEUjlUWTJaNnB5Y2lHQ0dhN1NlbEQ0Z1ByZTFXVzVOTko4VzVNc0RiSkxqT2xTMUItci15MWI0SEZtOXhJZkhXT0RGdUtuOWhxTEtFUzZUbkROR3NidVRVWnlPZkdSTkhYdHd0YXlWdjcybkpfaF9XTkxsNG52TTRUSzYzMUVERENNa0xKbzZTOTN4SEQ4Z2pNYnFyU0FLTjRWNVc4ZE05cDJpNjF2akhO?oc=5",
+  "summary": "",
+  "published": "2021-05-17",
+  "first_seen": "2026-12-15T11:28:58+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "246bd0469737",
   "source": "linkup",
   "channel": "linkup:telegram:121a3f67",
@@ -10,7 +283,8 @@
   "published": "2026-12-14",
   "first_seen": "2026-12-14T14:11:23+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "8f72d4a35964",
@@ -23,7 +297,8 @@
   "published": "2026-12-14",
   "first_seen": "2026-12-14T14:11:23+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "aff30ed77a50",
@@ -36,7 +311,8 @@
   "published": "2026-12-14",
   "first_seen": "2026-12-14T14:11:23+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "6b682c43a4ae",
@@ -49,7 +325,8 @@
   "published": "2026-12-14",
   "first_seen": "2026-12-14T14:11:23+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "ee08463259ec",
@@ -62,7 +339,8 @@
   "published": "2026-12-14",
   "first_seen": "2026-12-14T14:11:23+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "3cf52eaf5f04",
@@ -75,7 +353,8 @@
   "published": "2026-12-14",
   "first_seen": "2026-12-14T14:11:23+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "8480bd5a1f9d",
@@ -88,7 +367,8 @@
   "published": "2026-06-25",
   "first_seen": "2026-12-14T14:11:23+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "94343fc184e1",
@@ -101,7 +381,8 @@
   "published": "2026-03-30",
   "first_seen": "2026-12-14T14:11:23+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "7b6e10c29590",
@@ -114,7 +395,8 @@
   "published": "2026-03-22",
   "first_seen": "2026-12-14T14:11:23+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "662fb179d20d",
@@ -127,7 +409,8 @@
   "published": "2026-03-11",
   "first_seen": "2026-12-14T14:11:23+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "00757031d082",
@@ -140,7 +423,8 @@
   "published": "2025-06-01",
   "first_seen": "2026-12-14T14:11:23+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "216e953dc5f8",
@@ -153,7 +437,8 @@
   "published": "2024-02-09",
   "first_seen": "2026-12-14T14:11:23+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "e09432f7c5c0",
@@ -166,7 +451,8 @@
   "published": "2022-02-09",
   "first_seen": "2026-12-14T14:11:23+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "6bbe68377188",

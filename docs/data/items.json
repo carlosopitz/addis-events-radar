@@ -1,5 +1,122 @@
 [
  {
+  "id": "38b3285531ae",
+  "source": "usa",
+  "channel": "usa:gnews:63ac1f03",
+  "type": "gnews",
+  "title": "Ethiopia : U.S. Ambassador Ervin J. Massinga Travels to Tigray - Borkena",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYThORF94a0ZUNVByWUFySHVCYWdaaEV0VnNwbHRWbkMwTTcxWmwzOTNkMG1TNHFMclhDQnVjaFVGVEl0MGVBbGY0a1YxeHhXZ2FCZk54YnVJanBDaVk1WUN5cDJvc2NPTzJhejhxOTZRWTFSVmRFdVhTR1NxMjdPNjFja3FKQQ?oc=5",
+  "summary": "",
+  "published": "2026-12-16",
+  "first_seen": "2026-12-16T05:58:17+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "3a1ac0192ade",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "የ ሲኒማ ኦቨር 🫣 MIDNIGHT MARVEL FANS, ASSEMBLE!",
+  "url": "https://t.me/gastcinema/4968",
+  "summary": "የ ሲኒማ ኦቨር 🫣 MIDNIGHT MARVEL FANS, ASSEMBLE! 🌙 💚 Doomsday doesn't sleep! We've officially added a MIDNIGHT SCREENING for the ultimate Marvel fans. 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 #Gast_Cinema #Great_Moments 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-16T05:58:17+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "e675ab760488",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Sri Lanka Promotes Ceylon Tea and Sri Lanka Expo 2027 at Ethiopia Investment and Business Forum in Addis Ababa - Colombo Gazette",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdE50MHVzRGRHdHdRd2VndnJyUTRjWlJqLUFBS05EbGt6bkJoVGlIc1dWRDNRNVpwcW1TeGpPRFBRZjdRVGZOS2NFcjFxcndkNXctMHJ2XzZhS1pSOTNtVG1uS0FialJUU2NXM25yUkE1WjBPdTM1Qy13NDlkX1A5QjFWcjJRUWJleC1aNTBBT0JORDBsSG1TVW9GckN2QnRvVEFvV3NFVVJpZ2UwNUJiZmEtRERKRUJDbjJzanJJWmJmWlFhMHZEQnA0cVhJc0Y1MFprWm8tZmVDZW9rcHpycUF3?oc=5",
+  "summary": "",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-16T05:58:17+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "d5cfa208116b",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "Sri Lanka Promotes Ceylon Tea and Sri Lanka Expo 2027 at Ethiopia Investment and Business Forum in Addis Ababa - Colombo Gazette",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdE50MHVzRGRHdHdRd2VndnJyUTRjWlJqLUFBS05EbGt6bkJoVGlIc1dWRDNRNVpwcW1TeGpPRFBRZjdRVGZOS2NFcjFxcndkNXctMHJ2XzZhS1pSOTNtVG1uS0FialJUU2NXM25yUkE1WjBPdTM1Qy13NDlkX1A5QjFWcjJRUWJleC1aNTBBT0JORDBsSG1TVW9GckN2QnRvVEFvV3NFVVJpZ2UwNUJiZmEtRERKRUJDbjJzanJJWmJmWlFhMHZEQnA0cVhJc0Y1MFprWm8tZmVDZW9rcHpycUF3?oc=5",
+  "summary": "",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-16T05:58:17+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "3352e29e1285",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "Has Ethiopia ever had a serial killer?",
+  "url": "https://t.me/LinkUpPremium/5156",
+  "summary": "Has Ethiopia ever had a serial killer? A question that is difficult to ask and perhaps even harder to find answers to. Despite the numerous crimes and horrific acts of violence reported across the country, the subject of serial killers has remained largely absent from Ethiopia's public conversation. In today's FREE…",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-16T05:58:17+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "3c648081ce61",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "Don't spoil the Doom.",
+  "url": "https://t.me/gastcinema/4969",
+  "summary": "Don't spoil the Doom. 🤫 💚",
+  "published": "2026-12-15",
+  "first_seen": "2026-12-16T05:58:17+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "9328ec57a03a",
+  "source": "eu-ethiopia",
+  "channel": "eu-ethiopia:gnews:fb936eed",
+  "type": "gnews",
+  "title": "Addis Standard. . From Survival to Success: The Story of Senait Gezahegn - Facebook",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNkpYZi02cDlZSzlDSVZ4MGVyWjNkMXJzWk1oei1IdW1LRWpPVE5ON1BJNElnaVZzSzhuYXdzUllpazdwbUpLbU5LanRDcXRESm85R1ViOEFWOGN5eGZRdUFKendSS0hJYjZvQnNLb3ZrUllpV1MtdzlfdUx4YmRnN0R3WTZIRjBXQzRNSEd5SWg1V0otckkwOGUwVE9VY0hXMU9yMGJ6bmtsbGI4NGVQN3paOVoxcC0zenp4Qg?oc=5",
+  "summary": "",
+  "published": "2026-10-17",
+  "first_seen": "2026-12-16T05:58:17+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "e4b8f949a863",
+  "source": "usa",
+  "channel": "usa:gnews:63ac1f03",
+  "type": "gnews",
+  "title": "Ambassador Massinga Opens American Space at Hawassa University - Borkena",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk4tM0d1X1h5S0twSUp3MWtCODhUN1NtZ1N4Zzl0enpmbjNxUDloOEtIRDV0MmtqZ2dRYXQzZWoyZlhrRTYwam1EWU44Y1gteUw3TFQ1TXNDZ1JkRkhjbzJMbnZybHU2LUxmQnZqQTlKTEtSeWgtcHNaZWZZblBCMm9UTnRGRDIwNWtoQXM2cFRUaUpFZ21r?oc=5",
+  "summary": "",
+  "published": "2026-07-22",
+  "first_seen": "2026-12-16T05:58:17+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "6e0b089ee488",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "50,000+ visitors - PressReader",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOaTJicHJJcVNocDdEQVlMb1k2V0FBUERxLUVuSThYbjJ2cmJNZjVkWnlXYkJsMzVxRS1pYl9kM1lSd3h4VEpFdDFydjhxaFBIR0V1enVwdnhtV1Nxb3J4XzhrTEVYYkEyamZJMFcxMDlOZmdM?oc=5",
+  "summary": "",
+  "published": "2019-03-03",
+  "first_seen": "2026-12-16T05:58:17+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "213952eca42a",
   "source": "linkup",
   "channel": "linkup:telegram:4bf32582",
@@ -10,7 +127,8 @@
   "published": "2026-12-15",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "46adbcaab269",
@@ -23,7 +141,8 @@
   "published": "2026-12-15",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "6880808d5c90",
@@ -36,7 +155,10 @@
   "published": "2026-12-15",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": [
+   "hilton"
+  ]
  },
  {
   "id": "d550310cd32b",
@@ -49,7 +171,8 @@
   "published": "2026-12-15",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "257beaa4c3ca",
@@ -62,7 +185,8 @@
   "published": "2026-12-15",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "0c064ce6280d",
@@ -75,7 +199,8 @@
   "published": "2026-12-15",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "40abed997647",
@@ -88,7 +213,8 @@
   "published": "2026-12-15",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "e74ccff4daa2",
@@ -101,7 +227,8 @@
   "published": "2026-12-15",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "c3816b8cf498",
@@ -114,7 +241,8 @@
   "published": "2026-12-15",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "70ec12c11d6d",
@@ -127,7 +255,8 @@
   "published": "2026-12-15",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "7febe27d34d9",
@@ -140,7 +269,8 @@
   "published": "2026-12-15",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "2008c3212fb1",
@@ -153,7 +283,8 @@
   "published": "2026-12-15",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "efe7481d9165",
@@ -166,7 +297,8 @@
   "published": "2026-12-14",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "38d5adb3de81",
@@ -179,7 +311,8 @@
   "published": "2026-10-28",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "d504c70e9af0",
@@ -192,7 +325,8 @@
   "published": "2026-04-24",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "b064382e0245",
@@ -205,7 +339,8 @@
   "published": "2026-01-06",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "0ae6528a13db",
@@ -218,7 +353,8 @@
   "published": "2025-12-07",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "05d2e596fe51",
@@ -231,7 +367,8 @@
   "published": "2025-10-08",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "884ff542dbd1",
@@ -244,7 +381,8 @@
   "published": "2023-05-03",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "8a35878e22f3",
@@ -257,7 +395,8 @@
   "published": "2022-05-29",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "794ef395887c",
@@ -270,7 +409,8 @@
   "published": "2021-05-17",
   "first_seen": "2026-12-15T11:28:58+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "246bd0469737",

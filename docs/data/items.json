@@ -1,5 +1,44 @@
 [
  {
+  "id": "6cf2a1532ced",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "Embassies and Diplomats Send Best Wishes to Ethiopians Celebrating on Meskel Holiday - Fana Media Corporation S.C",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU1pMLWVIQjAyWDBudTAxeVdZWDQ1WDR4bG01SFBPRFRQMy16MEI5bXowNVNSYUR4cHMwSUpFYWo1Mm9CeHNvTVZJb3BTWWdsYVhwdHFod3k2ZTJpZDl1M01HeUlNeXZkdW14emkyY3JWWXFRM25BZ2Qxa082Unh4bGpvWEJoRS1mQjFzMjJodklnUzZqWXBHNUhxSmttSkgxa2gwYlJOTkdFbkhrbjdNWnV5OWVmTFU?oc=5",
+  "summary": "",
+  "published": "2025-09-26",
+  "first_seen": "2026-12-17T00:07:26+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "0e10e2c287d5",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Ethiopia's capital hosts Oromo Irrecha festival - Africanews",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWFFHWFVLdFZ5MjJzaTRBTTN0cGJEZVV3bnFtUmJVOWZweVlMOXlGa0tXSUZ0aUV4dzZfMmhFYVFHOGNnQjNHRkdGNkVWQ3ZibVFwWjJLejd5a3oycFhFNDNsazR4U0IxR2NKWUJmak04TWM4X29TeWpBMV9vVTUwVVNrTm9nMFRQVWllLWNVQdIBlAFBVV95cUxNTFphZGRqeUl5ejZfTVFVc0xuem9aQ2daT2Ytc0gyejd1djRKMkVGVWRjSWhPdFNjOWdOOVRqSEF2ZU15WTlIdjI0OWhRQ2VabHJkVzRDNkNncWRGdkxFT3U5LTlBZURUWm50NFhWNU9fd043U3o0ZzNFTVAxSkl3dVRJdGtKOTFRNEZIeW1XZGtOMTNH?oc=5",
+  "summary": "",
+  "published": "2024-08-13",
+  "first_seen": "2026-12-17T00:07:26+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "9b5017be6a27",
+  "source": "british-council",
+  "channel": "british-council:gnews:1ba389ab",
+  "type": "gnews",
+  "title": "Ethiopia kidnap group back in UK - BBC",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04dkt3UmM1SF80RG9neWdYY25kMTBXeGxVWHZqRzhKQzc5cmlSM0tDMU1fek5Tb2hJc010aGswYkpZZVZ3Wm15QVFXb3FqclZ5Sm9R?oc=5",
+  "summary": "",
+  "published": "2007-03-15",
+  "first_seen": "2026-12-17T00:07:26+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "e58a41a8cda4",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +49,8 @@
   "published": "2026-12-16",
   "first_seen": "2026-12-16T17:16:22+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "1d6650230ebe",
@@ -23,7 +63,8 @@
   "published": "2026-12-16",
   "first_seen": "2026-12-16T17:16:22+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "c32f8ba37cc3",
@@ -36,7 +77,8 @@
   "published": "2026-12-16",
   "first_seen": "2026-12-16T17:16:22+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "a4c68af7e547",
@@ -49,7 +91,8 @@
   "published": "2026-12-16",
   "first_seen": "2026-12-16T17:16:22+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3cd972b07b34",
@@ -62,7 +105,8 @@
   "published": "2026-12-16",
   "first_seen": "2026-12-16T17:16:22+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "2f1105f1af3e",
@@ -75,7 +119,8 @@
   "published": "2026-12-16",
   "first_seen": "2026-12-16T17:16:22+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "04aace5c53a9",
@@ -88,7 +133,8 @@
   "published": "2026-12-16",
   "first_seen": "2026-12-16T17:16:22+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3a2f091cc6ad",
@@ -101,7 +147,8 @@
   "published": "2026-12-16",
   "first_seen": "2026-12-16T17:16:22+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "fe71276fc4d0",
@@ -114,7 +161,8 @@
   "published": "2026-12-16",
   "first_seen": "2026-12-16T17:16:22+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "371b9457a095",
@@ -127,7 +175,8 @@
   "published": "2026-12-16",
   "first_seen": "2026-12-16T17:16:22+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "8c19068dac20",
@@ -140,7 +189,8 @@
   "published": "2026-12-16",
   "first_seen": "2026-12-16T17:16:22+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "8ca40da63714",
@@ -153,7 +203,8 @@
   "published": "2026-07-21",
   "first_seen": "2026-12-16T17:16:22+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "083170414118",
@@ -166,7 +217,8 @@
   "published": "2022-10-20",
   "first_seen": "2026-12-16T17:16:22+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "8f0b0a64318b",
@@ -179,7 +231,8 @@
   "published": null,
   "first_seen": "2026-12-16T17:16:22+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "38b3285531ae",

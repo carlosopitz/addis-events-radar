@@ -1,5 +1,57 @@
 [
  {
+  "id": "bce4f08ba98b",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "To All Our Customers Due to unforeseen government measures, we have been forced to pause our operations temporarily.",
+  "url": "https://t.me/LinkUpAddis/13550",
+  "summary": "To All Our Customers Due to unforeseen government measures, we have been forced to pause our operations temporarily. We sincerely apologise for the inconvenience this may cause and thank you all for your patience through this time. We will announce new updates as we get them. Team Atmosphere @Atmosphere251",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-17T13:09:40+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "7eadf34281b3",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "One corner of Addis Ababa is quietly becoming the preferred address for Ethiopia's banking giants.",
+  "url": "https://t.me/LinkUpPremium/5158",
+  "summary": "One corner of Addis Ababa is quietly becoming the preferred address for Ethiopia's banking giants. But what makes Sengatera and Mexico so attractive, and what is really happening behind this growing concentration of financial power? Read more :…",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-17T13:09:40+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "612660255e6e",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "LinkUp Presents Christmas Blessings holiday bazaar.",
+  "url": "https://t.me/LinkUpAddis/13549",
+  "summary": "LinkUp Presents Christmas Blessings holiday bazaar. Mark your calendars from 02 January to 06 January 2027 for a five-day-long shopping, and entertainment at Defence Officers Club, Tor Hailoch (መኮንኖች ክበብ፣ ጦር ኃይሎች). Vendor registrations are now open. Only limited spaces available. To register as a vendor, contact…",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-17T13:09:40+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "02164ddc33a0",
+  "source": "eu-au",
+  "channel": "eu-au:gnews:c7187f3a",
+  "type": "gnews",
+  "title": "The European Union participates at the launch of the Strategic Plan 2026–2028 of the African Union Office of the Special Envoy on Women, Peace and Security - EEAS",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa3dRaFYtZTNFbVBQUGI0aVBMSlZaeXNWSEtkMTlQbGpIcElKOW1pdjMwVHM5ajhaRzJXZGp1WHNpZnVLTzhJMm4ybUNqTHVRYjF2ZUFPbjVidTRnVjRZZ2pRYkdvX1AzV3BHMFFIYU02VDN0aWxzeW5kQTR5T3NQNWZxTjV0RlhkMENaU3p0Y0YxSXZvOWJZb05zT1NfY3JaSk9rVmpWOTFTVGFJNDN1R0FaSnhlUC1oV3BuSkNYTThkUTVwNm9DZ1lycXNFcGZZRW9wUVpzZ0dUQmZXLWZrd3JEUUIyYVUzR3FYZXlybW4?oc=5",
+  "summary": "",
+  "published": "2026-09-16",
+  "first_seen": "2026-12-17T13:09:40+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "7f46fac4f322",
   "source": "venezuela",
   "channel": "venezuela:gnews:a440fa52",
@@ -10,7 +62,8 @@
   "published": "2026-12-12",
   "first_seen": "2026-12-17T05:55:06+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "c1871e756873",
@@ -23,7 +76,8 @@
   "published": "2026-10-14",
   "first_seen": "2026-12-17T05:55:06+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "16a25db6b7ca",
@@ -36,7 +90,8 @@
   "published": null,
   "first_seen": "2026-12-17T05:55:06+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "6cf2a1532ced",

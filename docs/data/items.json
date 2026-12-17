@@ -1,5 +1,44 @@
 [
  {
+  "id": "7f46fac4f322",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Sheebah Officially Receives ODA Award Won in Addis Ababa - UG Diplomat",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNzZfa1RUaG0zN05SNzdaLTRtQ19QRjczRVRpRHNqb21oTGh0N0lWXzBaVmNzLXNPQXkzbEFTTVZENUZnSEQxRXB3V2N6YmZPRUd3bXBHMjNna1hSM0xqZUYzaEFVME0yUUVoN1RzbUNKWjhXSTlrRE53dm92NkQyazRPQ05IYkhxSlA0bEh6YWVyWXBQ?oc=5",
+  "summary": "",
+  "published": "2026-12-12",
+  "first_seen": "2026-12-17T05:55:06+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "c1871e756873",
+  "source": "usa",
+  "channel": "usa:gnews:63ac1f03",
+  "type": "gnews",
+  "title": "African nations on ‘knife’s edge’ as US embassy warns Americans of long-range attacks - Fox News",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU3VQUEgtX3hyYkNPaUgzLXRZeHRpOC1JYlRYa0JCVG1oYzVwZkR6bVM0ejVMOFNiVXNPVmF5Qkp1TkFqNWhDVkJOeFJnb3lfU2QxdE9GOVowZ1M4WF9JclA1V3dUb0lTeGFPUnpGYzQ1TjB0Z3d0MmJGaHltRUctaHprZ2NkTkVFSG93d3RXM3JKNllLSjd6eDJocnIyOHhQcExUNmhR0gGrAUFVX3lxTFB1aXhWamNkR21WbXd5ekkzOGFmX2lweXBqUHB3ZHRZbnNNWDRmaFd5ZE9zWTRIWkZaQlFmRVlpeUJ6OElZeUFfMVBEd1Z2Tzg1TTVxZFh2NmstWmU3bEJ1WVR2REtHVW5fS1JHZWFsREduVWhWOXcyeTV0RlFKSHExQmhzR01wa3ZKMEhuNEN0SHFvcnJTODAtOF9WdEFtX2dRTUNtRVFKRWY4aw?oc=5",
+  "summary": "",
+  "published": "2026-10-14",
+  "first_seen": "2026-12-17T05:55:06+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "16a25db6b7ca",
+  "source": "alliance",
+  "channel": "alliance:web:ade5dbaa",
+  "type": "web",
+  "title": "French Course Registration (Standard & Intensive) French Class Registration",
+  "url": "https://allianceaddis.org/events/french-course-registration-standard-intensive/",
+  "summary": "Text: Date: Select Month January February March April May June July August September October November December 2026 2027 2028 2029 2030 2031 2032 2033 2034 Monthly Weekly Daily List Grid Tile December 2026 January MO TU WE TH FR SA SU 30 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 French Course Registration…",
+  "published": null,
+  "first_seen": "2026-12-17T05:55:06+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
   "id": "6cf2a1532ced",
   "source": "press-culture",
   "channel": "press-culture:gnews:232c6525",
@@ -10,7 +49,8 @@
   "published": "2025-09-26",
   "first_seen": "2026-12-17T00:07:26+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "0e10e2c287d5",
@@ -23,7 +63,8 @@
   "published": "2024-08-13",
   "first_seen": "2026-12-17T00:07:26+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "9b5017be6a27",
@@ -36,7 +77,8 @@
   "published": "2007-03-15",
   "first_seen": "2026-12-17T00:07:26+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "e58a41a8cda4",

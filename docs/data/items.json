@@ -1,5 +1,44 @@
 [
  {
+  "id": "a38674e35fa3",
+  "source": "usa",
+  "channel": "usa:gnews:63ac1f03",
+  "type": "gnews",
+  "title": "U.S. Ambassador Ervin J. Massinga Concludes Multi-Day Visit to Tigray - U.S. Embassy in Ethiopia (.gov)",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVWR0Wk9YM01vYVgzVEtvcFpzbUtYUm5hZWF6NHYzbVNGaHI5VUV2UWlMVU14N0RWUncxd3NreU1QU3lsY1JEUGhXWWhucHYzTlBabTJXQ1JKWFJBaXRZU3dra3NuM0RnTlphOUpBX3JlTW50cFNIQmgzalk5WW1YTTB1Ym8tRWUwRmIyQTNtd1A2aFp1eTNYcA?oc=5",
+  "summary": "",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-17T19:02:50+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "941782dc5abe",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Christmas Blessings Holiday Bazaar is thrilled to announce our latest partner Safari Kids, a highly reputable curater and organizer of Family Entertainment…",
+  "url": "https://t.me/LinkUpAddis/13551",
+  "summary": "Christmas Blessings Holiday Bazaar is thrilled to announce our latest partner Safari Kids, a highly reputable curater and organizer of Family Entertainment and children's playground, Safari Kids will take over the family entartainment at our bazaar bring a wide variety of physical activities, fun experiences and so…",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-17T19:02:50+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "55a10c34a891",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Addis Ababa’s Retail Scene Gets a Global Upgrade as Carrefour Officially Opens Its Doors Last Wednesday.",
+  "url": "https://t.me/LinkUpAddis/13552",
+  "summary": "Addis Ababa’s Retail Scene Gets a Global Upgrade as Carrefour Officially Opens Its Doors Last Wednesday. Addis Ababa’s shopping landscape is stepping into a new era. Carrefour, the French retail giant established in 1958, has officially launched in Ethiopia through a strategic franchise partnership with Queens…",
+  "published": "2026-12-17",
+  "first_seen": "2026-12-17T19:02:50+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
   "id": "bce4f08ba98b",
   "source": "linkup",
   "channel": "linkup:telegram:4bf32582",
@@ -10,7 +49,8 @@
   "published": "2026-12-17",
   "first_seen": "2026-12-17T13:09:40+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "7eadf34281b3",
@@ -23,7 +63,8 @@
   "published": "2026-12-17",
   "first_seen": "2026-12-17T13:09:40+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "612660255e6e",
@@ -36,7 +77,8 @@
   "published": "2026-12-17",
   "first_seen": "2026-12-17T13:09:40+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "02164ddc33a0",
@@ -49,7 +91,8 @@
   "published": "2026-09-16",
   "first_seen": "2026-12-17T13:09:40+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "7f46fac4f322",

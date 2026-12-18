@@ -1,5 +1,44 @@
 [
  {
+  "id": "16db969e71e2",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "Ugandan Designers Earn Continental Recognition at Africa Sourcing and Fashion Week in Ethiopia - Nilepost",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVmk4Qi1VQkZlN01wcy02MVpmalI0NWhMcmFmaXJoNHZzX3lqdDRqY1N3Y0lUOUd0UktJbTY4VlZEdXFJOFNyT2d2WFpkMnFZNFZHXzNWYkZDc3Zzci0tMmhQTWRwUkVwZjUtWGhCQ1RQWnZnOFJDM2ZIY3BSUjh0dDV2TnhQVGRGYUZFdzRxYTJxUm9velBIbEJ4ak12NFNQbjNHZldMcjRYWXJQYzc1ZkZvSDhFZ3ppbUE0UjlNa1hwOXJMY2Nia9IB0AFBVV95cUxOb2Y0ZC1YS2hRUzZRWjI5RXYyTXhEbzZLOGNXZ0ZxQzV1UjlpNkQzT2pxenA0YzRQenZSckR0cE91dWNLR1pRQ3dIQUNhNjd4VFZNTklkajhORW5UUGdFRU5pNXU4TGxOUVJZbURNNkU0MzFERUNjRzRqV0lGM0g0Z1lob1JvUTRqcUo0a0x0OHVtSkJQTW9iQy1jWWZaRmRNWWcwbVNteEN6RVBhdjVBSTNvRGx4WDhoM0toOGJFSE5ZZVc0YXRISnUxYjB1VERD?oc=5",
+  "summary": "",
+  "published": "2026-11-15",
+  "first_seen": "2026-12-18T12:50:08+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "7311b7da60cf",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "The 10 Best Things To See And Do In Addis Ababa, Ethiopia - Culture Trip",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0RnSnkzX25NWVVLMG9UQkNFeWxmYVhuS2xSeENWbzFDTERjYlJlZG9oSnBEa3VoeWktSmtfVWdmX1VzLWsyZUMzTUF0YWRpZUdvZlI0c0p1Xy1VTkdXSEVnVXlQTkZVMFA4bnV1WHVKeDcxUzI1cGEzQmg1TWEzcWI1SEZ0LUF4LW4xbFBvVDduLWFHRk1TeWxPYWROSTNKZS1BeW8zZDRhNjVBZ1BEZUJZMTZvMXJv?oc=5",
+  "summary": "",
+  "published": "2020-06-26",
+  "first_seen": "2026-12-18T12:50:08+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "10bf2e618db7",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Ethiopia Diminta Buka Kedutaan Besar di Indonesia - Tempo.co",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSHc4RkJpS3hmNzRuWnA0TkZjMEFUQ28wSVRQSWZ2eENSOGdnMWJ3UXBWWHJpaW1zZlZIeTRENElab2liOHliR2MyRGhpeHl4SE5MSzM1dV9IUUZ1bWU2RGJKVUc5R3RKYUQ5akV5MmF1NzJjN3VtQmYxN05LNzNldUxTeEgya2xzemt3YTJzODZsSTJTanl3?oc=5",
+  "summary": "",
+  "published": "2015-02-01",
+  "first_seen": "2026-12-18T12:50:08+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "e215b94b87e1",
   "source": "indonesia",
   "channel": "indonesia:gnews:66e85054",

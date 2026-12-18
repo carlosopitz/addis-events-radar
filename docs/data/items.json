@@ -1,5 +1,57 @@
 [
  {
+  "id": "5ad59f833280",
+  "source": "hilton",
+  "channel": "hilton:gnews:49449a81",
+  "type": "gnews",
+  "title": "State-Owned Hilton Addis Doubles Revenue to 506mln Birr, Pays Out 317mln Birr Dividend - Birr Metrics",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEVITmJmZlgyY0EyY04yc19ZdXJZNTNCU0VaNmd6Yjh0YnZjTDgwUm1Gejh5bzdGaEU3V2dRZlJuS2hSR29jb19GT0Y4NW01NlBHRE9LU1lybmVYM05LaHdYQ0tKSVg0QVdqbVZCZzlra01xRjI5SGlUNmxZYzRTdkV2eFFMdHN3b2VYLWVoWFkxbkJtMk43cnppQTZXUGZvVFg1QXpMZjVXWmpNYnRF?oc=5",
+  "summary": "",
+  "published": "2026-01-06",
+  "first_seen": "2026-12-18T18:56:57+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "c3a70ac549b3",
+  "source": "hilton",
+  "channel": "hilton:gnews:49449a81",
+  "type": "gnews",
+  "title": "Art, Identity, And Empowerment - The Reporter Ethiopia",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BYmhLbV9zcHA0SDJWSVpKNTNja3JhLTZpdzBlQU5uT3JKT3lHOEJKSGR4Z0RpX0xwek1qUDJVTWp1SEU3aFlrWElzcTV1b2RnT184TQ?oc=5",
+  "summary": "",
+  "published": "2025-04-19",
+  "first_seen": "2026-12-18T18:56:57+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "22eaef9deecb",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Masyarakat Indonesia di Ethiopia Peringati Hari Pahlawan - Minanews.net",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa3k5cmIxSk1zbEdLWDVCRktIZEdGbnNWaUFOeTZOREJZV0pmZzlibjFmZkdLV0Z0YmFHaXZLWUU0VWpWRjhDZ0RybEVBWVYzRV9DRjgzX05kMGFvdzhodVlFYkNOTElCUDFCSWlyMUJqYmFoWlY1OE9Od0tmSGNZX082VEE?oc=5",
+  "summary": "",
+  "published": "2019-11-12",
+  "first_seen": "2026-12-18T18:56:57+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "52a0264c3ada",
+  "source": "hilton",
+  "channel": "hilton:gnews:49449a81",
+  "type": "gnews",
+  "title": "Hilton Addis Ababa completes its refurbishment - Hotelier Middle East",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTmdQZFdLa1RGdkhlRkpVWjc1Y0NfVy1lNXlTT1Bnc0NXY1ZpcXZYTk04SGRrTktkRnZVakdWd2FwY3ZrLTNCNkNaVkJ1SjBrSkt2cWxkZUZZdlViZXFEeGlYNEt5YkpTMU1ZbkcxWGdxaE0wZVBlajFRaDFqS3p2em9QZVRNNWZFMVphQjNhbEU1dGFjeGQ1NXdpbEM?oc=5",
+  "summary": "",
+  "published": "2019-03-11",
+  "first_seen": "2026-12-18T18:56:57+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "16db969e71e2",
   "source": "press-culture",
   "channel": "press-culture:gnews:232c6525",
@@ -10,7 +62,8 @@
   "published": "2026-11-15",
   "first_seen": "2026-12-18T12:50:08+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "7311b7da60cf",
@@ -23,7 +76,8 @@
   "published": "2020-06-26",
   "first_seen": "2026-12-18T12:50:08+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "10bf2e618db7",
@@ -36,7 +90,8 @@
   "published": "2015-02-01",
   "first_seen": "2026-12-18T12:50:08+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "e215b94b87e1",

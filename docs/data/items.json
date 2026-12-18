@@ -1,5 +1,70 @@
 [
  {
+  "id": "3e9c4f3a1c8b",
+  "source": "eu-ethiopia",
+  "channel": "eu-ethiopia:gnews:fb936eed",
+  "type": "gnews",
+  "title": "EU and Ethiopia pledge closer ties amid shifting regional security challenges - The Brussels Times",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeDJaSnh6OUNTMGVnbHc4ZUtLQXFLb0RNbU1Gbm85azVRSW11YUl1MFJGajIxdjJaM0FxLVhHT2c5LXE2ZFFuckZBZUpIeUdhSjItVDhPR3o5ZTBRSm9ndy14MmxxMFFKTXA1c0ZlZ2ZCRWNEVnNhZXM0SHh1YklTc0RETUNkMC1XNXYyd0R3Qm9SWUZpUlVmX2JFQzdUN1hWTndXREtUdEN2MlpEd2t2LTRwOWJDdw?oc=5",
+  "summary": "",
+  "published": "2026-07-20",
+  "first_seen": "2026-12-18T23:43:39+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "d8abb41d53a2",
+  "source": "eu-ethiopia",
+  "channel": "eu-ethiopia:gnews:fb936eed",
+  "type": "gnews",
+  "title": "EU Delegation, Member States’ Diplomatic Missions Welcome the Holding of the 7th Ethiopian General Election - ENA English",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HV3k3VWo2ZHR1MzlSUEpzUmZoRnRibFFHanMxaEVYLUxsUHVXQ1ZBYTRQdkFMSFhzWXNaUG4xdFB6Tmc0WTBYaUlncklRc08tTEE?oc=5",
+  "summary": "",
+  "published": "2026-06-03",
+  "first_seen": "2026-12-18T23:43:39+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "7df9a19b6557",
+  "source": "malaysia",
+  "channel": "malaysia:gnews:b57d9e9a",
+  "type": "gnews",
+  "title": "PM Anwar tiba di Addis Ababa, Ethiopia bagi mulakan lawatan bersejarah ke Afrika - Saluran 122",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVM3QjMtWTNEX3hVaV9GNENlNGlsRHlObDV0NERhRjVRbHdPakdjTnpSaVFFOVNlVVNfdVNEVFUtblh5MFd4aXJlcWRJTmRIZ0lidXJ6cWNmdFplc3gxVHdoR3pDTGh6R2x3MXRhWTAzQWNGR0ZGNjVkcVVJZXU2Z0tRNXU3RW5helBSR1N2Z0NZTl9yTEpVdzNMem5abkVCVTNUZHUzQmNVcWxFLUJhZ0UtNjgzbHM?oc=5",
+  "summary": "",
+  "published": "2025-11-18",
+  "first_seen": "2026-12-18T23:43:39+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "7a392a1de188",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Dubes Al Busyra Basnur, Terima Penghargaan Dari Ethiopia - RM.ID",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM0lTMV9fdGJ4eVk5ZnZENVJDODJqcFZ2TGY0bXlVdkw5Snd5VF85WG5ZcXNnaktfYWVtWkFIZGQ3N0J4aHFDTTJPLUpBUTZ4bFVvY3MyQ1NzQUdvZHRXUEVraEFPWG1vZnZNMnE1UTRVMi1GRGsxelBmZlp0Rm9tblgxUTgybU1mYWNrR1RvYm01YmxtdUsydy01eVg1eV80Y1JN?oc=5",
+  "summary": "",
+  "published": "2019-12-14",
+  "first_seen": "2026-12-18T23:43:39+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "7d8c39c4e628",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Di Ethiopia dan Djibouti Jokowi-Ma'ruf unggul - ANTARA News Makassar",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZzRXT2pMTFBKa1dGWnZEcUFaaEJqOUV4T0o1V3o3WEpIN25ZR1ZYSmt4c3JjY1BBV2wtOGVZWWhWWG8tQ255bk5pUGo1WHFYYzZuUGZPSGFwYVNNLVZZMW8yMkZ5U1lOOXIxcTBfaEpOQVk4ZXVkekNSZHl0aF9iSUlOTWJyQk9wZndZQ1FFa0RKamFQ?oc=5",
+  "summary": "",
+  "published": "2019-04-18",
+  "first_seen": "2026-12-18T23:43:39+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "5ad59f833280",
   "source": "hilton",
   "channel": "hilton:gnews:49449a81",
@@ -10,7 +75,8 @@
   "published": "2026-01-06",
   "first_seen": "2026-12-18T18:56:57+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "c3a70ac549b3",
@@ -23,7 +89,8 @@
   "published": "2025-04-19",
   "first_seen": "2026-12-18T18:56:57+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "22eaef9deecb",
@@ -36,7 +103,8 @@
   "published": "2019-11-12",
   "first_seen": "2026-12-18T18:56:57+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "52a0264c3ada",
@@ -49,7 +117,8 @@
   "published": "2019-03-11",
   "first_seen": "2026-12-18T18:56:57+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "16db969e71e2",

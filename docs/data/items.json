@@ -1,5 +1,31 @@
 [
  {
+  "id": "ccb95a0b0d8b",
+  "source": "usa",
+  "channel": "usa:gnews:63ac1f03",
+  "type": "gnews",
+  "title": "Information for U.S. Citizens of Ethiopian Origin: One-Time Waiver of Overstay Penalties - U.S. Embassy in Ethiopia (.gov)",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUG1scnd3aTFYbW9SMlAtcVZwX01qdXpqMlR2LUV1MGU4Mm15ODFRWXRUdnlKZWh1c3doeUthZWtqMTBWb1ZRMFJkTzJ6YU9Jakp1YllZNi1hblB6dV93XzFOWm1vb1RfTlZQdFctT2MxbGM2Yk9EdERqb3pDVjJOVV9tODF2SmxzX3puTXN0YlFRVzlTTEhfY28tZzlMM2hGc0FLeTExYjZaVnBVaUppeml3?oc=5",
+  "summary": "",
+  "published": "2026-03-25",
+  "first_seen": "2026-12-19T17:09:34+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "feba647a9a6d",
+  "source": "usa",
+  "channel": "usa:gnews:63ac1f03",
+  "type": "gnews",
+  "title": "The U.S. Embassy Renews Support for Ethiopian Higher Education as Part of International Education Week - U.S. Embassy in Ethiopia (.gov)",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU3BXN2hMUTNkTW5LTWxkd2ZBaEFmTGEzeFNITEFVR0dILTc5ejZtZF96bVRHQnBCSzFlUnVPdGlrN29DMkJXMWRxVkZPX2pFR3dGQ0VGTGNrU3RfR0cwQ3JwLUpvRS1MYlJ1eFk5dnNPQm1tOW95djBicFNfT3hCUnJuNWpPMXNnQnNTRGxKanlTVU5GeXlsQnFtalhtd1hBczlscWZ6RVd3OGNnNlZMYWU4TFQzWl9CalNtUEZnY1NxVjRKM0E?oc=5",
+  "summary": "",
+  "published": "2024-12-06",
+  "first_seen": "2026-12-19T17:09:34+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "64661924e344",
   "source": "linkup",
   "channel": "linkup:telegram:4bf32582",
@@ -10,7 +36,8 @@
   "published": "2026-12-19",
   "first_seen": "2026-12-19T12:14:09+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "d07ce48ab43c",
@@ -23,7 +50,8 @@
   "published": "2026-12-19",
   "first_seen": "2026-12-19T12:14:09+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "ce0772a55167",

@@ -1,5 +1,57 @@
 [
  {
+  "id": "dce4a7ea59d3",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Museveni receives Ambassador Fernandes credentials as Venezuela establishes diplomatic mission in Uganda - UG Diplomat",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPellCRk1RZmtub1d6ZFBKMFg4d3B1c0RMZkg2aXhzMnZJTVFCVk5wZHNVbzA4a3FPSHBUM1dmMmExZDJZVFk2NlFBVUE4SjhvN0ZIaENsVzJkbFFrMGhIQjZPaUFNWGFUVXBpVFVDbHlBQ1FGTWwyclFmQklSei1VRFJnZldfeUJCc1FkbDktLVg3VHNuc1BQQ3NLT2cxNFU5RldzOElpUFpRcFFSWER1aDEwc2V1NVlVUWFHRnRkUkNEQzl6RlltMDNtcHk3QU9jckE?oc=5",
+  "summary": "",
+  "published": "2026-12-19",
+  "first_seen": "2026-12-19T21:21:42+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "e2825b457feb",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "The Venezuela Precedent: What A Shifting World Order Means For The Horn - The Reporter Ethiopia",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tdFNqaTNmUUpfQjlEdldxN3J5ejNmaG1nN2U0YlV5V0FpZGU3N2Z5dm1fZkNKUFJERU1QNTUxaEM5SlR4RWc0NkIycVJIdTZETTNWeQ?oc=5",
+  "summary": "",
+  "published": "2026-01-10",
+  "first_seen": "2026-12-19T21:21:42+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "fc877bf1755c",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Jokowi-Ma'ruf menang di Ethiopia dan Djibouti - ANTARA News Yogyakarta",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQODRjcmU4eXVEbjdmOUFfQ1YySFJuTThfLVVlYWZDekhUbnY1Tk5NaWRDYUNHanoyV3ZhVkpFaC1ncFZIbnJKbGxHRjNMNnpiekhVcG9EdHlvY1h5ZkpkRUlDVVhXejlWR3FfM19sMFg1ZTNWdnRsVW84ZWtoaEdXN3d2WS1nTEJfLTBVeFdxMXo?oc=5",
+  "summary": "",
+  "published": "2019-04-17",
+  "first_seen": "2026-12-19T21:21:42+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "85aada9b2590",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "The exhibition “Living Heritage: Exploring the Intangible” travels all around the world - UNESCO Intangible Cultural Heritage",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmZWpoSXkzbVNFR29wMnVYT1NXU2Utbjh6ck5ocWJMZXQ1S1pEekVlT3FYQVdsWVRoeUl4alBNWW1aSVVudENYYzdLdURNenRGQW9fWHZxTV85ZVVfeF9zVENMaVU?oc=5",
+  "summary": "",
+  "published": "2017-05-12",
+  "first_seen": "2026-12-19T21:21:42+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
   "id": "ccb95a0b0d8b",
   "source": "usa",
   "channel": "usa:gnews:63ac1f03",
@@ -10,7 +62,8 @@
   "published": "2026-03-25",
   "first_seen": "2026-12-19T17:09:34+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "feba647a9a6d",
@@ -23,7 +76,8 @@
   "published": "2024-12-06",
   "first_seen": "2026-12-19T17:09:34+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "64661924e344",

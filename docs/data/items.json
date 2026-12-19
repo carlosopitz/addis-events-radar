@@ -1,5 +1,31 @@
 [
  {
+  "id": "64661924e344",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "SaQ Jam is Hosting Comedy & Jazz Night Christmas Edition on December 25 at Refentii Mall, Bole Bulbula.",
+  "url": "https://t.me/LinkUpAddis/13557",
+  "summary": "SaQ Jam is Hosting Comedy & Jazz Night Christmas Edition on December 25 at Refentii Mall, Bole Bulbula. Doors Will Be Open at 4:00 PM With the Show Starting at 6:30 PM. Get Ready for an Evening of Entertainment & Music. Tap Here For Ticket",
+  "published": "2026-12-19",
+  "first_seen": "2026-12-19T12:14:09+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "d07ce48ab43c",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "Imagine going to work, getting through eight hours and leaving without remembering a single thing about your day.",
+  "url": "https://t.me/LinkUpPremium/5159",
+  "summary": "Imagine going to work, getting through eight hours and leaving without remembering a single thing about your day. Would you sign up for that? That's the idea behind Severance. A series that turns the idea of work-life balance into something much darker, raising questions about corporate culture. Read more :…",
+  "published": "2026-12-19",
+  "first_seen": "2026-12-19T12:14:09+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
   "id": "ce0772a55167",
   "source": "pakistan",
   "channel": "pakistan:gnews:a03ae46b",
@@ -10,7 +36,8 @@
   "published": "2026-02-18",
   "first_seen": "2026-12-19T05:16:22+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "ffd9c7f7fc08",
@@ -23,7 +50,8 @@
   "published": "2023-03-04",
   "first_seen": "2026-12-19T05:16:22+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "3e9c4f3a1c8b",

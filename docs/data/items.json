@@ -1,5 +1,31 @@
 [
  {
+  "id": "ce0772a55167",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Recep Tayyip Erdoğan’s strategic visit to Addis Ababa - horn review",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNmkycHE4MVYwaDd4UVY2TUZIRXgyel9zZnFQVVhqMlEzZFJVMzlMeW12WVJxbUMxNkFHejFzSHpVNG9LeGZFYVZWWDF0NC1yZGprODg2aVpQRk9OTmlMNWxIbnBqeHlnanJEZFJrUDFIUW9VNXRWRHF1VzgyekhCU1psOURsLUpQM3N0anU4RG0?oc=5",
+  "summary": "",
+  "published": "2026-02-18",
+  "first_seen": "2026-12-19T05:16:22+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "ffd9c7f7fc08",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Embassies of Five Countries, UNESCO Celebrate International Nowruz Day in Addis - ENA English",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55NzFXZGI3SFVYd1JXZGU1MktDd1VQcEpHMko4UFhObTRVTXcteUxiRkE3akZMMTB1QlNmdTJiWHFxS1JveUtFSFdUcnVEUQ?oc=5",
+  "summary": "",
+  "published": "2023-03-04",
+  "first_seen": "2026-12-19T05:16:22+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
   "id": "3e9c4f3a1c8b",
   "source": "eu-ethiopia",
   "channel": "eu-ethiopia:gnews:fb936eed",
@@ -10,7 +36,8 @@
   "published": "2026-07-20",
   "first_seen": "2026-12-18T23:43:39+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "d8abb41d53a2",
@@ -23,7 +50,8 @@
   "published": "2026-06-03",
   "first_seen": "2026-12-18T23:43:39+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "7df9a19b6557",
@@ -36,7 +64,8 @@
   "published": "2025-11-18",
   "first_seen": "2026-12-18T23:43:39+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "7a392a1de188",
@@ -49,7 +78,8 @@
   "published": "2019-12-14",
   "first_seen": "2026-12-18T23:43:39+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "7d8c39c4e628",
@@ -62,7 +92,8 @@
   "published": "2019-04-18",
   "first_seen": "2026-12-18T23:43:39+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "5ad59f833280",

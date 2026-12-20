@@ -1,5 +1,44 @@
 [
  {
+  "id": "ea1ef4f86bab",
+  "source": "euff",
+  "channel": "euff:gnews:e760266e",
+  "type": "gnews",
+  "title": "Forex Auction Demand Surges as Birr Weakens Further - EtBusinessView",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZXhRVjNoTTVhdkFyVC1sNndnTVJSRFY0U0tWVkJyNG1LMW9uWTFSZFlKNk5nZ3VhdG5hd2ZNZnUwb1Nyb0NHX2dqaDlQYUdOWHpxQzNoOHR3eVFzRllzMlJJdGlzZTM2QzdZQU9NTUVaeldLTFc2blRNb3RXTFpVQXQ5NTlTdVNYMm9teHJPY1FGV1kt?oc=5",
+  "summary": "",
+  "published": "2026-08-12",
+  "first_seen": "2026-12-20T20:07:42+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "9ce11f1c5bb9",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Ethiopia berharap Indonesia berbagi pengalaman kembangkan pariwisata - ANTARA News Kalsel",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb0pqbTYzcGw0ai1zNHR1TUhYNDJZMERHUEc2c3ZabnJuUFIxb2ZMWDdYWVN1Q3QxeVA4N01jaHN5ZEpMWEstT0hYdnVaYlgyUF9OcmJQcno2NmozcFNRTi00T3JJUTBwV2Qyb1BsenJPZFprYU41YWVjV2tlUTRyOEdIWDlOeklfMGJFLXhxekxyZzQ2d2JyTzlERU5TZ2Zwc1JyeUlCeGJmUksyNS1rRGZjaTRZNURKbnNlTWhzMVB6ZURoYmtOWHJSclVJRnVm0gG3AUFVX3lxTFBEcmt2T256eW1WcW81aTV5SzZoZkVPbDByR3ZTT2lLNkpaelpiWjI1SEl1WExIY1VPYUc2REhUdHo5c05ucUltOVdQcmo4XzRSVlRoNlY0Umh6R0w3Qk82dVloWnVtcUpOVjRKbVY3aFRydFlPZlVtLTZObkdJcEhmS3hTQWFYbjZBU0dCZ1Utb1B6S3E5eTZVcmk1RGVLVXR5NkdkbGx6MTBLRXNLQ2tzd2cyMldaZw?oc=5",
+  "summary": "",
+  "published": "2021-09-25",
+  "first_seen": "2026-12-20T20:07:42+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "a74f7b5fb677",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Africa week for pictures: 22 - 28 September 2017 - BBC",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PVUJGWl9sN1l1dkU5Nlp2Q1BsUGNRMURjVW1SQXpBVDhWUjc3QTloRHhwUDlKTVRjUEhDN0VVY2ttRGJBUC13QjZ6Zm5ZaGJYTXfSAVdBVV95cUxPVjFoOXlDaXh6ZFBVb1l5TUUtNEVzdm91UlZmWVVHNVRZVGZvMGw0SXppcUREcWh4WVFhZEhDOHFSV1h3ZGFMTnV4MzkyR0wyeHl0VnYwT3M?oc=5",
+  "summary": "",
+  "published": "2017-09-29",
+  "first_seen": "2026-12-20T20:07:42+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "bf86e24d6379",
   "source": "pakistan",
   "channel": "pakistan:gnews:a03ae46b",
@@ -10,7 +49,8 @@
   "published": "2026-11-25",
   "first_seen": "2026-12-20T14:37:32+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "650c187652a9",
@@ -23,7 +63,8 @@
   "published": "2026-09-12",
   "first_seen": "2026-12-20T14:37:32+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "6102d179829f",
@@ -36,7 +77,8 @@
   "published": "2026-07-06",
   "first_seen": "2026-12-20T14:37:32+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "aecd7547bc0d",
@@ -49,7 +91,8 @@
   "published": "2026-01-19",
   "first_seen": "2026-12-20T14:37:32+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "6b8d50ac8884",
@@ -62,7 +105,8 @@
   "published": "2025-11-13",
   "first_seen": "2026-12-20T14:37:32+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "9ed67d48a692",
@@ -75,7 +119,8 @@
   "published": "2025-10-11",
   "first_seen": "2026-12-20T14:37:32+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "72c89c2d6ac8",
@@ -88,7 +133,8 @@
   "published": "2025-10-02",
   "first_seen": "2026-12-20T14:37:32+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "b2f359e04c9d",
@@ -101,7 +147,8 @@
   "published": "2025-09-26",
   "first_seen": "2026-12-20T14:37:32+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "67222dd09194",
@@ -114,7 +161,8 @@
   "published": "2025-05-09",
   "first_seen": "2026-12-20T14:37:32+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "27519a20e044",
@@ -127,7 +175,8 @@
   "published": "2025-01-07",
   "first_seen": "2026-12-20T14:37:32+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "b9752e95f006",
@@ -140,7 +189,8 @@
   "published": "2024-09-13",
   "first_seen": "2026-12-20T14:37:32+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "cb75ee73fe77",
@@ -153,7 +203,8 @@
   "published": "2016-07-06",
   "first_seen": "2026-12-20T14:37:32+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "4c00ae56f835",

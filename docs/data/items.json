@@ -10,7 +10,8 @@
   "published": "2026-12-19",
   "first_seen": "2026-12-19T21:21:42+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "e2825b457feb",
@@ -23,7 +24,8 @@
   "published": "2026-01-10",
   "first_seen": "2026-12-19T21:21:42+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "fc877bf1755c",
@@ -36,7 +38,8 @@
   "published": "2019-04-17",
   "first_seen": "2026-12-19T21:21:42+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "85aada9b2590",
@@ -49,7 +52,8 @@
   "published": "2017-05-12",
   "first_seen": "2026-12-19T21:21:42+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "ccb95a0b0d8b",

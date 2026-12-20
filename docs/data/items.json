@@ -1,5 +1,161 @@
 [
  {
+  "id": "bf86e24d6379",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Ethiopia, Pakistan Agree to Deepen Defence and Aviation Cooperation - ENA English",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Hc1FaRUFGbjR4YWUzbEQzYUE2cm1FZUZjYjRRWkVYalEwMGtlbnNvdGdEajU2UWRndVRtMTRlNlRpR3RoSHlzSDRPaHZrRUN5YlE?oc=5",
+  "summary": "",
+  "published": "2026-11-25",
+  "first_seen": "2026-12-20T14:37:32+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "650c187652a9",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Embassy celebrates Ethiopian New Year - The News Pakistan",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0clNUT0RvNTJIekpCLXpLMmwzazFFcG55T2JFdGpuWVdLdUVSZmwtT0JwM2l5SXY2Ym02d3RNQVYxY1lsdXRrZk9leTdXbWNzV1M0aTRkb1ZIclYtXzhOOWw1dlJVWk9icFcydXhsbDFBYlQ3SXNsTVBhY1lkOU0?oc=5",
+  "summary": "",
+  "published": "2026-09-12",
+  "first_seen": "2026-12-20T14:37:32+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "6102d179829f",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "U.S. Ambassador Ervin J. Massinga’s Remarks During the 250th Independence Day Celebration in Addis Ababa - U.S. Embassy in Ethiopia (.gov)",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVHcxMzJlXzB2RTRwNWJNdFV4LXhSTUZWNmxESmRPZDhWaC1YRjFqUjFyNW9Rd2dvWGJpTlQ1M2hlMnU3QnM1aVdESlNlcjNfaHJsSENNU0t6YjRXOXVidExnbTVxSndnd0NJNWlKbnJ4cUlnRGxPeEgyX1pZMmFTbkQ5Q1JKa09LZTgzOTZDd2VPdmc3bzdRQVdzRWFwX25acUZTWGJrVDRhV3NtWVR4UHY2VmJodlhST1NEcS1kLWoya205Vmc?oc=5",
+  "summary": "",
+  "published": "2026-07-06",
+  "first_seen": "2026-12-20T14:37:32+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "aecd7547bc0d",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "In Pictures 2 #Ethiopians across the country celebrate Timket (#Epiphany)—recognized by #UNESCO as an intangible cultural heritage of humanity—one of the Ethiopian Orthodox Church’s most sacred festivals, marked by…",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWGxINE9JdE0zRU1IWFZaSW9RbTZiUU81ODhKaTU2b2ZfeXQ0QnR5ME96TUlWSDdsNnFCN2M4TEZ4RzkwUU1HQlhkSk9tblRDNGJZaEpZamVISmV5WTZqSWZxOFo1bm1pMzJKTE93bWl5NnhqbzlrZjlVS2FDOE81X1REcGwtMGpKOGs4VDBlaGZzeGozXy0yTnU2Q1BpVjJITmEyRml3SW9wdmt1eFpEZzNjbmk1U0Q1WGZobk1HaV96LUVPZ3h3M1BLQlo1b1dZM0llTGpUZVY1UnVzTmc?oc=5",
+  "summary": "",
+  "published": "2026-01-19",
+  "first_seen": "2026-12-20T14:37:32+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "6b8d50ac8884",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "4 Daily Flights, One Big Opportunity: Uganda–Ethiopia Ties Spotlighted in Addis At Independence Fete - UG Diplomat",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMkx5WWpDVEhHSG1NMTFjNkFPZkRYa0oxTnVFWlducGxERTNqSDlWU2NLNUYwcUVqYTBQZlBLQWZuaWI3WkRxeFo1WjRIWk95SE50cnBWNWUyRXN1MklPRnNhb183RDBoSFhiNkpnNlJlaTdoU0duNmdWaEhhRnhqSXc2TkdIMmlqZjZnZ3YzSDloYW81RFB4U21kQ1k1V0JGaTVERFd3SDI4allTQ1BJVE44TFowQksySW44RlV1RQ?oc=5",
+  "summary": "",
+  "published": "2025-11-13",
+  "first_seen": "2026-12-20T14:37:32+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "9ed67d48a692",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "PM Abiy Ahmed’s Book ‘Medemer Generation’ Translated into Urdu, Now Available in Pakistan - Fana Media Corporation S.C",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNemhQR0hkZkF4ckVUeWpaWWUyb2xkd1NXdEtKMlIyYVU0aVVERWp3Mi1ET2RXU2xnOE9kMlZwT3dFeEczcm0xTUJ2dkUwejZTUS0yZUZNVEs0ZGJjZzNhOVEzNHROcVFZc2thVmRQWEQwZGV4RXgzdnZPaXd5SVlMMnRMRXJHSUwzdGtpYVJtU1diSEtqVHNWTVJJejNRV21ZeFhvMjI0QmRfSXh2cjNpYmJjTzBjUE8z?oc=5",
+  "summary": "",
+  "published": "2025-10-11",
+  "first_seen": "2026-12-20T14:37:32+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "72c89c2d6ac8",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Ethiopia and Pakistan pledge to deepen cooperation across multiple sectors - Fana Media Corporation S.C",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzhocllDckcxazc5RllsMng5Z2ZSQ2lIckRpV3FYM3hvYWRqY01DeW4wX1R1X0dNYkF3b1dxMkZvNm1JMUxEb0Y2d3B3Ui1YeUIzVjZDOUx4Z0NkS2VlS2pXZG5IUUppTlUwZmpDczI2T1JZLXZYX1RBaXRYQUJrY3ZUdGlOcGd2RVZRbHFjVEFhcjRGN1lyblYybGNRRUxfakRZcFBHUzRJZw?oc=5",
+  "summary": "",
+  "published": "2025-10-02",
+  "first_seen": "2026-12-20T14:37:32+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "b2f359e04c9d",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Embassies and Diplomats Send Best Wishes to Ethiopians Celebrating on Meskel Holiday - Fana Media Corporation S.C",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU1pMLWVIQjAyWDBudTAxeVdZWDQ1WDR4bG01SFBPRFRQMy16MEI5bXowNVNSYUR4cHMwSUpFYWo1Mm9CeHNvTVZJb3BTWWdsYVhwdHFod3k2ZTJpZDl1M01HeUlNeXZkdW14emkyY3JWWXFRM25BZ2Qxa082Unh4bGpvWEJoRS1mQjFzMjJodklnUzZqWXBHNUhxSmttSkgxa2gwYlJOTkdFbkhrbjdNWnV5OWVmTFU?oc=5",
+  "summary": "",
+  "published": "2025-09-26",
+  "first_seen": "2026-12-20T14:37:32+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "67222dd09194",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Ethiopia's Economic Growth Spurs Interest from Pakistani Investors: Ambassador Atif Sharif Mian - ENA English",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1NkoyQm5hVm1VVDFQTWhHWEh6cEEtTWZKbFlVajBjbUFBaklWZV9rZEVGYlFuN0U3VjhCNDFVckEwTzlBX050V0RfRWhiLWRjVmc?oc=5",
+  "summary": "",
+  "published": "2025-05-09",
+  "first_seen": "2026-12-20T14:37:32+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "27519a20e044",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Embassies, Ambassadors & Heads of Int’l Organizations Extend Best Wishes on Ethiopian Christmas - ENA English",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CTXVxT1dWTDhlTFhKcDFWazJ3cGZvdGYzYUtUTkYycmpFeWYtdExkaDV6dmlRUjc5UWNMQVN6b3lCVjRQbThBVlo0RDhMYm9QZ1E?oc=5",
+  "summary": "",
+  "published": "2025-01-07",
+  "first_seen": "2026-12-20T14:37:32+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "b9752e95f006",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "U.S. Embassy Ethiopia Hosts Successful U.S. University Fair - U.S. Embassy in Ethiopia (.gov)",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDBlYU5ZSnVWMXRSbl8tV3lnV3BjQVBvZENwNzQ0RWZXZC12c2gxaVZZUWwyY3p4aTJVZ0pEbnJhamlBTHhxczVLdzd3RFVBbzBQN1QxUm03N3REQy1DSmxmWjByazA1QVp3dmp6bTBGRThjSkt0NnB2ZG50TWNCbHdVemFIVi1ZWUFn?oc=5",
+  "summary": "",
+  "published": "2024-09-13",
+  "first_seen": "2026-12-20T14:37:32+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "cb75ee73fe77",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Beautiful, bright photos of Muslims celebrating the festival of breaking the fast - Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX293Q3hwbkRMQmY0ZGQ2Qms2N1Eybm80OU1xTDVEMkFDY19iTDBMU1lQcnplQVJuVzZnVUJUR2dKVVktR2FHN0p4TDctUEJ2NGlZdkpMWEJKcGlrMGIzSHZyeDZhRlpoczU5Z2I2aDNuQU5iaUhXelpXTld4SE10WmwxWQ?oc=5",
+  "summary": "",
+  "published": "2016-07-06",
+  "first_seen": "2026-12-20T14:37:32+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
   "id": "4c00ae56f835",
   "source": "venezuela",
   "channel": "venezuela:gnews:a440fa52",
@@ -10,7 +166,8 @@
   "published": "2026-12-20",
   "first_seen": "2026-12-20T08:13:38+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "c02fbdd76f59",
@@ -23,7 +180,8 @@
   "published": "2026-12-19",
   "first_seen": "2026-12-20T08:13:38+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "92df4fcccfa1",
@@ -36,7 +194,8 @@
   "published": "2026-11-12",
   "first_seen": "2026-12-20T08:13:38+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "f140d44c7470",
@@ -49,7 +208,8 @@
   "published": "2020-09-21",
   "first_seen": "2026-12-20T08:13:38+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "9c7e3176b756",
@@ -62,7 +222,8 @@
   "published": "2019-12-09",
   "first_seen": "2026-12-20T08:13:38+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "dce4a7ea59d3",

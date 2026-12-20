@@ -10,7 +10,8 @@
   "published": "2026-08-12",
   "first_seen": "2026-12-20T20:07:42+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "9ce11f1c5bb9",
@@ -23,7 +24,8 @@
   "published": "2021-09-25",
   "first_seen": "2026-12-20T20:07:42+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "a74f7b5fb677",
@@ -36,7 +38,8 @@
   "published": "2017-09-29",
   "first_seen": "2026-12-20T20:07:42+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "bf86e24d6379",

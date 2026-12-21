@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-14T21:39:42+00:00",
+ "checked": "2026-12-21T12:21:38+00:00",
  "sources": {
   "goethe": {
    "id": "goethe",
-   "checked": "2026-12-14T21:39:33+00:00",
+   "checked": "2026-12-21T12:21:28+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -11,7 +11,7 @@
   },
   "alliance": {
    "id": "alliance",
-   "checked": "2026-12-14T21:39:33+00:00",
+   "checked": "2026-12-21T12:21:28+00:00",
    "links": {
     "facebook": [
      "https://web.facebook.com/aefaddis/?_rdc=1&_rdr"
@@ -31,7 +31,7 @@
   },
   "iic": {
    "id": "iic",
-   "checked": "2026-12-14T21:39:33+00:00",
+   "checked": "2026-12-21T12:21:28+00:00",
    "links": {
     "facebook": [
      "https://www.facebook.com/iicaddisababa"
@@ -52,7 +52,7 @@
   },
   "british-council": {
    "id": "british-council",
-   "checked": "2026-12-14T21:39:33+00:00",
+   "checked": "2026-12-21T12:21:28+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -60,7 +60,7 @@
   },
   "eu-ethiopia": {
    "id": "eu-ethiopia",
-   "checked": "2026-12-14T21:39:33+00:00",
+   "checked": "2026-12-21T12:21:28+00:00",
    "links": {
     "x": [
      "https://twitter.com/EUinEthiopia"
@@ -71,13 +71,14 @@
    },
    "feeds": [],
    "newsletter": [
+    "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/?utm_source=brevo&utm_medium=email&utm_campaign=AUTOMATED%20-%20Alert%20-%20Newsletter&utm_id=3318",
     "https://www.eeas.europa.eu/news-channels_en?s=98"
    ],
    "error": null
   },
   "eu-au": {
    "id": "eu-au",
-   "checked": "2026-12-14T21:39:33+00:00",
+   "checked": "2026-12-21T12:21:28+00:00",
    "links": {
     "x": [
      "https://twitter.com/EUtoAU"
@@ -94,7 +95,7 @@
   },
   "euff": {
    "id": "euff",
-   "checked": "2026-12-14T21:39:33+00:00",
+   "checked": "2026-12-21T12:21:28+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -102,7 +103,7 @@
   },
   "austria": {
    "id": "austria",
-   "checked": "2026-12-14T21:39:33+00:00",
+   "checked": "2026-12-21T12:21:28+00:00",
    "links": {
     "x": [
      "https://twitter.com/AustriainET"
@@ -117,23 +118,15 @@
   },
   "germany": {
    "id": "germany",
-   "checked": "2026-12-14T21:39:33+00:00",
-   "links": {
-    "x": [
-     "https://twitter.com/GERonAfrica",
-     "https://x.com/GerEmbAddis"
-    ],
-    "facebook": [
-     "https://www.facebook.com/GermanEmbassyAddis"
-    ]
-   },
+   "checked": "2026-12-21T12:21:28+00:00",
+   "links": {},
    "feeds": [],
    "newsletter": [],
-   "error": null
+   "error": "https://addis-abeba.diplo.de/et-de: HTTPError 400 Client Error: Bad Request for url: https://addis-abeba.diplo.de/.enodia/challenge?redirect=%2Fet-de"
   },
   "france": {
    "id": "france",
-   "checked": "2026-12-14T21:39:33+00:00",
+   "checked": "2026-12-21T12:21:29+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -141,7 +134,7 @@
   },
   "italy": {
    "id": "italy",
-   "checked": "2026-12-14T21:39:33+00:00",
+   "checked": "2026-12-21T12:21:29+00:00",
    "links": {
     "x": [
      "https://twitter.com/ItalyinEthiopia"
@@ -162,15 +155,37 @@
   },
   "spain": {
    "id": "spain",
-   "checked": "2026-12-14T21:39:33+00:00",
-   "links": {},
+   "checked": "2026-12-21T12:21:29+00:00",
+   "links": {
+    "facebook": [
+     "https://www.facebook.com/EmbEspEtiopia/?fref=ts",
+     "https://www.facebook.com/Exteriores.maec"
+    ],
+    "x": [
+     "https://twitter.com/EmbSpainAddis",
+     "https://twitter.com/MAECgob",
+     "https://x.com/spainmfa"
+    ],
+    "youtube": [
+     "https://www.youtube.com/user/canalmaectv"
+    ],
+    "instagram": [
+     "https://www.instagram.com/exteriores.maec"
+    ],
+    "bluesky": [
+     "https://bsky.app/profile/exterioresgob.bsky.social"
+    ],
+    "linkedin": [
+     "https://es.linkedin.com/company/ministerio-de-asuntos-exteriores-union-europea-y-cooperacion"
+    ]
+   },
    "feeds": [],
    "newsletter": [],
-   "error": "https://www.exteriores.gob.es/Embajadas/addisabeba/en/Paginas/index.aspx: HTTPError 403 Client Error: Forbidden for url: https://www.exteriores.gob.es/Embajadas/addisabeba/en/Paginas/index.aspx"
+   "error": null
   },
   "netherlands": {
    "id": "netherlands",
-   "checked": "2026-12-14T21:39:34+00:00",
+   "checked": "2026-12-21T12:21:29+00:00",
    "links": {
     "facebook": [
      "https://www.facebook.com/DutchEmbassyEthiopia"
@@ -185,7 +200,7 @@
   },
   "sweden": {
    "id": "sweden",
-   "checked": "2026-12-14T21:39:34+00:00",
+   "checked": "2026-12-21T12:21:29+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -193,7 +208,7 @@
   },
   "finland": {
    "id": "finland",
-   "checked": "2026-12-14T21:39:34+00:00",
+   "checked": "2026-12-21T12:21:29+00:00",
    "links": {
     "facebook": [
      "http://www.facebook.com/FinEmbAddis"
@@ -205,7 +220,7 @@
   },
   "denmark": {
    "id": "denmark",
-   "checked": "2026-12-14T21:39:34+00:00",
+   "checked": "2026-12-21T12:21:29+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -213,7 +228,7 @@
   },
   "ireland": {
    "id": "ireland",
-   "checked": "2026-12-14T21:39:34+00:00",
+   "checked": "2026-12-21T12:21:29+00:00",
    "links": {
     "x": [
      "http://twitter.com/IEAmbEthiopia",
@@ -233,7 +248,7 @@
   },
   "belgium": {
    "id": "belgium",
-   "checked": "2026-12-14T21:39:34+00:00",
+   "checked": "2026-12-21T12:21:30+00:00",
    "links": {
     "facebook": [
      "https://www.facebook.com/BelgiumAddis"
@@ -251,7 +266,7 @@
   },
   "czechia": {
    "id": "czechia",
-   "checked": "2026-12-14T21:39:34+00:00",
+   "checked": "2026-12-21T12:21:30+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -259,7 +274,7 @@
   },
   "poland": {
    "id": "poland",
-   "checked": "2026-12-14T21:39:34+00:00",
+   "checked": "2026-12-21T12:21:30+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -267,7 +282,7 @@
   },
   "hungary": {
    "id": "hungary",
-   "checked": "2026-12-14T21:39:35+00:00",
+   "checked": "2026-12-21T12:21:30+00:00",
    "links": {
     "facebook": [
      "https://www.facebook.com/pages/K%C3%BCl%C3%BCgyi-%C3%A9s-K%C3%BClgazdas%C3%A1gi-Int%C3%A9zet/481757045295140?fref=ts"
@@ -279,7 +294,7 @@
   },
   "slovakia": {
    "id": "slovakia",
-   "checked": "2026-12-14T21:39:35+00:00",
+   "checked": "2026-12-21T12:21:31+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -287,7 +302,7 @@
   },
   "uk": {
    "id": "uk",
-   "checked": "2026-12-14T21:39:35+00:00",
+   "checked": "2026-12-21T12:21:31+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -295,7 +310,7 @@
   },
   "switzerland": {
    "id": "switzerland",
-   "checked": "2026-12-14T21:39:35+00:00",
+   "checked": "2026-12-21T12:21:31+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -303,7 +318,7 @@
   },
   "norway": {
    "id": "norway",
-   "checked": "2026-12-14T21:39:35+00:00",
+   "checked": "2026-12-21T12:21:31+00:00",
    "links": {
     "facebook": [
      "https://www.facebook.com/norwayembassyaddisababa"
@@ -321,7 +336,7 @@
   },
   "usa": {
    "id": "usa",
-   "checked": "2026-12-14T21:39:35+00:00",
+   "checked": "2026-12-21T12:21:31+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -329,7 +344,7 @@
   },
   "canada": {
    "id": "canada",
-   "checked": "2026-12-14T21:39:35+00:00",
+   "checked": "2026-12-21T12:21:31+00:00",
    "links": {
     "facebook": [
      "https://www.facebook.com/CanadaDjibouti",
@@ -346,7 +361,7 @@
   },
   "mexico": {
    "id": "mexico",
-   "checked": "2026-12-14T21:39:36+00:00",
+   "checked": "2026-12-21T12:21:31+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -354,7 +369,7 @@
   },
   "venezuela": {
    "id": "venezuela",
-   "checked": "2026-12-14T21:39:36+00:00",
+   "checked": "2026-12-21T12:21:32+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -362,7 +377,7 @@
   },
   "colombia": {
    "id": "colombia",
-   "checked": "2026-12-14T21:39:36+00:00",
+   "checked": "2026-12-21T12:21:32+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -370,7 +385,7 @@
   },
   "brazil": {
    "id": "brazil",
-   "checked": "2026-12-14T21:39:36+00:00",
+   "checked": "2026-12-21T12:21:32+00:00",
    "links": {
     "flickr": [
      "https://www.flickr.com/photos/mrebrasil/albums"
@@ -402,7 +417,7 @@
   },
   "argentina": {
    "id": "argentina",
-   "checked": "2026-12-14T21:39:36+00:00",
+   "checked": "2026-12-21T12:21:32+00:00",
    "links": {
     "facebook": [
      "https://www.facebook.com/ArgEnEtiopia"
@@ -417,7 +432,7 @@
   },
   "indonesia": {
    "id": "indonesia",
-   "checked": "2026-12-14T21:39:36+00:00",
+   "checked": "2026-12-21T12:21:32+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -425,7 +440,7 @@
   },
   "malaysia": {
    "id": "malaysia",
-   "checked": "2026-12-14T21:39:36+00:00",
+   "checked": "2026-12-21T12:21:32+00:00",
    "links": {
     "facebook": [
      "https://www.facebook.com/MOFAMalaysia"
@@ -452,7 +467,7 @@
   },
   "kazakhstan": {
    "id": "kazakhstan",
-   "checked": "2026-12-14T21:39:37+00:00",
+   "checked": "2026-12-21T12:21:33+00:00",
    "links": {
     "facebook": [
      "https://www.facebook.com/gokazakhstan/?__tn__=%2CdK-R-R-R&eid=ARCe92AbvjQ3Bg5FOQFqehS6JW7AC8cjSPGW62wBIL6L8pNMV9GCjuo4Su1Cvko4PNPKoRQI6y0Ey6-j&fref=mentions",
@@ -471,7 +486,7 @@
   },
   "azerbaijan": {
    "id": "azerbaijan",
-   "checked": "2026-12-14T21:39:38+00:00",
+   "checked": "2026-12-21T12:21:34+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -479,7 +494,7 @@
   },
   "pakistan": {
    "id": "pakistan",
-   "checked": "2026-12-14T21:39:38+00:00",
+   "checked": "2026-12-21T12:21:34+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -487,7 +502,7 @@
   },
   "australia": {
    "id": "australia",
-   "checked": "2026-12-14T21:39:38+00:00",
+   "checked": "2026-12-21T12:21:34+00:00",
    "links": {
     "facebook": [
      "https://www.facebook.com/AusEmb.ET?__cft__[0]=AZVDca-vXEC6zhhczgAxm9120mCp0K2y2VVaeA1SOUSaJUA2-bbLS2t2vF29cEW0pw0uDMD52CuS2GGF4lzMquXcArOQ5AkzfVsz5h0g-k1vkO7IUTjgMB4dzOtHzQIcfDyvpLX5fWjdrwHJrv1sdDrnprz6gegXIiRdjIdyc_tl4-dNKtoB7HRu0NF_VH5iF8hGZFRImFzRsl48agG8lusg&__tn__=-]K-R",
@@ -503,7 +518,7 @@
   },
   "japan": {
    "id": "japan",
-   "checked": "2026-12-14T21:39:38+00:00",
+   "checked": "2026-12-21T12:21:34+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -511,7 +526,7 @@
   },
   "korea": {
    "id": "korea",
-   "checked": "2026-12-14T21:39:38+00:00",
+   "checked": "2026-12-21T12:21:34+00:00",
    "links": {
     "facebook": [
      "https://www.facebook.com/KoreainEthiopia",
@@ -531,14 +546,14 @@
    },
    "feeds": [],
    "newsletter": [
-    "https://overseas.mofa.go.kr/eng/brd/m_26049/view.do?seq=78",
+    "https://overseas.mofa.go.kr/eng/brd/m_26049/view.do?seq=79",
     "http://www.mofa.go.kr/eng/pgm/m_5694/uss/news/newsSbscrb.do"
    ],
    "error": null
   },
   "china": {
    "id": "china",
-   "checked": "2026-12-14T21:39:38+00:00",
+   "checked": "2026-12-21T12:21:34+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -546,7 +561,7 @@
   },
   "india": {
    "id": "india",
-   "checked": "2026-12-14T21:39:38+00:00",
+   "checked": "2026-12-21T12:21:34+00:00",
    "links": {
     "x": [
      "https://twitter.com/MEAIndia",
@@ -575,7 +590,7 @@
   },
   "hyatt": {
    "id": "hyatt",
-   "checked": "2026-12-14T21:39:38+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -583,7 +598,7 @@
   },
   "hilton": {
    "id": "hilton",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -591,7 +606,7 @@
   },
   "hub-hotel": {
    "id": "hub-hotel",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {
     "facebook": [
      "https://www.facebook.com/profile.php?id=100064052648976"
@@ -603,7 +618,7 @@
   },
   "exhibition-center": {
    "id": "exhibition-center",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -611,7 +626,7 @@
   },
   "intellect-arena": {
    "id": "intellect-arena",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -619,7 +634,7 @@
   },
   "gast-cinema": {
    "id": "gast-cinema",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -627,7 +642,7 @@
   },
   "century-cinema": {
    "id": "century-cinema",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -635,7 +650,7 @@
   },
   "laphto-cinema": {
    "id": "laphto-cinema",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -643,7 +658,7 @@
   },
   "videobet": {
    "id": "videobet",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -651,7 +666,7 @@
   },
   "the-space": {
    "id": "the-space",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -659,7 +674,7 @@
   },
   "creative-hub": {
    "id": "creative-hub",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -667,7 +682,7 @@
   },
   "fabrika": {
    "id": "fabrika",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -675,7 +690,7 @@
   },
   "selam": {
    "id": "selam",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {
     "facebook": [
      "https://www.facebook.com/SelaminEthiopia"
@@ -695,7 +710,7 @@
   },
   "addis-fine-art": {
    "id": "addis-fine-art",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {
     "instagram": [
      "https://www.instagram.com/addisfineart"
@@ -710,7 +725,7 @@
   },
   "fendika": {
    "id": "fendika",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -718,7 +733,7 @@
   },
   "zoma": {
    "id": "zoma",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -726,7 +741,7 @@
   },
   "jazz-village": {
    "id": "jazz-village",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -734,7 +749,7 @@
   },
   "bazra": {
    "id": "bazra",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -742,7 +757,7 @@
   },
   "upscale": {
    "id": "upscale",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -750,7 +765,7 @@
   },
   "linkup": {
    "id": "linkup",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -758,7 +773,7 @@
   },
   "whatsout": {
    "id": "whatsout",
-   "checked": "2026-12-14T21:39:39+00:00",
+   "checked": "2026-12-21T12:21:35+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],
@@ -766,7 +781,7 @@
   },
   "press-culture": {
    "id": "press-culture",
-   "checked": "2026-12-14T21:39:40+00:00",
+   "checked": "2026-12-21T12:21:36+00:00",
    "links": {},
    "feeds": [],
    "newsletter": [],

@@ -1,5 +1,31 @@
 [
  {
+  "id": "876e3a840063",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Jazz Tuesday @BazraCoffee has returned once again for its Christmas edition.",
+  "url": "https://t.me/LinkUpAddis/13566",
+  "summary": "Jazz Tuesday @BazraCoffee has returned once again for its Christmas edition. Date: 22 December 2026 Time: 6:00pm - 9:00pm Entrance: 200birr Venue: Mexico, Roosevelt St, Giant Eagle Trading Plc 📍 : https://maps.app.goo.gl/C6cjvBtnfZRvh7fD6?g_st=ic Smooth Tuesdays await at Bazra Coffee: Join us for an unforgettable…",
+  "published": "2026-12-21",
+  "first_seen": "2026-12-21T23:02:52+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "d7f8ca65f789",
+  "source": "japan",
+  "channel": "japan:gnews:9529a05b",
+  "type": "gnews",
+  "title": "Government of Japan, JICA, and UNICEF to commence reconstruction of 17 schools in conflict-affected Tigray and Amhara regions - ReliefWeb",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYTJMaTlDNzc5czRkN055WDlWcHJZdzRPQU5HeW5DWlJhOUp0em5LOTNSNnZLRU1hMEpaUmhEQmJydVpPcmE2VG9uZmgyaDdYOGg5ZHF6NWEwRjRfdTBpaGdNT0xfcm83dVU1LWh1QVdJZFRzbC1RZURNcU1vUU5oeS13NkNTU2V3VGZNWnFma05ISzV3enB6YUZTZXJJSkVocTltaUNRaFlJa0hUNWxuMUw3b2pianVlcU5iZk9jMzc0OWlKdzBFU1VmLWNfQ3JZSjB0U2J2X2dCVzlGUmlORlZLYw?oc=5",
+  "summary": "",
+  "published": "2024-06-06",
+  "first_seen": "2026-12-21T23:02:52+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "bc51a33c297f",
   "source": "linkup",
   "channel": "linkup:telegram:4bf32582",
@@ -10,7 +36,8 @@
   "published": "2026-12-21",
   "first_seen": "2026-12-21T15:28:03+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "f7d89d98e373",
@@ -23,7 +50,8 @@
   "published": "2026-12-21",
   "first_seen": "2026-12-21T15:28:03+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "7b321991654f",
@@ -36,7 +64,8 @@
   "published": "2026-12-21",
   "first_seen": "2026-12-21T15:28:03+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "4bc7bde47d25",
@@ -49,7 +78,8 @@
   "published": "2026-12-21",
   "first_seen": "2026-12-21T15:28:03+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "c2597464eea1",
@@ -62,7 +92,8 @@
   "published": "2026-12-21",
   "first_seen": "2026-12-21T15:28:03+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "25bf67c8bbed",
@@ -75,7 +106,8 @@
   "published": "2026-12-21",
   "first_seen": "2026-12-21T15:28:03+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "c2eaa85b0d57",
@@ -88,7 +120,8 @@
   "published": "2026-12-21",
   "first_seen": "2026-12-21T15:28:03+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "a38f06eb0412",
@@ -101,7 +134,8 @@
   "published": "2026-12-21",
   "first_seen": "2026-12-21T15:28:03+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "1003af8f4af2",
@@ -114,7 +148,8 @@
   "published": "2026-12-21",
   "first_seen": "2026-12-21T15:28:03+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "dde7cbea0d3a",
@@ -127,7 +162,8 @@
   "published": "2026-12-21",
   "first_seen": "2026-12-21T15:28:03+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "36849a65963a",
@@ -140,7 +176,8 @@
   "published": "2026-12-21",
   "first_seen": "2026-12-21T15:28:03+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "082454842a5a",
@@ -153,7 +190,8 @@
   "published": "2026-10-14",
   "first_seen": "2026-12-21T15:28:03+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "cd2ba22a0866",

@@ -1,5 +1,18 @@
 [
  {
+  "id": "cd2ba22a0866",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "Gast Cinema Dec 21-Dec 23.",
+  "url": "https://t.me/gastcinema/4977",
+  "summary": "Gast Cinema Dec 21-Dec 23. 2026 Schedule",
+  "published": "2026-12-21",
+  "first_seen": "2026-12-21T05:43:52+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
   "id": "ea1ef4f86bab",
   "source": "euff",
   "channel": "euff:gnews:e760266e",

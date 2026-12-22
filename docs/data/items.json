@@ -1,5 +1,70 @@
 [
  {
+  "id": "f13a6006e33d",
+  "source": "korea",
+  "channel": "korea:web:427fe97b",
+  "type": "web",
+  "title": "Ethiopia Amb. Koo Presents Credentials to President of Seychelles (Dec. 15) On December 15, 2026, Ambassador Koo Hong-seok, concurrently accredited to Seychelles, presented his credentials to H.E. Patrick Herminie, P…",
+  "url": "https://overseas.mofa.go.kr/et-en/brd/m_10269/view.do?seq=758450",
+  "summary": "",
+  "published": "2026-12-18",
+  "first_seen": "2026-12-22T21:29:15+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "3a9c16c047ef",
+  "source": "usa",
+  "channel": "usa:gnews:63ac1f03",
+  "type": "gnews",
+  "title": "University Research Administrators Gain Experience from The Ohio State University in U.S. Embassy Workshop - U.S. Embassy in Ethiopia (.gov)",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNFZsd0tMY2pGU3ZfR3ZkVmdhdFpmcnRzYi05SjUwM2lhZVEtS3AyTlFJSzZpZ21TQ1VpYXRyazk0NTNkbUk1R1BWQWt6YnVfbUo3ei1YODJxcWR1UURSdTVnNFJJSnI0ZGgtVTBkNnRjUHJtcXVMSnExdFp5WmJ0NWxVMlQ0WklweFBjc2hIX21TdmV1bXRzc2ZuN2VaRnAwVFNDcTNKb28xWExuUFBta0FVUFdhYUM5X1JpSXFyUzdaYlVaXzM5dHFhSQ?oc=5",
+  "summary": "",
+  "published": "2024-07-12",
+  "first_seen": "2026-12-22T21:29:15+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "10b96a29243b",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "‘American Gibbi’: Merkato’s Historic Building Gets a Facelift - Ethiopian Monitor",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdUFhcmpwcS01bWszeUcxemw1bDlseXVlb3M5RklOWm1CcnRoZG92T1JVbUNBbmdmVFJOY1pUV3Rodi1LUURxNXczSUpkUjVpMGw2TjN3eWp6alJkRURsQmg1NkV6OEVVMElkZE9ubGVMb1kxMF9UclZxd2U0cExndmhkUEVIY1JjRV9JNG5DR2pMVVhrMUhuWlZHaWN5Mmc?oc=5",
+  "summary": "",
+  "published": "2023-02-24",
+  "first_seen": "2026-12-22T21:29:15+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "ae1dbdd9738c",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Dubes Al Busyra Beberkan 4 Kunci Eratkan Hubungan RI-Ethiopia Di 2022 - RM.ID",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0p3Mkc5N2dOUy1BcVRUNnZRbUFVV25iS2JCbThmOFFIdDdfUVh3d0dOM2YxaTBYWDBGcTdLSFlMNXZON3lyVlloV1JlWVNsMEI0azI3LVhCUGtKaDE4YU42S1dMR3BVeEN0eVdxcXNjVFdORzM1WUpsaUwyZVFQM19YdGZkOEJaVlRrTExJY21lZWcwaXp0eUxWb0wyOEtlUjhZYVdIY2RwaHZaMkxmc2Vfcm93dw?oc=5",
+  "summary": "",
+  "published": "2022-01-04",
+  "first_seen": "2026-12-22T21:29:15+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "02ae7fc671cd",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Cultivating peace: Qur’anic and Abrahamic Botanic Gardens - UNESCO",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdXBDanFaTTJOeFoycEJuZVFoZ1NGWEg3djVrWGVGVjhOcFp4a1NPWFQzQ19qaEVrWG80akRkZ2g0WWFuQ05zaFE5WEVEakdzUnBYM2ZaM0hFMEctMXVnOEhEck1pWms4STM5cWIzaDhNWWxMOGlmaUNtS3hFd3RieWJybE15ZVp0V1NHLVUxTUd4d21l?oc=5",
+  "summary": "",
+  "published": "2016-05-20",
+  "first_seen": "2026-12-22T21:29:15+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "3cb59c3d0964",
   "source": "linkup",
   "channel": "linkup:telegram:4bf32582",
@@ -10,7 +75,8 @@
   "published": "2026-12-22",
   "first_seen": "2026-12-22T15:54:14+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "c192603d19d3",
@@ -23,7 +89,8 @@
   "published": "2026-12-22",
   "first_seen": "2026-12-22T15:54:14+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "ff9e5e948260",
@@ -36,7 +103,8 @@
   "published": "2026-12-22",
   "first_seen": "2026-12-22T15:54:14+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "9a0bbbc11da2",
@@ -49,7 +117,10 @@
   "published": "2026-12-22",
   "first_seen": "2026-12-22T15:54:14+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": [
+   "bazra"
+  ]
  },
  {
   "id": "72b29d95f0a5",
@@ -62,7 +133,8 @@
   "published": "2026-12-22",
   "first_seen": "2026-12-22T15:54:14+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "2bacfc1b2b51",
@@ -75,7 +147,8 @@
   "published": "2026-12-22",
   "first_seen": "2026-12-22T15:54:14+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "9b1db1eb48e7",
@@ -88,7 +161,8 @@
   "published": "2018-01-26",
   "first_seen": "2026-12-22T15:54:14+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "09393749f197",

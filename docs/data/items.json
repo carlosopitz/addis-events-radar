@@ -1,5 +1,96 @@
 [
  {
+  "id": "3cb59c3d0964",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Venture Addis presents the New Years Edition of the Eclipse taking place at Langano.",
+  "url": "https://t.me/LinkUpAddis/13567",
+  "summary": "Venture Addis presents the New Years Edition of the Eclipse taking place at Langano. The four-day, three-night camping rave is scheduled from December 31 to January 3. This festival combines music, travel, and camping. Tickets are live on Afromile. Afromile.com @linkupaddis",
+  "published": "2026-12-22",
+  "first_seen": "2026-12-22T15:54:14+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "c192603d19d3",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "VP Alupo, Ethiopian Ambassador Hold Talks to Boost Regional Cultural Cooperation - UG Diplomat",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2JpeGJfcmNXZ0dUM05VQWN1RkM2cG10Yk5ITmd0TkdNc3pQMGZSVU9JYnVwZ3lXZzZ5RWFaTC01ckN4WXFDYS1yTE5lVjlUWDhOTTdzdDF6aGpFUGFSMERwQWFLUHJpZlJ0RUNmNlpOYTdoWVA5YzR5T1VObFFUZHQweHNLeHdkVlN6OU1HNExmUnhUeUpjTF9qR3E5dnhvc0FwSC1JOEktUWlubHVXemY1UQ?oc=5",
+  "summary": "",
+  "published": "2026-12-22",
+  "first_seen": "2026-12-22T15:54:14+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "ff9e5e948260",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "THIS THURSDAY, CHAOS GOES TO THE NEXT LEVEL!",
+  "url": "https://t.me/gastcinema/4982",
+  "summary": "THIS THURSDAY, CHAOS GOES TO THE NEXT LEVEL! 🔥 🎮 Jumanji: Open World — Get ready for one final epic adventure at Gast Cinema! 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 #gast_cinema #great_moments 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿",
+  "published": "2026-12-22",
+  "first_seen": "2026-12-22T15:54:14+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "9a0bbbc11da2",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Jazz Tuesday @BazraCoffee has returned once again for its Christmas edition.",
+  "url": "https://t.me/LinkUpAddis/13569",
+  "summary": "Jazz Tuesday @BazraCoffee has returned once again for its Christmas edition. Date: 22 December 2026 Time: 6:00pm - 9:00pm Entrance: 200birr Venue: Mexico, Roosevelt St, Giant Eagle Trading Plc 📍 : https://maps.app.goo.gl/C6cjvBtnfZRvh7fD6?g_st=ic Smooth Tuesdays await at Bazra Coffee: Join us for an unforgettable…",
+  "published": "2026-12-22",
+  "first_seen": "2026-12-22T15:54:14+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "72b29d95f0a5",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "A few seconds of footage.",
+  "url": "https://t.me/LinkUpPremium/5163",
+  "summary": "A few seconds of footage. A stranger's camera. Thousands of viewers deciding who you are. Public pranks are booming in Addis, with hidden camera clips going viral online again and again. But behind every laugh is a real person, caught on an ordinary day, whose reaction has become entertainment for an audience they…",
+  "published": "2026-12-22",
+  "first_seen": "2026-12-22T15:54:14+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "2bacfc1b2b51",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "& Friends, an Afro-house music event, takes place on January 2 from 7:00 PM until late at Uptown Bar.",
+  "url": "https://t.me/LinkUpAddis/13568",
+  "summary": "& Friends, an Afro-house music event, takes place on January 2 from 7:00 PM until late at Uptown Bar. The lineup features Mayojay, Call Me Daggy, Tedros back-to-back with Tera, NGK, Dagmawi, Eskash, and Elnatahn. @linkupaddis",
+  "published": "2026-12-22",
+  "first_seen": "2026-12-22T15:54:14+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "9b1db1eb48e7",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Africa week for pictures: 19 - 25 January 2018 - BBC",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiVXN5WDIzb2FrUU1Td2I5ZVVDUWRZbGU2OFQ4UG80Mzh0RlA4bWlha3hlNHBULWhoeUk2RVdlR0RrNHlmUEJkMXlueDdpbXlTRmfSAVdBVV95cUxOa3VtMTNVdkNDMS1hV1U4Y2wyeVNkR1BydHFuYUNobnYyM1dKQVM3SGhkbzdYRzI2ZU44MEVtcU51MFppQVdEYksyTFNnNkYyalQxaURBb0E?oc=5",
+  "summary": "",
+  "published": "2018-01-26",
+  "first_seen": "2026-12-22T15:54:14+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "09393749f197",
   "source": "venezuela",
   "channel": "venezuela:gnews:a440fa52",
@@ -10,7 +101,8 @@
   "published": "2026-12-21",
   "first_seen": "2026-12-22T06:46:05+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "93d8aee086aa",
@@ -23,7 +115,8 @@
   "published": "2026-12-21",
   "first_seen": "2026-12-22T06:46:05+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "52c635001b45",
@@ -36,7 +129,8 @@
   "published": "2026-12-08",
   "first_seen": "2026-12-22T06:46:05+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "4d6f212e948b",
@@ -49,7 +143,8 @@
   "published": "2026-12-03",
   "first_seen": "2026-12-22T06:46:05+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "a1a285bbfe9f",
@@ -62,7 +157,8 @@
   "published": "2026-11-30",
   "first_seen": "2026-12-22T06:46:05+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "7e270da77b56",
@@ -75,7 +171,8 @@
   "published": "2026-11-19",
   "first_seen": "2026-12-22T06:46:05+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "a7136fb79a94",
@@ -88,7 +185,8 @@
   "published": "2026-11-12",
   "first_seen": "2026-12-22T06:46:05+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "07e66305470b",
@@ -101,7 +199,8 @@
   "published": "2026-11-11",
   "first_seen": "2026-12-22T06:46:05+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "e5c31b36dfbb",
@@ -114,7 +213,8 @@
   "published": "2026-10-29",
   "first_seen": "2026-12-22T06:46:05+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "05b636dbc900",
@@ -127,7 +227,8 @@
   "published": "2026-10-29",
   "first_seen": "2026-12-22T06:46:05+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "5600ecd94b14",
@@ -140,7 +241,8 @@
   "published": "2026-10-13",
   "first_seen": "2026-12-22T06:46:05+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "669770c60813",
@@ -153,7 +255,8 @@
   "published": "2020-12-22",
   "first_seen": "2026-12-22T06:46:05+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "eb74a8619528",
@@ -166,7 +269,8 @@
   "published": "2019-03-18",
   "first_seen": "2026-12-22T06:46:05+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "876e3a840063",

@@ -1,5 +1,174 @@
 [
  {
+  "id": "09393749f197",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Uganda, Ethiopia Move to Revive Kampala–Addis Ababa City Partnership - UG Diplomat",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcjhMek9NMHB6b0NkV0lvYXkwQU9Mb3I1QWdfUGVJbS1BcGRTU3JtUWNOU0hBTVBxQ1hpMk9nZmhTM1EweDFLYzFDZkdVdmJRMVIzaEhqbzVGVlBsVEJBbGV5TGkzaU83ci1neFRnU0oyQ0xoRFBBOGJ0YWxDazRPaThUejBoZmZvY1ctdGZOb2VITmZvekduNElUdjlCUjB2eDhz?oc=5",
+  "summary": "",
+  "published": "2026-12-21",
+  "first_seen": "2026-12-22T06:46:05+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "93d8aee086aa",
+  "source": "finland",
+  "channel": "finland:web:ac318fa4",
+  "type": "web",
+  "title": "The Embassy of Finland in Addis Abeba will be closed on Friday 25 December (Christmas Day).",
+  "url": "https://finlandabroad.fi/web/eth/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/suurlahetysto-on-suljettu-joulupaivana-25.12.2026/384951.html",
+  "summary": "21.12.2026 The Embassy will resume normal operations on Monday 28 December 2026. In case you need emergency consular assistance, please contact the Ministry for Foreign Affairs 24/7 service, +358 9 1605 5555, paivystys.um@gov.fi. Calls will be recorded. News Embassy of Finland, Addis Ababa",
+  "published": "2026-12-21",
+  "first_seen": "2026-12-22T06:46:05+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "52c635001b45",
+  "source": "finland",
+  "channel": "finland:web:ac318fa4",
+  "type": "web",
+  "title": "The Embassy of Finland in Addis Abeba will be closed on Thursday, 10 December 2026, for an Embassy planning day",
+  "url": "https://finlandabroad.fi/web/eth/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/suomen-addis-abeban-suurlahetysto-on-suljettuna-suunnittelupaivan-vuoksi-torstaina-10.-joulukuuta-2026/384951.html",
+  "summary": "8.12.2026 In case of emergency, please contact the Finnish Foreign Ministry's emergency number +358 91605555 or paivystys.um@gov.fi News Embassy of Finland, Addis Ababa",
+  "published": "2026-12-08",
+  "first_seen": "2026-12-22T06:46:05+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "4d6f212e948b",
+  "source": "finland",
+  "channel": "finland:web:ac318fa4",
+  "type": "web",
+  "title": "Independence Day message from the President of the Republic of Finland Alexander Stubb to Finnish expatriates and Finns abroad on 6 December 2026",
+  "url": "https://finlandabroad.fi/web/eth/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/tasavallan-presidentti-alexander-stubbin-tervehdys-ulkosuomalaisille-6.12.2026/384951.html",
+  "summary": "3.12.2026 News Office of the President of the Republic of Finland",
+  "published": "2026-12-03",
+  "first_seen": "2026-12-22T06:46:05+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "a1a285bbfe9f",
+  "source": "finland",
+  "channel": "finland:web:ac318fa4",
+  "type": "web",
+  "title": "Expert group presents report on strengthening Finland’s position in the age of AI to Foreign Minister Valtonen",
+  "url": "https://finlandabroad.fi/web/eth/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/asiantuntijaryhma-luovutti-ulkoministeri-valtoselle-raporttinsa-suomen-aseman-vahvistamiseksi-tekoalyn-aikakaudella/35732.html",
+  "summary": "30.11.2026 A group of independent experts handed over its report on the foreign and security policy implications of AI to Minister for Foreign Affairs Elina Valtonen on 30 November. The report examines how Finland’s AI capabilities and resources will shape its global and geopolitical position. Press releases Ministry…",
+  "published": "2026-11-30",
+  "first_seen": "2026-12-22T06:46:05+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "7e270da77b56",
+  "source": "finland",
+  "channel": "finland:web:ac318fa4",
+  "type": "web",
+  "title": "Additional information on the Government resolution restricting the entry of Russian citizens into Finland",
+  "url": "https://finlandabroad.fi/web/eth/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/usein-kysytyt-kysymykset-venajan-kansalaisten-maahantulorajoituksia-koskevasta-periaatepaatoksesta-12.11.2026/35732.html",
+  "summary": "19.11.2026 Finland has tightened the restrictions on entry of Russian citizens. On 12 November 2026, the Government issued a resolution, which stated the threat that the entry of Russian citizens into the country poses to Finland’s international relations. The new restrictions have been applied in decision-making by…",
+  "published": "2026-11-19",
+  "first_seen": "2026-12-22T06:46:05+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "a7136fb79a94",
+  "source": "finland",
+  "channel": "finland:web:ac318fa4",
+  "type": "web",
+  "title": "Restrictions placed on entry of Russian athletes into Finland",
+  "url": "https://finlandabroad.fi/web/eth/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/venalaisurheilijoiden-maahantuloa-rajoitetaan/35732.html",
+  "summary": "12.11.2026 Finland is tightening restrictions on the entry of Russian citizens into the country. On 12 November 2026, the Government issued a resolution, which stated the threat that the entry of Russian citizens into the country poses to Finland’s international relations. The new restrictions apply to short-term…",
+  "published": "2026-11-12",
+  "first_seen": "2026-12-22T06:46:05+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "07e66305470b",
+  "source": "finland",
+  "channel": "finland:web:ac318fa4",
+  "type": "web",
+  "title": "Finland contributes to the global transition away from fossil fuels",
+  "url": "https://finlandabroad.fi/web/eth/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/finland-contributes-to-the-global-transition-away-from-fossil-fuels/384951.html",
+  "summary": "11.11.2026 Over 96% of Finland's electricity is generated from non-fossil sources, one of the highest shares in the world. Total fossil fuel consumption has been halved over the past 15 years, decreasing from 47% in 2010 to 26% in 2025. News Ministry for Foreign Affairs of Finland",
+  "published": "2026-11-11",
+  "first_seen": "2026-12-22T06:46:05+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "e5c31b36dfbb",
+  "source": "finland",
+  "channel": "finland:web:ac318fa4",
+  "type": "web",
+  "title": "Non-resident Ambassador appointed to Djibouti",
+  "url": "https://finlandabroad.fi/web/eth/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/sivuakkreditointi-dijboutiin/35732.html",
+  "summary": "29.10.2026 At the presidential session on 29 October, the President of the Republic appointed a non-resident Ambassador to Djibouti. Press releases Ministry for Foreign Affairs of Finland",
+  "published": "2026-10-29",
+  "first_seen": "2026-12-22T06:46:05+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "05b636dbc900",
+  "source": "finland",
+  "channel": "finland:web:ac318fa4",
+  "type": "web",
+  "title": "Finland supports UN Women initiative to strengthen women’s participation in peace processes",
+  "url": "https://finlandabroad.fi/web/eth/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/suomi-tukee-un-womenin-aloitetta-naisten-osallistumisen-vahvistamiseksi-rauhanprosesseissa/35732.html",
+  "summary": "29.10.2026 Finland is providing EUR 200,000 to a UN Women initiative aimed at promoting women’s participation in mediation and peace processes. Finland is strongly committed to promoting human rights and gender equality through its foreign policy and has long supported the United Nations’ Women, Peace and Security…",
+  "published": "2026-10-29",
+  "first_seen": "2026-12-22T06:46:05+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "5600ecd94b14",
+  "source": "finland",
+  "channel": "finland:web:ac318fa4",
+  "type": "web",
+  "title": "Foreign Ministry introduces AI service for processing classified information",
+  "url": "https://finlandabroad.fi/web/eth/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/ulkoministerio-tuo-tekoalypalvelun-turvaluokitellun-tiedon-kasittelyyn/35732.html",
+  "summary": "13.10.2026 Finland’s Ministry for Foreign Affairs has introduced its AI Assistant UMAI to an initial group of pilot users. The service enables the use of artificial intelligence to process information at national security classification level IV in a secure environment. The Ministry for Foreign Affairs and the…",
+  "published": "2026-10-13",
+  "first_seen": "2026-12-22T06:46:05+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "669770c60813",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Dubes RI: Ethiopia tujuan investasi utama di Afrika - ANTARA News Sulteng",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONzNvb25la3M1SktlUFRDZUhESXk0czNFNVp5cGhwV0tQdzZBd3dOLVdtNEJvQTdnMF9OeXpNbl9NV1lOXzdIZ3o0dU5UMEZSSjc0Y0NzbUZsYVVMYXpEVU1YSnNDSTlPQzlWSTdmZHYyYWh4ZFRTNkVScVhVUzh3bmZ6endTNFN0TU8wZ0Jkd1I3Tnc3NGdyMkFjQQ?oc=5",
+  "summary": "",
+  "published": "2020-12-22",
+  "first_seen": "2026-12-22T06:46:05+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "eb74a8619528",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "KBRI Addis Ababa terima sampel DNA WNI korban Ethiopian Airlines - Alinea.ID",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFQ2c2VNcmhNeURqbHBNdElZUkowUHRUak1hMmdSX2pINGVuYm02VkMtbG00UndxRXhGVmV4QkljRlVpaS0wbTVQQ0gzZDBCcDFjVmRSbEYxS0hucG5vUERUb1g4Z3A1RjhwblhsbmZwVGZzY1RUc0FKMHFFX29LTVd1NnN1N1BQMzhIZjhtbkUtcFFVenM3Q3BrMnJKN1VTOUtIZw?oc=5",
+  "summary": "",
+  "published": "2019-03-18",
+  "first_seen": "2026-12-22T06:46:05+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "876e3a840063",
   "source": "linkup",
   "channel": "linkup:telegram:4bf32582",
@@ -10,7 +179,10 @@
   "published": "2026-12-21",
   "first_seen": "2026-12-21T23:02:52+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": [
+   "bazra"
+  ]
  },
  {
   "id": "d7f8ca65f789",
@@ -23,7 +195,8 @@
   "published": "2024-06-06",
   "first_seen": "2026-12-21T23:02:52+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "bc51a33c297f",

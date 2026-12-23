@@ -1,5 +1,44 @@
 [
  {
+  "id": "1afcb9c978a8",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "This week on Mic’d Up, we sit down with Nani Getu, a food content creator, to talk about her journey, her love for cooking, and how she got started creating…",
+  "url": "https://t.me/LinkUpPremium/5164",
+  "summary": "This week on Mic’d Up, we sit down with Nani Getu, a food content creator, to talk about her journey, her love for cooking, and how she got started creating content. Watch here : https://www.linkupaddis.com/films/hana?source=telegram&utm_source=telegram&utm_medium=social&utm_campaign=share",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T19:02:16+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "961fff3465de",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "Gast Cinema Dec 24 -Dec 25.",
+  "url": "https://t.me/gastcinema/4991",
+  "summary": "Gast Cinema Dec 24 -Dec 25. 2026 Schedule",
+  "published": "2026-12-23",
+  "first_seen": "2026-12-23T19:02:16+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "3c53834282c9",
+  "source": "korea",
+  "channel": "korea:web:427fe97b",
+  "type": "web",
+  "title": "Ethiopia [Seychelles] Korea–Seychelles 50th Anniversary Reception (Dec. 16) On December 16, 2026, the Embassy hosted a reception at L’Escale Resort Marina & Spa to mark 50 years of diplomatic relations between Ko…",
+  "url": "https://overseas.mofa.go.kr/et-en/brd/m_10269/view.do?seq=758451",
+  "summary": "",
+  "published": "2026-12-20",
+  "first_seen": "2026-12-23T19:02:16+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
   "id": "d25b2e3a4a95",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +49,8 @@
   "published": "2026-12-23",
   "first_seen": "2026-12-23T11:31:27+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "41e4da1b36da",
@@ -23,7 +63,8 @@
   "published": "2026-12-23",
   "first_seen": "2026-12-23T11:31:27+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "eec9baa5e4d0",
@@ -36,7 +77,8 @@
   "published": "2026-12-23",
   "first_seen": "2026-12-23T11:31:27+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "39d0d9b58e1b",
@@ -49,7 +91,8 @@
   "published": "2026-12-23",
   "first_seen": "2026-12-23T11:31:27+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "e3d39b427802",
@@ -62,7 +105,8 @@
   "published": "2026-12-23",
   "first_seen": "2026-12-23T11:31:27+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "3eeb63fedfb8",
@@ -75,7 +119,8 @@
   "published": "2026-12-23",
   "first_seen": "2026-12-23T11:31:27+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "9b0c421c2b29",
@@ -88,7 +133,8 @@
   "published": "2026-12-23",
   "first_seen": "2026-12-23T11:31:27+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "98165dc1e0ce",
@@ -101,7 +147,8 @@
   "published": "2026-12-18",
   "first_seen": "2026-12-23T11:31:27+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "1946ce46e3a4",

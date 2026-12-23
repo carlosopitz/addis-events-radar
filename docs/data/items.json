@@ -1,5 +1,18 @@
 [
  {
+  "id": "1946ce46e3a4",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Egypt: Ex-diplomat detained after criticising government handling of Ethiopia dam crisis - Middle East Eye",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLXNEZDdhMDZ5OW4zN1BuQ1B6dWJ5NkhYNHh0dGVBNFhReDRiV2tlM0M4MlBCRHE2azVkaXFsWlRXWTZ1TkxfTi1PNjBURzgwZVZaNTkwQ2lGSG1QVjh4RGF4WGpxcGphR1BPdVk1amhoNEJqdHJwSnlCVG5xaTZfdUtDMjNpNEZZSnpmOEMwWm82eVlmU0U1aU50Mm5TcDd5MmxvdmZXelR6ZVNadk5MSg?oc=5",
+  "summary": "",
+  "published": "2021-06-08",
+  "first_seen": "2026-12-23T02:23:53+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "f13a6006e33d",
   "source": "korea",
   "channel": "korea:web:427fe97b",
@@ -10,7 +23,8 @@
   "published": "2026-12-18",
   "first_seen": "2026-12-22T21:29:15+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3a9c16c047ef",
@@ -23,7 +37,8 @@
   "published": "2024-07-12",
   "first_seen": "2026-12-22T21:29:15+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "10b96a29243b",
@@ -36,7 +51,8 @@
   "published": "2023-02-24",
   "first_seen": "2026-12-22T21:29:15+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "ae1dbdd9738c",
@@ -49,7 +65,8 @@
   "published": "2022-01-04",
   "first_seen": "2026-12-22T21:29:15+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "02ae7fc671cd",
@@ -62,7 +79,8 @@
   "published": "2016-05-20",
   "first_seen": "2026-12-22T21:29:15+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3cb59c3d0964",

@@ -1,5 +1,57 @@
 [
  {
+  "id": "e7f40accf6cc",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "🚨 BREAKING NEWS, MARVEL FANS!",
+  "url": "https://t.me/gastcinema/4993",
+  "summary": "🚨 BREAKING NEWS, MARVEL FANS! 💚 You asked. They listened. It’s finally here! 🔥 A special 42-second post-credit scene has officially been added to our Avengers: Doomsday screenings! DON’T LEAVE YOUR SEATS! 👀 🍿 Buy Your Tickets Now 🍿 https://getus.cnetcommerce.com/ 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 #GastCinema #Great_moments 🍿 🍿 🍿…",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-24T17:18:05+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "40514c9ca455",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "This month, LinkUp Magazine’s Dress Up section puts the spotlight on METII Upcycled by Meti Gaye, a brand giving discarded fabrics a new life through…",
+  "url": "https://t.me/LinkUpPremium/5166",
+  "summary": "This month, LinkUp Magazine’s Dress Up section puts the spotlight on METII Upcycled by Meti Gaye, a brand giving discarded fabrics a new life through creativity and thoughtful design. Take a look and get to know the story behind the brand Read the magazine here :…",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-24T17:18:05+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "fde4618f46ae",
+  "source": "kazakhstan",
+  "channel": "kazakhstan:web:3ac7b4ec",
+  "type": "web",
+  "title": "Perspectives of Cooperation in Space Technologies Discussed in Addis Ababa",
+  "url": "https://www.gov.kz/org/mfa-addis-ababa/press/news/details/1355943?lang=en",
+  "summary": "24 December 2026",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-24T17:18:05+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "f1a8e97b7103",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "Christmas today is filled with decorated trees, bright lights, and gifts exchanged between family and friends.",
+  "url": "https://t.me/LinkUpPremium/5165",
+  "summary": "Christmas today is filled with decorated trees, bright lights, and gifts exchanged between family and friends. But what was the first Christmas like? When did it begin, and who were the people involved? Today, in the spirit of the holiday season, we take a trip down memory lane to revisit the first Christmas and New…",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-24T17:18:05+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
   "id": "87b7b092561d",
   "source": "linkup",
   "channel": "linkup:telegram:4bf32582",
@@ -10,7 +62,8 @@
   "published": "2026-12-24",
   "first_seen": "2026-12-24T08:54:47+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "c83aa17720e2",
@@ -23,7 +76,8 @@
   "published": "2026-12-24",
   "first_seen": "2026-12-24T08:54:47+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "4831f8f700df",
@@ -36,7 +90,8 @@
   "published": "2026-09-22",
   "first_seen": "2026-12-24T08:54:47+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "17aa3a1c956a",
@@ -49,7 +104,8 @@
   "published": "2023-02-22",
   "first_seen": "2026-12-24T08:54:47+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "d8756bf2788b",

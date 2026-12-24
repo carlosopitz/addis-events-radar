@@ -1,5 +1,57 @@
 [
  {
+  "id": "d8756bf2788b",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "Indonesia, Ethiopia bolster cultural diplomacy at African Jazz Village - ANTARA News",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMU13NzNSS2VabnBUUjFZcHloa0RGMmt2X2cyVkxHR2FTQ241YUM2dU0weFRxOWdjUDNENVN4ZF91OUYzTmMwcmFRTkU2UWYzWjd3Sml2OHQ2MkJ6dy11S1pzX0tVNzc2cllGbVpvUl9UNnoxOXdROHNjT3QxSEt5SWdpTDhlOXRUb3JRLU5KUEVzXzdmS2ZodGFPOUVOYnVHOXpFM0dmekFDWWPSAbABQVVfeXFMTUZaSm9EOUNxRlEzNWJCNWRCS3FpNUFsOUdfaEVNaFhDalc1ajJpQ3VleDVpaHNrVDY1d2dLeTBpbmF1M3NIeEtVZDVNbVQwaEJuU29XcmxVdVJLYnEtMFMyWHQzc2NjR09GVldHek1yS290c2xXYWtDc0RIOHltV2w4c0ZRQkM1WFI3UkI1ZDZnLU1CZUxhNEVwdjNGeHpzNVVRQzZ2S1p0ZHVKU3RaQ2U?oc=5",
+  "summary": "",
+  "published": "2026-07-28",
+  "first_seen": "2026-12-24T00:25:37+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "29d980380594",
+  "source": "mexico",
+  "channel": "mexico:gnews:3a698341",
+  "type": "gnews",
+  "title": "Jesús Muñoz, connacional enviado a Sudán del Sur, regresa a México - La Silla Rota",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGtNMXVUclVXQXNONXdaZVJCWi1BN0RMSTlKdkpXN1oxV0xCcHE2MFJRdU5wTFZNZDRiTm9QUTI2Y2pHZ0t6WVNHeEZkZzYtTzNwb3pmU1lPYzEzV2lIaFNtUzJsRnJOWUlpZTdrQ1FSWWtWZkVKS0txc1A5T0RXZk1UN2hic3VIRWFSRzJ1ZHN2ekctaVZsQ2NxNy1TMGFicUJQdjdMOGhheDlub2QwZmFB?oc=5",
+  "summary": "",
+  "published": "2025-09-07",
+  "first_seen": "2026-12-24T00:25:37+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "a3e2184a4d8c",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "Embassies of several countries in Addis Ababa send best wishes to Ethiopians on Timket holiday - Fana Media Corporation S.C",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa3R5Zm90MHR6VW15eFhDN1RrZjlnWmdwd0tEa0tWRlhId3U5S0dzRE9aR014LWpTNkZiaFQ3b0JtVVh4U0NKaXdVVm9LTmpvdTYyZEE2dXdoRl8yaVV6QkdnbDRwSU55OE84V0h4TGxVSUFsWlVGQl8yaFU3Z1RkQjVFWE9mdkZLWVdsbjE1UVNkaElaYnd2bFZLUG9CUFhOT2JOWmlRWjBoWG9GdmtSRDdYWUNRU1UwRXpjNnVDcEtBWmFS?oc=5",
+  "summary": "",
+  "published": "2023-01-18",
+  "first_seen": "2026-12-24T00:25:37+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "ba52433cac0f",
+  "source": "british-council",
+  "channel": "british-council:gnews:1ba389ab",
+  "type": "gnews",
+  "title": "Ethiopia presses for return of treasures - BBC",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sSnNENmUzLXAxUFlyWURvRFpKTWhiN1pvMVJQcW45bmhscWlnNGlKZVpyMndvVFMydUhrVDJEQWY5R1cxV196VTBQLWRuOG4tTmtnb2daZEVMTGhJdllj?oc=5",
+  "summary": "",
+  "published": "2000-02-23",
+  "first_seen": "2026-12-24T00:25:37+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "1afcb9c978a8",
   "source": "linkup",
   "channel": "linkup:telegram:121a3f67",
@@ -10,7 +62,8 @@
   "published": "2026-12-23",
   "first_seen": "2026-12-23T19:02:16+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "961fff3465de",
@@ -23,7 +76,8 @@
   "published": "2026-12-23",
   "first_seen": "2026-12-23T19:02:16+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "3c53834282c9",
@@ -36,7 +90,8 @@
   "published": "2026-12-20",
   "first_seen": "2026-12-23T19:02:16+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "d25b2e3a4a95",

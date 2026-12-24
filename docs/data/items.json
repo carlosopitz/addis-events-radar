@@ -1,5 +1,57 @@
 [
  {
+  "id": "87b7b092561d",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Vendor Spotlight : Treats, Craft, Scent & Learning at Christmas Blessings Holiday Bazaar Here are four more stops to check out January 2–6 at FDRE Defence…",
+  "url": "https://t.me/LinkUpAddis/13576",
+  "summary": "Vendor Spotlight : Treats, Craft, Scent & Learning at Christmas Blessings Holiday Bazaar Here are four more stops to check out January 2–6 at FDRE Defence Officers' Club (Tor Hailoch): • Kuki's Cravings – Homemade cookies • Mercy Crochet Fashion – Handmade crochet fashion • Velora Perfume – Long-lasting signature…",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-24T08:54:47+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "c83aa17720e2",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Carrefour Enters Ethiopia Through Partnership With MIDROC-Linked Queens Supermarket French retail giant Carrefour has officially entered the Ethiopian market,…",
+  "url": "https://t.me/LinkUpAddis/13580",
+  "summary": "Carrefour Enters Ethiopia Through Partnership With MIDROC-Linked Queens Supermarket French retail giant Carrefour has officially entered the Ethiopian market, opening its first stores in Addis Ababa on December 9 through a franchise partnership with Queens Supermarket PLC, a member of MIDROC Investment Group. The new…",
+  "published": "2026-12-24",
+  "first_seen": "2026-12-24T08:54:47+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "4831f8f700df",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Pakistan's Ethiopia Play: A Test for India's Africa Advantage - orfonline.org",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU1UzTy1ZUGVONkx5N2t1dl9hSEFyTTlLVHRMc0tHUndIS0RRMUZxNF9jVWVVQzMwRzhWb2JEVkc0UzVNZ2toaUV4aFZSLTdCVlhzb3Y2eWdaR21FVEYzekwtR2dmd0VscEVsald6VnhHM2NJblhDbVQ5UGE1cjE0Yy1ueWlFTkNsVE9kSWdVb0dpaVNmS3djNWdQMmR6d0h1?oc=5",
+  "summary": "",
+  "published": "2026-09-22",
+  "first_seen": "2026-12-24T08:54:47+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "17aa3a1c956a",
+  "source": "japan",
+  "channel": "japan:gnews:9529a05b",
+  "type": "gnews",
+  "title": "Ethiopia: Japan Gives U.S.$1.14 Million to Improve Health of Women and Girls in Two Regions - allAfrica.com",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkT29kQ2NyZGY4QUl6SW11dXNLZlcwRzNJOEFYYUpBS21BVk5TaExiUndUTktLWGFBZTYxNVNXX094TFN1dmZqazVHOGJNZEJ1REZ0Y2V4aFBWWWM?oc=5",
+  "summary": "",
+  "published": "2023-02-22",
+  "first_seen": "2026-12-24T08:54:47+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "d8756bf2788b",
   "source": "press-culture",
   "channel": "press-culture:gnews:232c6525",
@@ -10,7 +62,11 @@
   "published": "2026-07-28",
   "first_seen": "2026-12-24T00:25:37+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": [
+   "indonesia",
+   "jazz-village"
+  ]
  },
  {
   "id": "29d980380594",
@@ -23,7 +79,8 @@
   "published": "2025-09-07",
   "first_seen": "2026-12-24T00:25:37+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "a3e2184a4d8c",
@@ -36,7 +93,8 @@
   "published": "2023-01-18",
   "first_seen": "2026-12-24T00:25:37+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "ba52433cac0f",
@@ -49,7 +107,8 @@
   "published": "2000-02-23",
   "first_seen": "2026-12-24T00:25:37+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "1afcb9c978a8",

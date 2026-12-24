@@ -1,5 +1,31 @@
 [
  {
+  "id": "f4e5a7cee839",
+  "source": "malaysia",
+  "channel": "malaysia:gnews:b57d9e9a",
+  "type": "gnews",
+  "title": "Malaysia buka semula kedutaan di Ethiopia - Saluran 122",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONmxBbGdVTjlBZnJYXzNBSzhUbmlNOWJaLXBCb0otWGZ4NF80djY4aFZhS0dGcXJjc0NVYUlzQ0pybTVXeGhxUUdZLVEtaGsycHNUWHhkMmt0Y1VpdDVEOVJUZ0dsTVRWb3ctdld3UmxzOG56SVZaSnVNTmF4c0FHczFGbnU?oc=5",
+  "summary": "",
+  "published": "2025-09-29",
+  "first_seen": "2026-12-24T22:59:09+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "2e3b2f5489d2",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Dirjen Kemlu Ethiopia Luncurkan Buku Tentang Dubes Indonesia Al Busyra Basnur - SINDOnews Internasional",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMjZPZ00tY0R5blhZMTRkZnNBYzJUbGo0eDQ0QW9IU081cnpPbHJVenYwdERGWVlBYUhaN2NSWUFkN3V5TVdOUnNsMnRObzZQQldfQnNfWUF6aEJ0bW5DelpxVGNvVDlOWVZvazFnN0gtU3licjRneDhSeGlFNFVqR29sODZTcDZzcEd0alUzRHFqdm9pakk0b3g5ZTNaT1lLb0hQOGx2azhmTDhtNHJNVkkwUVAtaGwyTGs5ZUlLTHl4ZmhiM0c0QWVUd3ZvQVBrZXFMQlZld9IB3AFBVV95cUxOTFR1QUNzdy1lZWJPdFRPbUFOZFpyUGdscHNTRGZNQ0JvUzB1N0hHMnQ4MHpLeTlNeFhJZnE1ZWhuRXE3SFlJZUtmSjBSM1NISW9zR29kNlgtdEdpRV9UT1pYYllhcXhDRERiOWwxZm9rZUJFbnp6N2hfVnZkdS03QnFvXzhBbjV1UHdtWnU3UTRVMUxmXzFDUUFsVC10bldJVmc3UWJ2NTA3M1hpazhleXRZM3NFQjVJVmpYQXZOYXQzSkNKUFBYS3ZRTnBsNnJtU3J1RlVqRWxLeDlj?oc=5",
+  "summary": "",
+  "published": "2024-10-04",
+  "first_seen": "2026-12-24T22:59:09+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "e7f40accf6cc",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +36,8 @@
   "published": "2026-12-24",
   "first_seen": "2026-12-24T17:18:05+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "40514c9ca455",
@@ -23,7 +50,8 @@
   "published": "2026-12-24",
   "first_seen": "2026-12-24T17:18:05+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "fde4618f46ae",
@@ -36,7 +64,8 @@
   "published": "2026-12-24",
   "first_seen": "2026-12-24T17:18:05+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "f1a8e97b7103",
@@ -49,7 +78,8 @@
   "published": "2026-12-24",
   "first_seen": "2026-12-24T17:18:05+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "87b7b092561d",

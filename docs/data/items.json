@@ -1,5 +1,44 @@
 [
  {
+  "id": "cc6ac3e8280f",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "Gast Cinema Dec 26 -Dec 27.",
+  "url": "https://t.me/gastcinema/4994",
+  "summary": "Gast Cinema Dec 26 -Dec 27. 2026 Schedule",
+  "published": "2026-12-25",
+  "first_seen": "2026-12-25T19:52:24+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "c247fa770c88",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "The 13th Edition Of The African Games Opens – OpEd - Eurasia Review",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFNROTZTLUREX3Z0bENWRUdiR000clhQUEtlYUtJMnJkejNzWkgxc0xOaFg5TDVDVXVBbk9TSEpjOFNrZGFqTGtWdmVsN1RRcFdHOHJoc1NWM0cxMXdsUVc5ZUM4MnlyMWVaXzNxc1pERWsweUtCYnVuRTBBUTJrVTVMX1Awa21aUnU4LVBjNm5fZw?oc=5",
+  "summary": "",
+  "published": "2024-03-11",
+  "first_seen": "2026-12-25T19:52:24+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "f49baf7b7597",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Oromuma Is Anti-Vestige Ideology Destroying Heritages In Ethiopia – Analysis - Eurasia Review",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeDlaM3E3OG92ZjBQNHVpdnIxbjVzVFlwYWd1Qlhfc24ySGxNS2NSWlI2aE1ibGNwTHI0YV9LWjZ5TElYN2VXSjJSTFVxblgwUjVENDlxWmQ4YUxmWUFab3p4aFZoTGVYdE9WamZYc3pkT2lZNlBiQVl5ZGVXNzIzVUZrdWlEanFVN1ZSMzNud3p0MHotckRINVdlNC1lLThTUnBuMnNscHRISkZmbU9QeG1hQ04?oc=5",
+  "summary": "",
+  "published": "2023-07-13",
+  "first_seen": "2026-12-25T19:52:24+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "f43544691435",
   "source": "linkup",
   "channel": "linkup:telegram:121a3f67",
@@ -10,7 +49,8 @@
   "published": "2026-12-25",
   "first_seen": "2026-12-25T13:52:19+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "f9ee2f5bda1a",
@@ -23,7 +63,8 @@
   "published": "2026-12-25",
   "first_seen": "2026-12-25T13:52:19+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "cfef05058716",
@@ -36,7 +77,8 @@
   "published": "2026-12-25",
   "first_seen": "2026-12-25T13:52:19+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "e79975cef08d",
@@ -49,7 +91,8 @@
   "published": "2026-12-25",
   "first_seen": "2026-12-25T13:52:19+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "073db105f407",
@@ -62,7 +105,8 @@
   "published": "2026-12-25",
   "first_seen": "2026-12-25T13:52:19+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "abf1172c70b3",
@@ -75,7 +119,8 @@
   "published": "2026-12-25",
   "first_seen": "2026-12-25T13:52:19+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "95e144e8622a",
@@ -88,7 +133,8 @@
   "published": "2026-12-25",
   "first_seen": "2026-12-25T13:52:19+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "fb5b12309527",
@@ -101,7 +147,8 @@
   "published": "2026-12-25",
   "first_seen": "2026-12-25T13:52:19+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3aa95bf41590",
@@ -114,7 +161,8 @@
   "published": "2024-10-07",
   "first_seen": "2026-12-25T13:52:19+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "6bbe17e8ff6b",
@@ -127,7 +175,8 @@
   "published": "2019-11-23",
   "first_seen": "2026-12-25T13:52:19+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "47db670b76fc",

@@ -1,5 +1,18 @@
 [
  {
+  "id": "47db670b76fc",
+  "source": "usa",
+  "channel": "usa:gnews:63ac1f03",
+  "type": "gnews",
+  "title": "US Embassy warns of “possible long-range attacks” targeting Ethiopian military installations - ANI News",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNc1ZsZ2o4alBZSkNvZ19xZEZaelZScVNQMmExRWtIM2xvSG9HSkdMWFRNTDJ5YTNDUXQ2eUpUR08zd1NIR0tHLU42N1g0Q1Eyckc0MTZlYk1Vb0lnUTJzampGY0Z6d0M1SV9CWnpDNEh5U1dEMUhLRlpjREFHOGNJc2hZcVVEMGRpRG1tN3FWRFJRWUJhVTN3dHZHTGlPaWtGcGpfWWRYYlRrZm5hVkhjUWlpSDUwQlZTTkY1anE0NmNVSnJOcklKc1JuWTJHZ00waXBoeWN2MlVfZG52NHJvWGNhN1FtckFXdkE?oc=5",
+  "summary": "",
+  "published": "2026-10-08",
+  "first_seen": "2026-12-25T06:05:39+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "f4e5a7cee839",
   "source": "malaysia",
   "channel": "malaysia:gnews:b57d9e9a",
@@ -10,7 +23,8 @@
   "published": "2025-09-29",
   "first_seen": "2026-12-24T22:59:09+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "2e3b2f5489d2",
@@ -23,7 +37,8 @@
   "published": "2024-10-04",
   "first_seen": "2026-12-24T22:59:09+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "e7f40accf6cc",

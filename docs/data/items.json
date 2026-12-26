@@ -1,5 +1,31 @@
 [
  {
+  "id": "67680e25490d",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Peringati 60 Tahun Hubungan Diplomatik, KBRI Addis Ababa Gelar Forum Wirausaha RI-Ethiopia - SINDOnews Internasional",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTWN3QV9BX2hReXNzNUJJV1N2WmRqbzFxcVJPY2g5SzJUMXE3bFpEc3QwV0VFbzRiUlp5WFlTVXlmbVhPVzkzMmtTclZJOFlzcVdHdW9wSDY0MDYyMlR0cDhvblUyWUlkMmlkOEtRRXZrYUtZTFFOdHpmREI2X0huNTZVbnVwY2JjWnpDM1kyNWZFQjQxMl9XQzhiWERVcGlGOGpwNDVuRTJxTDg1eHM2dmpIYktjNnczc1dHSkFWa2F1Y0Q4NkVmaTMyOVA5YUZxbGdzZU44ejBLRGJrNGZwQ1ExR2pxd9IB6wFBVV95cUxPMDBkMEQtQWU4SzBRVmVlR0VocDdxckpsamtZdmV4bjNUNUc2NF9VMnZCUHRuenRBR1o3LThweHpTVVRBMC1KS1NyanYwMGVNeW83SmZrV2VpTVNPeVNQUHZ1YmJIeHRsbDN2RkN1WGZPdHhuQ3Z1RXlVQTBQSHNFdVJVb3dVdHN2LUtzZUVJOWNNOVE5em9lM0g5ZnA1YVNuXzk3RTJQOTBpd09EVy1FUVA4U1FiaU50OVY1RkJtOGloNHVBOUZHTFBZbWxVSm9kc3dHT2Qzb2JBSnhocUpUV0ZTWVNNTl9mMHFJ?oc=5",
+  "summary": "",
+  "published": "2021-05-18",
+  "first_seen": "2026-12-26T23:42:36+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "889c6e3ffc61",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Mengenalkan potensi ekonomi Ethiopia kepada mahasiswa Indonesia - ANTARA News",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkwzdV95dHdtNDREX2JONmRpUlZxY1pGVmFpLU5YVFhwbkVkSU1OM3dBOV9QZGV5Tlk1N2dzU1M2M0ItcDB4RVRvQi1La1VvcFpwRmRzYmgtSHctYkNIZEZIZ3ZJLXFqdXVwVFdyc0xjdGdtVzJLQkdJX3Rsc1ZFVWhoZXFvRWpGRFlzRFRubl9Bd0xETnZNdjVoOUpWZHVkVUFHQ0NLaFlnU2PSAbABQVVfeXFMT3RrSkZ0SmRSa005MG5IanE4Q0xoWE5zQ2Ffc1V3dU5FVjd4cG5zVjJpZjZuSGlDN2NZRmtxanA4TmRxdHFhWlBnOVhDYmhSUlhXNDE2RU1KcHVVdU1hdUxPRk9hTjFQQUhYenNWcnhRaklhV3NCa2RPVXptaHRMaDJSdVZUR2xUeWZycEtMVU9WZi00YTJ1N1NDdDkzNnJHb2FNd1FkWGdEazRfVUFfMHo?oc=5",
+  "summary": "",
+  "published": "2020-06-05",
+  "first_seen": "2026-12-26T23:42:36+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "3d96da203aea",
   "source": "indonesia",
   "channel": "indonesia:gnews:66e85054",
@@ -10,7 +36,8 @@
   "published": "2025-12-02",
   "first_seen": "2026-12-26T18:54:17+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "b5336db61d89",
@@ -23,7 +50,8 @@
   "published": "2019-11-25",
   "first_seen": "2026-12-26T18:54:17+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3361d6a9e81f",
@@ -36,7 +64,8 @@
   "published": "2019-06-01",
   "first_seen": "2026-12-26T18:54:17+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "301808700185",

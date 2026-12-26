@@ -1,5 +1,31 @@
 [
  {
+  "id": "301808700185",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Lima Rektor PTKN Kemenag Teken Kerja Sama dengan Dua Kampus Ternama Ethiopia - Kementerian Agama Republik Indonesia",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTHQxYXFxb09MY3duUFB0V21mTGd6R1NadThRaVptWUxPbG9XczdOVmpPaFVoQk5ncTlpZmtGZGJDZnVwMUJqZ0VRSjVOb0RYNlVlTTVKQWZzdUF6VHExeTFzSTdORmpUSzJvZDk0c3g4UEh0ZGU0Nk8xbThhMTFkc3liTWNack1mWmJydzJLTnFMcUU4ZFpmVUVFWk9tSE5FYkl1Y3RXMFB2QklOb3Y5NkI1T2RxYnNyR2tTZWd3?oc=5",
+  "summary": "",
+  "published": "2024-08-07",
+  "first_seen": "2026-12-26T13:09:51+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "ba6d22978898",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "KBRI Addis Ababa, Pulangkan 10 ABK Dari Djibouti - RM.ID",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1YzRzRJaGR1MTV5aWYyT2FmU0hteTZtRmVGQ2pKcXJhNXF1RjY5X3RmY1J5ckhicFJZWmxYTmgybFlzYUN0S0V0R2xUV3ZwQXhTVFBxb3FVSTNHYk5IOEQ1MWROaWhjX3lOck9Eb1QydUxXZTAwM1YwYmMtczFUU1NHTWE3dTZteGhSYVNOMW9MenAwU1dFTA?oc=5",
+  "summary": "",
+  "published": "2021-06-24",
+  "first_seen": "2026-12-26T13:09:51+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "cc6ac3e8280f",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",

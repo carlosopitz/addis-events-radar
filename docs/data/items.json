@@ -1,5 +1,44 @@
 [
  {
+  "id": "3d96da203aea",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Indonesia-Ethiopia Gelar Interfaith Dialog 2020, Bahas Isu Keagamaan dan Pendidikan - Kementerian Agama Republik Indonesia",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUUNGVmw0dlRtSGs1V001aUpOc09LOFdCbjE4OTRQS1pwMnJfNE85eTc2cjktbjNNb0g2Z2YxMG9GS1RZNFdnbXhIVmdZdGluUHNETG1rVzYyZjMySW9aTVJtRHFtTGNELTZUd08xTnBmcHQ4alRxZ2tHUEhqb1UxYzJ4bTVOWElUM1pKQUNFRHFYMVN6YzJoSnQ0TlZlMnVHRnZPUXB0RFJ5THR3WUw5cm9vNzNVeTZPQS1UR3FraDU?oc=5",
+  "summary": "",
+  "published": "2025-12-02",
+  "first_seen": "2026-12-26T18:54:17+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "b5336db61d89",
+  "source": "eu-ethiopia",
+  "channel": "eu-ethiopia:gnews:fb936eed",
+  "type": "gnews",
+  "title": "EU Supports 16 Days of Activism against Gender-Based Violence - Ethiopian Monitor",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOenJES3c1M01zbTVOUU9kVGZsdE5fRDl4WXBWUnM1T25EZDF3YkZnWWFzUWREMGRqcU5kWlY5M1BEMFNuZDBNUEFhNTlxNGx5RmVqaVVDS0FEMERJM215RlFPRmdGLWQxUzBsZjB3czVsd1JRTFpKX2VDc1lnWlBUOE9NSGFRUXJzZU0tTzdWZnY4NTdJUWlVSnd2SUdpWmJEcVZWSA?oc=5",
+  "summary": "",
+  "published": "2019-11-25",
+  "first_seen": "2026-12-26T18:54:17+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "3361d6a9e81f",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "KBRI Addis Ababa Peringati Hari Pasukan Perdamaian PBB - Tempo.co",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUnVxMkJpelV5eDhseDIzRE1JMFNMcFZfQmdHaHRub2lGR0VkeGtKbWlab05XNzJsMjN4eUVhNDhYZGdBVUNfNmdPNG9tOXRfalhQRk11WkNEYTJNRDBWa3E1b3BGbVZyb1hycjVyR3NFcWZsWFc5VVJYVmtTanB4WDNzWE1qanJDWkgyMHFjd2NNZEJJY2pNR2dqMjBsQQ?oc=5",
+  "summary": "",
+  "published": "2019-06-01",
+  "first_seen": "2026-12-26T18:54:17+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "301808700185",
   "source": "indonesia",
   "channel": "indonesia:gnews:66e85054",
@@ -10,7 +49,8 @@
   "published": "2024-08-07",
   "first_seen": "2026-12-26T13:09:51+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "ba6d22978898",
@@ -23,7 +63,8 @@
   "published": "2021-06-24",
   "first_seen": "2026-12-26T13:09:51+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "cc6ac3e8280f",

@@ -1,5 +1,57 @@
 [
  {
+  "id": "32fb4810bfc0",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "🎬 “የ ክፍሌ ታሪክ” ፊልም በዘመናዊው Dolby Sound System በ Gast Cinema ይቀርባል!",
+  "url": "https://t.me/gastcinema/4996",
+  "summary": "🎬 “የ ክፍሌ ታሪክ” ፊልም በዘመናዊው Dolby Sound System በ Gast Cinema ይቀርባል! ነገ 🕙 6:00 ሰአት 🕛 8:15 ሰአት 🕙 10:00 ሰአት 🕛 12:15 ሰአት 👉 የማይረሳ የሲኒማ ተሞክሮ 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 #GastCinema #GastCinema 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿",
+  "published": "2026-12-27",
+  "first_seen": "2026-12-27T18:54:26+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "7371b2da4e80",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "Catch the full interview with Nani Getu, on Mic'd Up.",
+  "url": "https://t.me/LinkUpPremium/5169",
+  "summary": "Catch the full interview with Nani Getu, on Mic'd Up. Watch here : https://www.linkupaddis.com/films/hana?source=telegram&utm_source=telegram&utm_medium=social&utm_campaign=share",
+  "published": "2026-12-27",
+  "first_seen": "2026-12-27T18:54:26+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "f016da0386ea",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "EAM Jaishankar meets Ethiopian FM during visit, holds talks on trade, security, tech, India-AU Partnership - ANI News",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQUQxTVVoVTdkT3RQWUFmNHBtQkdScW5rZ0daS0NUOGpuNmNpMDJ2M1Rvc3QzOExZcV9XWU05eGotTnJ2UnBxT2NmaXBBUHU5N0pPcmVnY2p4eXFtbExrNUhDVXNXM1Fwd3dzSGg2SkpDTFpZZHl6WDFaTU9tNUt4cHJKWTVQV3F5SFlSbzgzM0NodnR6RnZwMWpnSFhfVnBYc0g4NFpBY3M3WkM4cDBvM3FvSFJzLURCTW1mdXlXXzhSWXBEM1IxenFYQUpDUkVVakVEdV8xb2k5U0ZBbDdWRmw4OHdFMURBRUJoRzRscw?oc=5",
+  "summary": "",
+  "published": "2026-10-09",
+  "first_seen": "2026-12-27T18:54:26+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "ca9fafa1bf0c",
+  "source": "eu-ethiopia",
+  "channel": "eu-ethiopia:gnews:fb936eed",
+  "type": "gnews",
+  "title": "Ethiopia: European Countries Urge Resumption of Stalled Political Dialogue Between Fed. Govt, TPLF Ahead of Next Election As Tensions Deepen - allAfrica.com",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHUDZRZ1FaVDYybDc2WXhGbmptdUt3Mm90dkJNQlNZWi1lcDg1ZWc3ZGZSTmU0ckpOUVJqeF8teGFvdkdIX2tublNjZWtFSDhTdFJqRkdUY1BSM3c?oc=5",
+  "summary": "",
+  "published": "2025-11-03",
+  "first_seen": "2026-12-27T18:54:26+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "67680e25490d",
   "source": "indonesia",
   "channel": "indonesia:gnews:66e85054",

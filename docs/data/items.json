@@ -1,5 +1,18 @@
 [
  {
+  "id": "b5610fd163ff",
+  "source": "british-council",
+  "channel": "british-council:gnews:1ba389ab",
+  "type": "gnews",
+  "title": "British Council to host the largest global gathering of educators in celebration of World Teachers Day 2025 - CapitalEthiopia",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5neWR6bUlrWWZyUUZPSEJhTVJiNUkxRVlERm5LTEFfeUYwdWVyVUV6S2JGU0R2a2tYenN6WUh0b29DS1N3dUQ2eDIyYUNmRmphRzdUZXl2WFBMVHVvaXkyN0U2TQ?oc=5",
+  "summary": "",
+  "published": "2025-10-08",
+  "first_seen": "2026-12-28T06:42:39+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
   "id": "db9294969b15",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +23,8 @@
   "published": "2026-12-27",
   "first_seen": "2026-12-27T23:58:36+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "ab0392f8bf26",
@@ -23,7 +37,8 @@
   "published": "2026-10-31",
   "first_seen": "2026-12-27T23:58:36+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "32fb4810bfc0",

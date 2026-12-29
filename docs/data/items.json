@@ -1,5 +1,44 @@
 [
  {
+  "id": "8c0c1552f319",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "The satisfying click of ending a call to the return of foldable screens, the flip phone is finding its way back into the conversation.",
+  "url": "https://t.me/LinkUpPremium/5171",
+  "summary": "The satisfying click of ending a call to the return of foldable screens, the flip phone is finding its way back into the conversation. But is it nostalgia, a shift in consumer preferences, or simply a new way of looking at technology? Read the full story :…",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-29T12:36:01+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "107fcaa29e0f",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "House music fans catch the debut edition of Resonate on January 9 at Mesob Musical Center.",
+  "url": "https://t.me/LinkUpAddis/13597",
+  "summary": "House music fans catch the debut edition of Resonate on January 9 at Mesob Musical Center. Pricing is set at 500 for regular entry and 800 at the door. Head to the AfroMile website or app for tickets. Ticket link: https://afromile.com/packages/f9891632-1712-4a14-9706-a7ed2d34e711 @afromile",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-29T12:36:01+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "4d375b2c0d41",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Christmas Blessings Holiday Bazaar is landing at FDRE Defence Officers' Club (Tor Hailoch) from January 2 to 4.",
+  "url": "https://t.me/LinkUpAddis/13598",
+  "summary": "Christmas Blessings Holiday Bazaar is landing at FDRE Defence Officers' Club (Tor Hailoch) from January 2 to 4. Three days of holiday shopping, music, and activities. Bring your crew, browse local makers, and stay for the energy. Info and bookings: +251922296049 / +251994407851. @linkupaddis",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-29T12:36:01+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
   "id": "16d369a903ca",
   "source": "pakistan",
   "channel": "pakistan:gnews:a03ae46b",
@@ -10,7 +49,8 @@
   "published": "2023-08-25",
   "first_seen": "2026-12-29T02:59:57+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "65606bdc2d07",
@@ -23,7 +63,8 @@
   "published": "2020-08-19",
   "first_seen": "2026-12-29T02:59:57+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "ddd1cb58f76e",

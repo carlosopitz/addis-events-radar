@@ -1,5 +1,44 @@
 [
  {
+  "id": "6df91d4ac118",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "marcusaddisababa – An Invitation to Savour What’s Next!",
+  "url": "https://t.me/LinkUpAddis/13599",
+  "summary": "marcusaddisababa – An Invitation to Savour What’s Next! Chef Marcus Samuelsson has a special invitation for you! Join him at Marcus Addis on December 29 for an exclusive tasting menu experience, offering a first taste of the exciting culinary creations coming to Marcus in 2027. Discover new flavours, savour…",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-29T21:14:19+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "953c51ab3873",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Portal Kemlu - Portal Kemlu",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNnUxa2lSMWJQMC1sT3dYQzg3UWZwR0tDYUY1T3dYV05XdEYxS196UGRjLUR4eEJvUHctM2hVNGlFQkFmanNLNVBuRFJXU2l1NGFmZDU1TzdoVl9lQTRlRW0zcl9FNWpBTWpfWTBBZ3dLczg5bmpPODFLTzJwdDV0cVBhY0tZNm1wU1hKUjZjdUluTHdSSGNpeWlsM1dvWXhseEhFX013UzdVYXZ6YlU1VXBjZTVETm55TXdHcmJfTm8zLURYZlFYeFFFUWVvdmgt?oc=5",
+  "summary": "",
+  "published": "2026-09-10",
+  "first_seen": "2026-12-29T21:14:19+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "37000b033c1d",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Nobel Winner Machado Pledges to Move Venezuela Embassy to Jerusalem - Yeni Safak English",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSUJwVUJhYVFrSTdSNXQxemZhMmJMYW1sVjRSMkJEOFhhSVp6dURWY0pyak5WMl9mcXJrSHBXRGlGSUxDWmFSS0MyMnJSYVNldnNpLTRPTFNZQU84MFZIV2ZISjB5aWllU29IS1JfbFJibWFQanlOZ0lKT05sVzFFc3lJajRNUHJBU2xJV1RvOUhkQ0RCYlFRTmVkUjFaeUNya3FCNlJVTlo?oc=5",
+  "summary": "",
+  "published": "2025-10-11",
+  "first_seen": "2026-12-29T21:14:19+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "8c0c1552f319",
   "source": "linkup",
   "channel": "linkup:telegram:121a3f67",
@@ -10,7 +49,8 @@
   "published": "2026-12-29",
   "first_seen": "2026-12-29T12:36:01+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "107fcaa29e0f",
@@ -23,7 +63,8 @@
   "published": "2026-12-29",
   "first_seen": "2026-12-29T12:36:01+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "4d375b2c0d41",
@@ -36,7 +77,8 @@
   "published": "2026-12-29",
   "first_seen": "2026-12-29T12:36:01+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "16d369a903ca",

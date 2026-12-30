@@ -1,5 +1,44 @@
 [
  {
+  "id": "06e0ba48345b",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Venezuelan Envoy Pledges Closer Ties In Meeting With Minister Oryem - UG Diplomat",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb0QtS0doSEhTN3RSNlZkSFZPcWlkN1V6R01nRGRjdldReVVMb3JQYnZIQ29iMVB1VHNWWWVwbWZtdV9DYXJBZHRUdjBqTnhKWFNCT1V5SlRaUXZkZ3JFeEZaZ09fbkxaNkVBQWpxMFhlM3Y1WHVKX29WNVhLUFZTVGhhMk5OX2FlUzNVWl9IQmxJREhRVWVjMVlVWU1sQWV3?oc=5",
+  "summary": "",
+  "published": "2026-12-29",
+  "first_seen": "2026-12-30T02:43:03+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "a0629cfc395b",
+  "source": "hyatt",
+  "channel": "hyatt:gnews:f99db60f",
+  "type": "gnews",
+  "title": "Great Ethiopian Run 10K set to grow to 60,000 for 2026 running - Athletics Illustrated",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUW5SNVkzWWg5UVRsQlBYNWl6VEF6bHpYZnlURTJuZWJXS0dkUnMtSmx3SEtEa2xPN1BLVzduWjAybk92MUdjay14LTd0Ym9lZEhvc0lsY2R3eWt6REttOGtlQ0lYNkFFWVEwSHNxRzZPaWVnaWhfTDU0YWsxbFdaVTZscjl3bm5mSDA4SzhyNFFTVHRDWWxYWUVzVQ?oc=5",
+  "summary": "",
+  "published": "2026-07-30",
+  "first_seen": "2026-12-30T02:43:03+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "36a24baebd41",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Trump claims secret 'discombobulator' weapon used in Venezuela raid - Yeni Safak English",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOTJ4MVpHRUFzZG8tdnYyYlJ0Zm04MXdpWmRxWEk4TU5yVndJTGd1czh4TFlNMzEwQl85TEhEV0ZSRVNjVkpmVFhhOVR3MmVqdDhtenh5akpDNWJxUjFLcmUwWV9wVkt3bnhaU3pDYU5mSm1xY01rTklJcHZGWWZjVUV3Rmc5MGg4d2VJclpoTmdLblY3WklEaFdjd2VCbkh1QmZ5UlpiVQ?oc=5",
+  "summary": "",
+  "published": "2026-01-25",
+  "first_seen": "2026-12-30T02:43:03+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "6df91d4ac118",
   "source": "linkup",
   "channel": "linkup:telegram:4bf32582",
@@ -10,7 +49,8 @@
   "published": "2026-12-29",
   "first_seen": "2026-12-29T21:14:19+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "953c51ab3873",
@@ -23,7 +63,8 @@
   "published": "2026-09-10",
   "first_seen": "2026-12-29T21:14:19+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "37000b033c1d",
@@ -36,7 +77,8 @@
   "published": "2025-10-11",
   "first_seen": "2026-12-29T21:14:19+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "8c0c1552f319",

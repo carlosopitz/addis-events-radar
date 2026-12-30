@@ -1,5 +1,83 @@
 [
  {
+  "id": "cfb52e55ba4b",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "Love marriage or arranged marriage?",
+  "url": "https://t.me/LinkUpPremium/5172",
+  "summary": "Love marriage or arranged marriage? Does it really matter how a marriage begins, or is what happens afterward what truly counts? Read more : https://www.linkupaddis.com/article/619?source=telegram&utm_source=telegram&utm_medium=social&utm_campaign=share",
+  "published": "2026-12-30",
+  "first_seen": "2026-12-30T11:55:07+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "1683cce87358",
+  "source": "exhibition-center",
+  "channel": "exhibition-center:gnews:fb9a7f86",
+  "type": "gnews",
+  "title": "Iranian delegation to attend Ethio-Chamber Intl. Trade Fair - Tehran Times",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLThWUTNKbW82MFJqOEZWaHVTNjBDcTdXdTB0RGNkamRVdlpLMGE4b21LSXBwTGtIMUlpcHVHWU00ME94SFV1NmNwU25sdG1WLWVkRzFPaXpTTGVMMFhtSk5YblNlRXd1QzJ1RG9CbkZyemlXTFRXcExEZmZhdlE4Z29kNDdyM3BBb2UxNWdvOW04SUdkcm5FeVRhc0JMblE?oc=5",
+  "summary": "",
+  "published": "2026-12-30",
+  "first_seen": "2026-12-30T11:55:07+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "298e219dc1aa",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Rubio says Venezuela elections could ideally take place in 2027 - Yeni Safak English",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMzZiUjI4NGhCWVRaRWU4cjhwMFZjeFRfWkI0VlYtWXVUSUI5Zk9qSUhwZWpZSERoUExDcTA4YjFYaVFCb2l6R1JLbzN3Rk1rTVpuc2duZEs0SERHMjhyVEttM0k4cHZTUmtvdDJCYzFKMFRPVkY0dDM3QjlIclhoWnV4OVMxV3RRcGllLVpSLS1kOEhDaFRKakJ2ZFNtZ0lYVGJmLQ?oc=5",
+  "summary": "",
+  "published": "2026-11-06",
+  "first_seen": "2026-12-30T11:55:07+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "74db094bc9de",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Venezuela gold to move from London to New York Fed - Yeni Safak English",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWnYxLUlkNHhGWGlQZEplRWN4cUl0X2N1VkJhTjRKWDJfakFPenJfalJQRjE1aURfTFdxX2UxR2d1RFotaFpwZ0taM1JXWmxMYUMtbkZfMkZycWYtdTVrVlBCcU9RSjFHZTNfdHBJalQ3NGFOSmdQd0xBRi01bTVLb3pITWY3WTEwMEtQc0pKQ0h1dDg?oc=5",
+  "summary": "",
+  "published": "2026-09-21",
+  "first_seen": "2026-12-30T11:55:07+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "eda8e7ab6faa",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Venezuela earthquake death toll rises to 164, nearly 1,000 injured - Yeni Safak English",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLXBaY205WmtCeVBDN1VOTHFCdWVsUHJyWm5kdEJfMHBNV09GeUFOaE01RlJqYjhsUzJTemZYczlQTGxMNFd3eWota0UxS0tVZm45THk2N3Z3UDhxeFVhVnM2NGFENkJ5eXdyN0xEZGVORkFzTmluaFIweldvenYtSThZZWlZbVQyWTlLN2ROY3Z4TGRoc2FVSm1weWFfc0s4eklhSWNR?oc=5",
+  "summary": "",
+  "published": "2026-06-25",
+  "first_seen": "2026-12-30T11:55:07+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "0a8c849ad099",
+  "source": "eu-ethiopia",
+  "channel": "eu-ethiopia:gnews:fb936eed",
+  "type": "gnews",
+  "title": "Dzurinda: Ethiopia apologises for arrest of Slovak ambassador - The Slovak Spectator",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2VuRHpsMjlkY2ZqemR2eGpLYUoydVNIbk9OeDNoaEJrMzdVMjB3ZndiZ0lZNi1McFNnWXk1UVI3dUVKNThsOUstcnI4dC02Yy1seHU0UFBMczlpMjREU21Cc1k2V1Q3dFRoUWo5T0JfUmRfVklIalM2MzBZel9Tbm5samdCVnpHS2pJV1pKa3gwU1pUT2g4NldoaVhRRUZWSGhVYllHVXBpWHFC?oc=5",
+  "summary": "",
+  "published": "2011-12-01",
+  "first_seen": "2026-12-30T11:55:07+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "06e0ba48345b",
   "source": "venezuela",
   "channel": "venezuela:gnews:a440fa52",
@@ -10,7 +88,8 @@
   "published": "2026-12-29",
   "first_seen": "2026-12-30T02:43:03+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "a0629cfc395b",
@@ -23,7 +102,8 @@
   "published": "2026-07-30",
   "first_seen": "2026-12-30T02:43:03+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "36a24baebd41",
@@ -36,7 +116,8 @@
   "published": "2026-01-25",
   "first_seen": "2026-12-30T02:43:03+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "6df91d4ac118",

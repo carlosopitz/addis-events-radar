@@ -1,5 +1,96 @@
 [
  {
+  "id": "864b3c4190a5",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "The Cup presents CasAddis Vol.",
+  "url": "https://t.me/LinkUpAddis/13601",
+  "summary": "The Cup presents CasAddis Vol. 5, the fifth edition of the CasAddis Experience, scheduled for January 2 from 7:00 PM to 1:00 AM at Sapphire Addis Hotel. The event is restricted to attendees aged 21 and older and features Jonny Ragga as a special performer. ​Alongside Jonny Ragga, the lineup includes local DJs and…",
+  "published": "2026-12-31",
+  "first_seen": "2026-12-31T09:28:36+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "99c65a57ad60",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Debol Running Club is organizing a Volleyball Game Night on Saturday, January 2, 2027, starting at 11:00 local time at Sport Park in Kasanchis, Addis Ababa.",
+  "url": "https://t.me/LinkUpAddis/13600",
+  "summary": "Debol Running Club is organizing a Volleyball Game Night on Saturday, January 2, 2027, starting at 11:00 local time at Sport Park in Kasanchis, Addis Ababa. The gathering is scheduled to feature volleyball matches, entertainment, and opportunities for club members and spectators to meet. Advance tickets are priced at…",
+  "published": "2026-12-31",
+  "first_seen": "2026-12-31T09:28:36+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "f0e9bbfaf8ab",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Anna Coffee presents the second edition of Bunnahood (002), bringing a stacked lineup to the neighborhood for an afternoon-to-evening session.",
+  "url": "https://t.me/LinkUpAddis/13602",
+  "summary": "Anna Coffee presents the second edition of Bunnahood (002), bringing a stacked lineup to the neighborhood for an afternoon-to-evening session. Attendees can expect sets from Mikael Seifu, Dotphic, Titem, Phelixyos, and Ajirew x Rey. The gathering runs from 2 PM to 8 PM (8–2 local time) at Anna Coffee, Wello Sefer,…",
+  "published": "2026-12-31",
+  "first_seen": "2026-12-31T09:28:36+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "7eca91127e98",
+  "source": "euff",
+  "channel": "euff:gnews:e760266e",
+  "type": "gnews",
+  "title": "Somali Region Disputes U.S. Travel Warning on Doolo Zone - ETBusinessView",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMXZzZ3NOa1ZDT3VkbGgwdUNQSXBmU2laT1o2TG94eHh6WDdRUXFFQV9mc3NoZExVVm1Od3ZjWDQzRC1yR0NBTWVqMFEybkU2OERSQ0xKT1VIZXMtcERfZmEwbWZibEc3SXhJWE1CVUtPLUtBbk9qLU9FUDdYWmphb1ZPcFFLaU82SENVakNCQUdpdGlKUjJ3b21n?oc=5",
+  "summary": "",
+  "published": "2026-09-17",
+  "first_seen": "2026-12-31T09:28:36+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "d9c095628677",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "China FM Wang Yi opens Africa tour with united call for rules-based order - South China Morning Post",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMmRHN0sxQjJNNms4d01rblZWWlJpYXNIV3laLUhkTlZNOWNFck9UeTJTQXRFcnpNYjNCWEZhemtheXk5V0lBWXVadGVrdFZBOHFVYUhLYm5ub1RCempuQ0Z5bF93WVUtWkxmck11OXNYWm1LZTFIY0lqZ2JHYThyLTVlQUZqU05CT0NfMjdWQVpLTTRWYnNxbkJMNml1TnY4LVp6SW93TFJUVFowVU1YZGFLXzJ5aHkzV3JfaTN5aw?oc=5",
+  "summary": "",
+  "published": "2026-01-09",
+  "first_seen": "2026-12-31T09:28:36+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "7d46dfe51d79",
+  "source": "malaysia",
+  "channel": "malaysia:gnews:151434cc",
+  "type": "gnews",
+  "title": "PM Anwar Arrives In Addis Ababa, Ethiopia To Begin Landmark Africa Visit - 联合日报",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdm5pOFFidUNtcGgwc01ZaVl3cUR4SG8xa0pWWHBrX3pMOHBRa0ZqMm1Vb3RYTDQ0dmROeGNaQk9ob3AyTkc4WGlsajA4Wmh0OVJmS2R4YWFfeXRndklSb3ZNV011Q3Y0UG8zVzZBSnNLakJpN1hIYmdLZ0M4OUk4VTVGMHNKNGMwdXVUcW5QMEdQQXY5U1FzT0dpeWwyTXd3N2wtYnN0UkIxVlVMdFh4VjB0eExDVWxPdm5RQTlyRkt4dkxrOFNaenNHcTZPdlk?oc=5",
+  "summary": "",
+  "published": "2025-11-18",
+  "first_seen": "2026-12-31T09:28:36+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "34f2fa168d87",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Eritrea reopens embassy in Ethiopia amid thaw in relations - Al Jazeera",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHhNRDE4QjFGUW42and1T3puRDRKTHJZNnRZVVN4UklkUGxjcmx6U3BNbzJiZHVQZzYzbm5hbHNveUNQTndqSldVeDh4dkxxRlhtcFRlVUc2VEw3b3U3TFJfOFFwdFRQYncxc2x5djQxN3lxX2hBV0R6cVpQY3o1dVdjOVpnN09jckdDTE9heEppaDJRemVtUFlGLVNTVHY50gGmAUFVX3lxTE5yZl82RUN6NERxb0V4VXpjNk1KY3BhcTNjWDJGa1BYdWhYMlpqMzgwZDJscFp0RF9NamN6SE81QVJhY1RPcHdQSG5JWWswdFZvcnVBRTdjVE5fLUpJMHNWakRXckhWLTRLMDFaLWNuMFU1VmJLekhEZ2s4dk5RTnA1VEx6LVU5a3VUaGtiY0FLMlM3d0t2Y0VER0JVUDJCaHVROGF3THc?oc=5",
+  "summary": "",
+  "published": "2018-07-16",
+  "first_seen": "2026-12-31T09:28:36+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "e04456716232",
   "source": "alliance",
   "channel": "alliance:web:ade5dbaa",
@@ -10,7 +101,8 @@
   "published": "2026-12-31",
   "first_seen": "2026-12-31T01:04:23+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "647be8bc1b18",
@@ -23,7 +115,8 @@
   "published": "2026-10-21",
   "first_seen": "2026-12-31T01:04:23+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "15039c4feeb3",

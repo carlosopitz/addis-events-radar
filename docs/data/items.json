@@ -1,5 +1,70 @@
 [
  {
+  "id": "7410b6706e52",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "Before December comes to an end, here are three stories that deserve one more look.",
+  "url": "https://t.me/LinkUpPremium/5173",
+  "summary": "Before December comes to an end, here are three stories that deserve one more look. Visit our website to read these articles. https://www.linkupaddis.com",
+  "published": "2026-12-31",
+  "first_seen": "2026-12-31T17:56:13+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "7a2ad468c201",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Africa Travel and Hospitality Expo (ATHE 2027) has been announced to take place in Addis Ababa in April 2027.",
+  "url": "https://t.me/LinkUpAddis/13603",
+  "summary": "Africa Travel and Hospitality Expo (ATHE 2027) has been announced to take place in Addis Ababa in April 2027. A premium travel, tourism and hospitality expo, the event aims at attracting exhibitors from across the continent and beyond in eight major areas including accomodation and real estate, hospitality solutions,…",
+  "published": "2026-12-31",
+  "first_seen": "2026-12-31T17:56:13+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "9b15fdf049ca",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Venezuelan diplomat convicted of killing ambassador in Kenya - Garowe Online",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdDV0NHZQNGJPTS1xdXE0SnBPLS1GMUJlVWxHSXNlbUVNNHdSX2hIQXdWM0RWYUFkTkhYRXIxX2dHT09hbGVoZzdfczYyenY2enVSTDVqTWlaZ2IxTWZJUkZuX3RRcmlGUEJlQ0NsQ3NlTmRGejdCYmltLVgwd0Z3R2dDa2tkOVUzUEVEQ1M2N0pUY3lhRFREbENNNWNzYS0wdUdpSWRZUl8?oc=5",
+  "summary": "",
+  "published": "2023-01-26",
+  "first_seen": "2026-12-31T17:56:13+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "4fd8daf2b803",
+  "source": "mexico",
+  "channel": "mexico:gnews:3a698341",
+  "type": "gnews",
+  "title": "Una mexicana murió en accidente de avión en Etiopía - MILENIO",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYldIb1NpbUxJamxWSnRjekN5VHVLbU92MWNvem1rMW9NWVo1cXZpYXAtbE1JN08teGt2cmE3NFlvazRiYnlLS2lEeks0Y0JvNEZXRW9UTjY1S29PdnJZNEpQV0pCSmdlOHBkUTBNNFRfWTM2WmRwdV8xUjU3bE5INmtncVdxejNncjNOTUVHbXVHTknSAZMBQVVfeXFMTXBEZ2pReHVkc0pzMjB4SFQ4T0EtLWFpNTBUMWtkOExTazVEV2xYT2p0VU5yQUZvU0JZTGZSTDJZaXdFbk8xVkNLVHlZUkpMX0hvS3lGMmk1UlZOalpVZEplbkw3NUtYNndRSlJGdy1WTVZickdnUi11eVd3WGx3RUxzSWh6WHJyU3VZWGZKamQ1R2Rj?oc=5",
+  "summary": "",
+  "published": "2019-03-10",
+  "first_seen": "2026-12-31T17:56:13+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "3ad58823d213",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Euphoria over Bob Marley jammed to charitable tune - The New Humanitarian",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGZKMkZ5eS11LW5RbG4teVZzYXNHN05zUWtENFVuUlAtQVpmUF8zVjI5S19ONkYwd2dQUTFBTzlaWHA1S1JNV0VfZmF3c0VUWEV4X3lyd0lpOVV6SnhiU29tMzVfWGwxMkFkN1VqeEtsY1ZJaW5RWXJQSVRzZDB4am9haFpLcUliLVB1ZGhQek50TkVtSHczWUR2ME5jRFZKdVBmVlVocw?oc=5",
+  "summary": "",
+  "published": "2005-02-11",
+  "first_seen": "2026-12-31T17:56:13+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "864b3c4190a5",
   "source": "linkup",
   "channel": "linkup:telegram:4bf32582",
@@ -10,7 +75,8 @@
   "published": "2026-12-31",
   "first_seen": "2026-12-31T09:28:36+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "99c65a57ad60",
@@ -23,7 +89,8 @@
   "published": "2026-12-31",
   "first_seen": "2026-12-31T09:28:36+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "f0e9bbfaf8ab",
@@ -36,7 +103,8 @@
   "published": "2026-12-31",
   "first_seen": "2026-12-31T09:28:36+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "7eca91127e98",
@@ -49,7 +117,8 @@
   "published": "2026-09-17",
   "first_seen": "2026-12-31T09:28:36+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "d9c095628677",
@@ -62,7 +131,8 @@
   "published": "2026-01-09",
   "first_seen": "2026-12-31T09:28:36+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "7d46dfe51d79",
@@ -75,7 +145,8 @@
   "published": "2025-11-18",
   "first_seen": "2026-12-31T09:28:36+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "34f2fa168d87",
@@ -88,7 +159,8 @@
   "published": "2018-07-16",
   "first_seen": "2026-12-31T09:28:36+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "e04456716232",

@@ -1,5 +1,31 @@
 [
  {
+  "id": "e04456716232",
+  "source": "alliance",
+  "channel": "alliance:web:ade5dbaa",
+  "type": "web",
+  "title": "Alliance Ethio-Française: page was updated",
+  "url": "https://allianceaddis.org/up-coming-events/",
+  "summary": "The monitored page changed; open it to see what is new.",
+  "published": "2026-12-31",
+  "first_seen": "2026-12-31T01:04:23+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "647be8bc1b18",
+  "source": "eu-ethiopia",
+  "channel": "eu-ethiopia:gnews:fb936eed",
+  "type": "gnews",
+  "title": "The European Union Film Festival Addis Ababa is back! 23 October - 21 November, 2026 - EEAS",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQWNqZmx1QVJzSlRXalViSnRzdW9JOVIzOTloeVpBNTF3OWxsQy02MWNId0dmekhRNEZKZ3lTUkpqaUpuVy1iVG1jMlpLdzNlZy0yOVpoODRDc0R3RXB5VGJ1QVpIQ3Q2WEpkOW5JTDI0dUNQUzlsWEpWczhRaDF6aGJCYmtQRFRhNFgxaFBvME9KTGpFZVBBWTY5LVcyUTZVUDktSEhCXzdjWVkzMVE?oc=5",
+  "summary": "",
+  "published": "2026-10-21",
+  "first_seen": "2026-12-31T01:04:23+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
   "id": "15039c4feeb3",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +36,8 @@
   "published": "2026-12-30",
   "first_seen": "2026-12-30T19:35:13+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "924b8d3fe81d",
@@ -23,7 +50,8 @@
   "published": "2026-12-29",
   "first_seen": "2026-12-30T19:35:13+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "f9a02070e2a3",
@@ -36,7 +64,8 @@
   "published": "2026-12-29",
   "first_seen": "2026-12-30T19:35:13+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "4bea3a18f450",
@@ -49,7 +78,8 @@
   "published": "2026-12-14",
   "first_seen": "2026-12-30T19:35:13+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3b8f85f6f77e",
@@ -62,7 +92,8 @@
   "published": "2026-10-21",
   "first_seen": "2026-12-30T19:35:13+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "dbe328a9ef41",
@@ -75,7 +106,8 @@
   "published": "2026-03-31",
   "first_seen": "2026-12-30T19:35:13+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "747c8234b5e7",
@@ -88,7 +120,8 @@
   "published": "2026-03-20",
   "first_seen": "2026-12-30T19:35:13+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "5181fbb366b7",
@@ -101,7 +134,8 @@
   "published": "2025-11-23",
   "first_seen": "2026-12-30T19:35:13+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "cfb52e55ba4b",

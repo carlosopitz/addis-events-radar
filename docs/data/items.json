@@ -1,5 +1,57 @@
 [
  {
+  "id": "4e83ee9874eb",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "New year.",
+  "url": "https://t.me/gastcinema/5001",
+  "summary": "New year. New stories. More unforgettable moments on the big screen. ❤️ Thank you for being part of the Gast Cinema family! 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 #GastCinema #Great_moments 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿 🍿",
+  "published": "2026-12-31",
+  "first_seen": "2026-12-31T23:39:30+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "9432a05ad53c",
+  "source": "alliance",
+  "channel": "alliance:web:ade5dbaa",
+  "type": "web",
+  "title": "Alliance Ethio-Française: page was updated",
+  "url": "https://allianceaddis.org/up-coming-events/",
+  "summary": "The monitored page changed; open it to see what is new.",
+  "published": "2026-12-31",
+  "first_seen": "2026-12-31T23:39:30+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "b1d021abfb06",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "One World 2021 - International Human Rights Documentary Film Festival online - Ministerstvo zahraničních věcí",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLW1XME9ybEtkZWI0R0VPZ1E0VUJxU2dDQjBoSEpVWjdPQkg1engyeFdJRWo0aWxrSmVmQlpMSGtHdnVpdTk1a0pYZks3eUtaMlA5cHdaVHdxdzF0VmhLMW5fdlV4VlhfUFBrUjNWcWZsY0JQZWNRT2RWNzc2QlJ1UVc1aHRUbmljVXVxVHBNZDFuUQ?oc=5",
+  "summary": "",
+  "published": "2021-05-03",
+  "first_seen": "2026-12-31T23:39:30+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "094f2761bf3a",
+  "source": "hilton",
+  "channel": "hilton:gnews:49449a81",
+  "type": "gnews",
+  "title": "Photo Exhibition FACES opened in Addis Ababa - Ministerstvo zahraničních věcí",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1RMcmptYWRONS1SMnZNTG1neDkxWVozSXY4U1JWSjdPaXdnT3VfQkVvSjNyRmtueHF1UTJ6QXpmVjhoV2hXS2l6MUZJR2VQUUJZS1FDdEpZOWhIVjFyNFNXbk8xLUdyZ3o2NUR6ZmR3VVBnSEtXamZpM1g0czJtVUlVWnZBS01jME5fbUkzVE51S0JzQnFZ?oc=5",
+  "summary": "",
+  "published": "2019-06-19",
+  "first_seen": "2026-12-31T23:39:30+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
   "id": "7410b6706e52",
   "source": "linkup",
   "channel": "linkup:telegram:121a3f67",
@@ -10,7 +62,8 @@
   "published": "2026-12-31",
   "first_seen": "2026-12-31T17:56:13+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "7a2ad468c201",
@@ -23,7 +76,8 @@
   "published": "2026-12-31",
   "first_seen": "2026-12-31T17:56:13+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "9b15fdf049ca",
@@ -36,7 +90,8 @@
   "published": "2023-01-26",
   "first_seen": "2026-12-31T17:56:13+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "4fd8daf2b803",
@@ -49,7 +104,8 @@
   "published": "2019-03-10",
   "first_seen": "2026-12-31T17:56:13+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3ad58823d213",
@@ -62,7 +118,8 @@
   "published": "2005-02-11",
   "first_seen": "2026-12-31T17:56:13+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "864b3c4190a5",

@@ -1,5 +1,57 @@
 [
  {
+  "id": "5cf75762d091",
+  "source": "gast-cinema",
+  "channel": "gast-cinema:telegram:f19c5f5b",
+  "type": "telegram",
+  "title": "Gast Cinema Jan 02 - Jan 03.",
+  "url": "https://t.me/gastcinema/5002",
+  "summary": "Gast Cinema Jan 02 - Jan 03. 2026 Schedule",
+  "published": "2027-01-01",
+  "first_seen": "2027-01-01T23:42:09+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "b4893143a1b7",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Emperor Hailesilassie I Memorial Foundation, in collaboration with Institute of Ethiopia Studies, and Fairfield House Bath CIC is organising an event titled…",
+  "url": "https://t.me/LinkUpAddis/13604",
+  "summary": "Emperor Hailesilassie I Memorial Foundation, in collaboration with Institute of Ethiopia Studies, and Fairfield House Bath CIC is organising an event titled His Imperial Majesty's Years in Exile, featuring historical talks, personal reflections and a special film Screening. The event will take place at Ras Mekonnen…",
+  "published": "2027-01-01",
+  "first_seen": "2027-01-01T23:42:09+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "2b23e3281b0b",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "FO says Pakistan, Saudi Arabia, Turkiye move to implement Makkah defence pact - The Express Tribune",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUg3R2VmUGx5SHJDWjY2MGlUOWxmRlhYMXVfSDRWekpsNlVqUmFWRDBjYW1BZEJocjlpeWN1SWlZMVpIUExmcTQ3MEJCQXk1SkNpcjBoYnQtSndzdWJUaDJHMTZyMUtVU2R0X0FSOTE2S212dTVIOWlPSGl2TkdJUHNZa3FQUUNoTV82dVNyS2RMSXVZWEkzWjZVeXE5Nmkwd2ozUmRzeWFfbDFaSzg4V1hB?oc=5",
+  "summary": "",
+  "published": "2026-10-09",
+  "first_seen": "2027-01-01T23:42:09+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "d5c56ad9fbd0",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "Embassies of China, Sweden & British Extend Easter Best Wishes to Ethiopians - ENA English",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKbEljNXU5cUx2b2dESFpTUVhGbVpuMVdKZ2tDVjJ5RU0zZWtLWmhXNDNEWXFRNXI2azdHejZHbWhXQUxqdHUzbmhhZnNLVzZuQ2c?oc=5",
+  "summary": "",
+  "published": "2023-04-17",
+  "first_seen": "2027-01-01T23:42:09+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "cc86a37107e4",
   "source": "linkup",
   "channel": "linkup:telegram:121a3f67",
@@ -10,7 +62,8 @@
   "published": "2027-01-01",
   "first_seen": "2027-01-01T16:44:29+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "3cb5b40e5584",
@@ -23,7 +76,8 @@
   "published": "2022-11-19",
   "first_seen": "2027-01-01T16:44:29+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "4e46c387e058",

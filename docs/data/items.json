@@ -1,5 +1,44 @@
 [
  {
+  "id": "4e46c387e058",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Ethiopia Shuts Embassy in Asmara, Expels Ten Eritrean Diplomats - UG Diplomat",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUZzRk1rcmdSZFVfX0Rwa0dyNTlIdTg5QzhEQmNSTHdOU0hzQmVhSFVkSlBQWWJfVVctTjJ4NjJuY0x1bGd1Mm9VdEVkWjdSV3VIR18tbkVOaXBEYlJNWHBHM2QweG9LQWEyT3BUcFF0c1dYSXMtVEdnRzZYTy0xYW5uVVVwR3VDbHhQUWFPSC1DM1lXLV9MZVVrVXZWOHVmRWlEUw?oc=5",
+  "summary": "",
+  "published": "2026-12-19",
+  "first_seen": "2027-01-01T06:59:16+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "c35c9304aeed",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "Photo Exhibition FACES opened in Addis Ababa - Ministerstvo zahraničních věcí",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1RMcmptYWRONS1SMnZNTG1neDkxWVozSXY4U1JWSjdPaXdnT3VfQkVvSjNyRmtueHF1UTJ6QXpmVjhoV2hXS2l6MUZJR2VQUUJZS1FDdEpZOWhIVjFyNFNXbk8xLUdyZ3o2NUR6ZmR3VVBnSEtXamZpM1g0czJtVUlVWnZBS01jME5fbUkzVE51S0JzQnFZ?oc=5",
+  "summary": "",
+  "published": "2019-06-19",
+  "first_seen": "2027-01-01T06:59:16+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
+  "id": "4637107ccf19",
+  "source": "press-culture",
+  "channel": "press-culture:gnews:232c6525",
+  "type": "gnews",
+  "title": "European Film Festival opens in Addis Ababa - Ministerstvo zahraničních věcí",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSWJDMzFfNWdLOUR1aE0tOWNXdEVfaE9HQS1GWV9yNmpLaFhlbUV6LThaNHdNWjJHdzBFV2h3WFlSajI4c0h4SkVLZFE4aUZfM2FDd0RrRVNmTWJkamtDX2l5V092MDFGTGR4TTE3d0hDRmZKdFlMMXZVN1hUVHdIYmVNNDdXZlQyNFpyMGxzcGpNNE9DRkE?oc=5",
+  "summary": "",
+  "published": "2015-09-21",
+  "first_seen": "2027-01-01T06:59:16+00:00",
+  "baseline": true,
+  "event": true
+ },
+ {
   "id": "4e83ee9874eb",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +49,8 @@
   "published": "2026-12-31",
   "first_seen": "2026-12-31T23:39:30+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "9432a05ad53c",
@@ -23,7 +63,8 @@
   "published": "2026-12-31",
   "first_seen": "2026-12-31T23:39:30+00:00",
   "baseline": false,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "b1d021abfb06",
@@ -36,7 +77,8 @@
   "published": "2021-05-03",
   "first_seen": "2026-12-31T23:39:30+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "094f2761bf3a",
@@ -49,7 +91,8 @@
   "published": "2019-06-19",
   "first_seen": "2026-12-31T23:39:30+00:00",
   "baseline": true,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "7410b6706e52",

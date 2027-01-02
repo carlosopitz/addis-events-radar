@@ -1,5 +1,57 @@
 [
  {
+  "id": "b1c0c204fa71",
+  "source": "linkup",
+  "channel": "linkup:telegram:121a3f67",
+  "type": "telegram",
+  "title": "For years, Ethiopia’s gaming industry has lacked original content.",
+  "url": "https://t.me/LinkUpPremium/5178",
+  "summary": "For years, Ethiopia’s gaming industry has lacked original content. But that may finally be changing. Ethiopian ML engineer Kidus Yohannes has independently developed Aradaw, an open world game making history in the local gaming scene. Today, we explore the game and what it means for the future of Ethiopian game…",
+  "published": "2027-01-02",
+  "first_seen": "2027-01-02T15:23:01+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "ffeebf7a786a",
+  "source": "linkup",
+  "channel": "linkup:telegram:4bf32582",
+  "type": "telegram",
+  "title": "Christmas Blessings Bazaar opens today!",
+  "url": "https://t.me/LinkUpAddis/13605",
+  "summary": "Christmas Blessings Bazaar opens today! Make sure to drop by and enjoy your Christmas Shopping! Free Entrance to the Bazaar. Entrance fees apply for the kids' playground. @linkupaddis",
+  "published": "2027-01-02",
+  "first_seen": "2027-01-02T15:23:01+00:00",
+  "baseline": false,
+  "event": true
+ },
+ {
+  "id": "cb2034a1c4a3",
+  "source": "venezuela",
+  "channel": "venezuela:gnews:a440fa52",
+  "type": "gnews",
+  "title": "Venezuelan Envoy Pledges Closer Ties In Meeting With Minister Oryem - UG Diplomat",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUDN2aVpFWHBVb0txSDZiMWFuWmxwSlM0U2lhZU1MOGQ3aEtLcmZMSmpmSWdpS1VlVW9ITnUxVGdFSzFmVHJwc0d5U0R6bWk4b3JlWFA4TkJYVW0td0tycUxTbGFlbTVpUm4wQUdwaVU4dVhFZ1d4WXZpeTlaZGM1OVZaSWFOX0dSWDRSZzdQWnBTM19WQV9hWnhTSDBoVnVPcUVtWF95U2xxREE?oc=5",
+  "summary": "",
+  "published": "2027-01-01",
+  "first_seen": "2027-01-02T15:23:01+00:00",
+  "baseline": false,
+  "event": false
+ },
+ {
+  "id": "0021cad110c5",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "After a century and a half, Ethiopian artefacts return home - Aaj English TV",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1udngzb0JxdlljdGxQZ2JxWVBUNlNuWjBybjlvX1o4bjZIVlJvQTdxZEV1MTU3NGwtTzB6NC1GNzRhUG16WkllYm16SkzSAVJBVV95cUxPYk9wZE1pR0ZKY05vRmNkY09GZ2o5SGxWdUJWc1NuSGNkOWV2bFd6NFVRQXVOWkVRNW13dHdaM3E5UWFLYk8xdExHbmc3cUdWRmhn?oc=5",
+  "summary": "",
+  "published": "2021-11-22",
+  "first_seen": "2027-01-02T15:23:01+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "fe96a31071cb",
   "source": "mexico",
   "channel": "mexico:gnews:3a698341",
@@ -10,7 +62,8 @@
   "published": "2025-09-07",
   "first_seen": "2027-01-02T06:24:38+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "26305f098d8d",
@@ -23,7 +76,8 @@
   "published": "2025-05-07",
   "first_seen": "2027-01-02T06:24:38+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "edc1c0610319",
@@ -36,7 +90,8 @@
   "published": "2024-07-14",
   "first_seen": "2027-01-02T06:24:38+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "5cf75762d091",

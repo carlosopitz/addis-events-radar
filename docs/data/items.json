@@ -1,5 +1,44 @@
 [
  {
+  "id": "fe96a31071cb",
+  "source": "mexico",
+  "channel": "mexico:gnews:3a698341",
+  "type": "gnews",
+  "title": "Repatrian a mexicano deportado por Trump a Sudán “de manera arbitraria”: SRE - Proceso",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUNIckszZUFVUUxFcXdpN215ZHlxMGpkZGkyRjlrWXVKdmV4ajZldmY5Z3F5YXhGSm1zTEJnZ2FZcldoYk1fMHpKS3AtbGFYRHhQR0h1aml0UjQ3XzBlWWZOWFRDREJSNWF1YlpFRW03V1pfRUh4UHQwN1lPY05Fcnd4M3NrSng5d29RLXJtRlE1Y2h2SjJGaHZKRnB6akN2b3RFaTZ1eGI4Ni1QRDdzVHhqb3haMkRGa2YwQ1VlOUJFbFZj?oc=5",
+  "summary": "",
+  "published": "2025-09-07",
+  "first_seen": "2027-01-02T06:24:38+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "26305f098d8d",
+  "source": "pakistan",
+  "channel": "pakistan:gnews:a03ae46b",
+  "type": "gnews",
+  "title": "SouthSouthCooperation - Ethiopian Business Review",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YRVU5MUI5bWc1TXpHZDk5aWZGd2tna3dtNVRrelRXb3JHaGI5ek1Bbm5wQ0JGTGxOUm84V1I3Q2tvckFaZmJ3TGxGeFd3LWRMTXRCZjRlN2RyZ21VZXpFMURjTV90MXcyeEVLRHFtSQ?oc=5",
+  "summary": "",
+  "published": "2025-05-07",
+  "first_seen": "2027-01-02T06:24:38+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
+  "id": "edc1c0610319",
+  "source": "indonesia",
+  "channel": "indonesia:gnews:66e85054",
+  "type": "gnews",
+  "title": "Dubes Al Busyra dan pemuda Ethiopia luncurkan buku tentang Indonesia - ANTARA News",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYmN5NXdVWHgteFdHLWRlUTB6OTBXbkRPRGRZOEhuNHhFODluOTZVSnhTMzZ5S3VNMHJzWE9WM2pOdnJzVUFOSHdQT080Z0NmMTBBWFp0NHFsbkR3WG5jSWVPYkxOUkpCWXRDeWNpX3NoTDVOd09Db3dwaEdnN2plN0Q4UXVhX1Q5b3AyNFJYYkFCMjdIbjI3RXpkOVRZQnN5UkdSbGJmLWJwRXdUWWRB0gGyAUFVX3lxTE9fLWRrZk5QMjdkU0dqTlptNnl4RFRoblo5b25sZ1RzRFEyMHpMOVhqRGF3VXZacURHbEtBbzBEekFmWEx3X0pFSm5SbmdfMXhoRFc0OFZPbEZBY1ltREY1YVFQdjNKXzRmN2RIUWx5bjFJeXlRVGZrQk1KRmd0RFJSc1B6RjVqOGg4RWFnR2lnQlVaaVJMYmdsb3U1UkRCY184MHFCR2Y2ZENEZ05aNjVrWFE?oc=5",
+  "summary": "",
+  "published": "2024-07-14",
+  "first_seen": "2027-01-02T06:24:38+00:00",
+  "baseline": true,
+  "event": false
+ },
+ {
   "id": "5cf75762d091",
   "source": "gast-cinema",
   "channel": "gast-cinema:telegram:f19c5f5b",
@@ -10,7 +49,8 @@
   "published": "2027-01-01",
   "first_seen": "2027-01-01T23:42:09+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "b4893143a1b7",
@@ -23,7 +63,8 @@
   "published": "2027-01-01",
   "first_seen": "2027-01-01T23:42:09+00:00",
   "baseline": false,
-  "event": true
+  "event": true,
+  "mentions": []
  },
  {
   "id": "2b23e3281b0b",
@@ -36,7 +77,8 @@
   "published": "2026-10-09",
   "first_seen": "2027-01-01T23:42:09+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "d5c56ad9fbd0",
@@ -49,7 +91,8 @@
   "published": "2023-04-17",
   "first_seen": "2027-01-01T23:42:09+00:00",
   "baseline": true,
-  "event": false
+  "event": false,
+  "mentions": []
  },
  {
   "id": "cc86a37107e4",
